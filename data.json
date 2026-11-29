@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T21:56:35.494835+00:00",
+  "updated_at": "2026-11-29T02:45:03.259526+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -390,18 +390,7 @@
         "label": "vs Washington"
       },
       "game": null,
-      "next_game": {
-        "event_id": "401858541",
-        "week": 13,
-        "opponent": "Washington",
-        "opponent_id": 264,
-        "home_away": "vs",
-        "kickoff": "2026-11-29T00:30:00.000Z",
-        "tbd": false,
-        "neutral": false,
-        "state": "scheduled",
-        "label": "vs Washington"
-      },
+      "next_game": null,
       "log": [
         {
           "cmp": 28,
@@ -1294,18 +1283,7 @@
         "label": "vs Kansas"
       },
       "game": null,
-      "next_game": {
-        "event_id": "401856877",
-        "week": 13,
-        "opponent": "Kansas",
-        "opponent_id": 2305,
-        "home_away": "vs",
-        "kickoff": "2026-11-28T23:15:00.000Z",
-        "tbd": false,
-        "neutral": false,
-        "state": "scheduled",
-        "label": "vs Kansas"
-      },
+      "next_game": null,
       "log": [
         {
           "cmp": 29,
@@ -2125,10 +2103,23 @@
         "kickoff": "2026-11-28T20:30:00.000Z",
         "tbd": false,
         "neutral": false,
-        "state": "scheduled",
-        "label": "at UCLA"
+        "state": "final",
+        "result": "W",
+        "score": "45-10",
+        "label": "W 45-10 at UCLA"
       },
-      "game": null,
+      "game": {
+        "cmp": 16,
+        "att": 22,
+        "pass_yds": 179,
+        "pass_td": 2,
+        "int": 1,
+        "rush_att": 1,
+        "rush_yds": 7,
+        "rush_td": 0,
+        "comp_pct": 72.7,
+        "ypa": 8.1
+      },
       "next_game": null,
       "log": [
         {
@@ -2316,24 +2307,43 @@
           "result": "W",
           "score": "35-21",
           "date": "2026-11-21T23:15:00.000Z"
+        },
+        {
+          "cmp": 16,
+          "att": 22,
+          "pass_yds": 179,
+          "pass_td": 2,
+          "int": 1,
+          "rush_att": 1,
+          "rush_yds": 7,
+          "rush_td": 0,
+          "comp_pct": 72.7,
+          "ypa": 8.1,
+          "event_id": "401858543",
+          "week": 13,
+          "opponent": "UCLA",
+          "home_away": "at",
+          "result": "W",
+          "score": "45-10",
+          "date": "2026-11-28T20:30:00.000Z"
         }
       ],
       "season": {
-        "games": 10,
-        "record": "7-3",
-        "cmp": 222,
-        "att": 348,
-        "comp_pct": 63.8,
-        "pass_yds": 2724,
+        "games": 11,
+        "record": "8-3",
+        "cmp": 238,
+        "att": 370,
+        "comp_pct": 64.3,
+        "pass_yds": 2903,
         "ypa": 7.8,
-        "pass_td": 20,
-        "int": 8,
-        "td_int": "20-8",
-        "rush_yds": -56,
+        "pass_td": 22,
+        "int": 9,
+        "td_int": "22-9",
+        "rush_yds": -49,
         "rush_td": 2,
-        "total_td": 22,
-        "ypg": 272,
-        "rating": 143.9,
+        "total_td": 24,
+        "ypg": 264,
+        "rating": 145.0,
         "epa_per_play": 0.306
       }
     },
@@ -2363,18 +2373,7 @@
         "label": "vs Arizona State"
       },
       "game": null,
-      "next_game": {
-        "event_id": "401856873",
-        "week": 13,
-        "opponent": "Arizona State",
-        "opponent_id": 9,
-        "home_away": "vs",
-        "kickoff": "2026-11-29T02:00:00.000Z",
-        "tbd": false,
-        "neutral": false,
-        "state": "scheduled",
-        "label": "vs Arizona State"
-      },
+      "next_game": null,
       "log": [
         {
           "cmp": 22,
@@ -2610,49 +2609,49 @@
   ],
   "news": [
     {
+      "headline": "Dante Moore suffered concussion, but no additional injuries on hit that sent him to hospital",
+      "source": "The New York Times",
+      "domain": "nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRGpKbFdVZlJzNjVJNVZwempQbGcwcEMtSTFIaV91bm92T2dBaHpLZXNYS3d0SFMwazlYQTBZZ1NISldObzFfbEN3dUdocTU0VkhGR2R6NElyQWE3RVVycDV5Zlp5UXRCUGVTd1pPbVMxcmhDVVBIRGNEcVJJTms0UUhYcE9uc3hDTnJ1X1RmOEZ1YjJIc0JmMjVfVQ?oc=5",
+      "player": "Dante Moore",
+      "age_hours": 1484,
+      "score": 22
+    },
+    {
+      "headline": "Oregon Ducks Final Injury Report Updates Jordon Davison's Status",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSllGMUlOMXdyZUtfaUtFUkZqSVV3THF6ZzY5enNwTHlpekRJZGdyNS0xOUZHV1lTYmo4U2JHU2oxYlcwTkREWERVM2RQX2lSd2tqRUlmSXFFcWIxdHVzMk11blpkVVNKVVBhSVY5S0pHeUhUMUZvZ2ZjWEN1NkR2YmZlTGJTX3VYQmgxTVBKd3NoNWUxblZzdGJSV2ZzOG5rUlpYVlg4SHo?oc=5",
+      "player": "Dante Moore",
+      "age_hours": 4,
+      "score": 21
+    },
+    {
       "headline": "Ohio State Injury Report: 10 Players Ruled OUT for The Game vs. Michigan",
       "source": "Yahoo Sports",
       "domain": "sports.yahoo.com",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbk1RNHV2Q1dzbUdySllKRFZ4Y0NxS3NTZG9HZkh5UjRkYXFtY2Y0d2pOT2ZOa29IamFPX3NuV3JudjQwNHMzZnVWbFhuN1prOEFTOVpLajlxcy1UUmt5dUtQRWtiUHRtdGVLclFfM011Tlg0QUFWYUZ5bGxyay03clRIWGdqRjMxNXlzeS1LVGozYi1mb3UxeA?oc=5",
       "player": "Julian Sayin",
-      "age_hours": 7,
+      "age_hours": 12,
       "score": 21
     },
     {
-      "headline": "What USC Trojans vs. UCLA Bruins Injury Report Means For Rivalry Showdown",
-      "source": "Sports Illustrated",
-      "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcnJOWnZUSjJUYjdFd0ZyNTZDME5HZDFsX3BPbDd1NkpSTEZHaUt0cXduQVNLS0tBcnF0ZWpGMWo5REpuRHJwd0hFTlpNRzNoTDRMaEFscTA0WV9yMldBYzlVQ1NaLUNJUVoydnJSSkdyeHAyZEdXUWNQREM2S3NfWkdFb1ptMXM3M2FmRFZfR3ZfREVkWE44WQ?oc=5",
-      "player": "Jayden Maiava",
-      "age_hours": 21,
-      "score": 21
-    },
-    {
-      "headline": "Dante Moore injury: Oregon star ruled out vs. UCLA as he continues to recover from concussion",
+      "headline": "What's next for Dante Moore? Oregon QB's injury leaves 2027 NFL Draft, transfer options in play",
       "source": "CBS Sports",
       "domain": "cbssports.com",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNGpDQTdpSi1uMzF6WHE2SmhxMWstRi1nejd5LVFrZkFzbVQzMnpQcWo1emZDaldjdjFTQ081SThnclRDMlRRbGpYSy1RdjJKbnAtaFhSSHhmSjhGLU4tVmtWNUFUcG83cHFZUFIxcXBWdWJjT1IwdkJFSmVMNGY0aU1rbTI1aDJEa3loSTRpZGQ5anJpVUN4ejZnYU42dXFtcW9oUjNUOG1pNnpYZ0VNQWdJQVh3WDc0Zy1sS0ZIeVFKUGExdFV0OVdrTnA0VWlVVmRsZU5QZHJwZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNmJ3dVpjellrQWxZajBMdHdhb1Rfb3dQTkZqZHJ2My1ncHV4NklISFVrblkyODRvbDd6MzN4bVd5ZUhPeE5iNTdESlVVRHlFaTJ4RkFsU1J3TVFjalltU3NPVnFyZTMyS3ZfVjBZZW5Pd2VoUXNqcUMwcHNSNXFkS3BzLWpiOHVfajlfQVVteW1vekxoT1lOR0RnTjN1eDVyUnZjeXlYYw?oc=5",
       "player": "Dante Moore",
-      "age_hours": 1263,
-      "score": 20
+      "age_hours": 788,
+      "score": 19
     },
     {
-      "headline": "Ohio State vs. Michigan: Ranking Every Heisman Trophy Finalist Since 2000",
-      "source": "FOX Sports",
-      "domain": "foxsports.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVnZ0NnIwRU9BNjdScU1NRTFGSENzcjl2UktxYmJOYU0tdXNHOXVrZjhrWjFwTmE5aGVVOFdyQVNMZ1pGYWw3eHc1M3pNWVozYkVTZm81emFuZ1AwRUFkUXJaanVaZUgzaUd4STctNzJ5dUtpM1Y4cG54M3NtQzNIU2tlR2I2ZDV2REl1Z1dhQVF4UdIBkgFBVV95cUxPMXE1RlJ4UGVSaktXMGowLW5tZURQWmg2dlFYSno4VWJTYzFXNExYRC1TbVRUZXJFYTVEdEZfS3dPREMzTTU1WTRnU1NEenFkSW5DQjViMFpnTDR4NEFkUlBIcHVkVHJxb3N0OEs4LVpETThsZGFRWTFpdXJ6MUJUOU15eXZpQ3lVT3dERi1GNzdwUQ?oc=5",
-      "player": "Julian Sayin",
-      "age_hours": 24,
-      "score": 18
-    },
-    {
-      "headline": "Egg Bowl leftovers: A sluggish start, a furious finish and some NFL scout intel",
+      "headline": "A bloody nose, a tackle and Notre Dame QB CJ Carr's unconventional Heisman case",
       "source": "On3",
       "domain": "on3.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONUp5WTkyRGlYS0RQNDRBZnVoLWtXSlRvaG9VdXN5VXhGb3VoeHpyWVNUMXl1TzkyajJJT3BlM1pwRWhDRXRkdEpsazFNOWdSa1NQb1Q0SEd4ME1uMTZZV0NoNWhWUWJKMjBvXzJ5S0FQNFZEU2xfQ3daY2kyQmRCUThsSzZoWWhoQ3g3dUZGQng5NTV0RjlKVTIxZlRXVFVsZnA5eGZVOHlJd09LY1VQdWROeDhXbU1ubFNBemtqVHU0S2c?oc=5",
-      "player": "Trinidad Chambliss",
-      "age_hours": 6,
-      "score": 17
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMnBfUHIwd2VkZkpyc1ozNm1XX1VIMkNHbVpMQTZldlAtT0J5ZnYwOTJwN0JoVGVhNWlrUWNBNGE5UVI2WHhwYUZ6WXlIWTFxb0tVSDdXMVlxaG52aExfajZSRmI3SGMwb2JWb2lTNU5wbVZ2SWpMS095dFd3bFI3aWNWbXo0cWZORy1LT3RtU2xnQUJIdWdUZ3plWlpjMjVFV2NWX3hlTFZqYWk4S3BsQktHMy0talFOaTBOLUdLN2ZPdkdUTllqcTRJbUR4UQ?oc=5",
+      "player": "CJ Carr",
+      "age_hours": 1,
+      "score": 18
     },
     {
       "headline": "Oregon Ducks' Injury Report vs. Washington Huskies Sees No Changes",
@@ -2660,25 +2659,25 @@
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaFp2bjA0QV90RkdjYmtKVVRpVVhZdENFRjlIemt6UkNvXzVrVWZrZVBCTnBpRlJjN1J0UTVLdG1GdGhjUmR3c0tSczZ3Y2ttVTZqaGYwS1FpYkRpczVVdXNObmdfQXZWMF9QSHZYb3Vadmx0M1pVQ0tTRTNLZ1NPM2VSNk5HSXIxMkE4aFVkT0JTZV9wTGhpYUN0cGJsVmk3VE9kYU45TQ?oc=5",
       "player": "Dante Moore",
-      "age_hours": 45,
+      "age_hours": 50,
       "score": 17
     },
     {
-      "headline": "Oregon Ducks' Injury Report Delivers Encouraging Updates Before Washington",
+      "headline": "Dante Moore\u2019s Heisman Odds Change After Concussion",
       "source": "Sports Illustrated",
       "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMXlqSHRlalJWaTJHRE5BTHFPN1dacVUzQjFKVS1ubElVcnNCOVRWT256eDZtc1p4YWRINEhsc1NwLWhsbkNld09ROXNUYjV6TlZMRm9RbEJpMWdNRTIxRmNWbk5JYUg2Mlh5ZXlDOE9RLXNWdXh5cTdXOEUtcVE4SDNDcGVXaUFxLUQ0aGVEbE5YUUgwdndFNzJZbGJqdmx3NURrQlVnNzlnUjUz?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa1o2ODJTUzh6VFpWeThHMmIwanVtZDJMYXJNeGhUSXp1MW0xaHRleVlJSnExNWx4Q2J3djV1S2NCcU83RDFGV01EdHNwZWhlZXpMMlpPTVE1RUtiMUJBUTlJVUFtQzRMUVN1aEpfNmppdE9ydy13NXk4MjZyUF9Lb1VLaXlHeVFWeC1Va3Jn?oc=5",
       "player": "Dante Moore",
-      "age_hours": 69,
+      "age_hours": 1388,
       "score": 17
     },
     {
-      "headline": "CJ Carr checks it down to Jordan Faison for a Notre Dame TD",
+      "headline": "CJ Carr throws a dart to Elijah Burress to pad Notre Dame's lead",
       "source": "ESPN",
       "domain": "espn.com",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0QW5ZSWdYWktnU3F6Mk5XS2NNT096ZHJ6MEFpanRmTnpmWUFadTZXM21WWk5NeXFRRmpIY1hlUUdyNUpTT00wUk5iaGRMd0FKazVTSUhub0JfZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbFFROEZjSDJKV3VxTWcwM3JRQlVyR1VibWQtcmIxbTY0Snp2LUJXTEdyaUgzdFQwOUlsREZsVE1vV0xyRUU3UWstbGxkQTVOdnp3NWdpOC0zN1dkSkV3NDJZYTBxNkJGLWNsSllJZG5fRlpEa1h0S1JjR3luZU01SVZkR0gtS1BNald5d0dNclZka1Q3bDRESlJlMkdOSmRNTWc?oc=5",
       "player": "CJ Carr",
-      "age_hours": 4,
+      "age_hours": 8,
       "score": 17
     }
   ],
@@ -2690,12 +2689,12 @@
       "candidates": [
         {
           "name": "Jeremiah Smith",
-          "pct": 53,
+          "pct": 52,
           "tracked": false
         },
         {
           "name": "Drew Mestemaker",
-          "pct": 35,
+          "pct": 37,
           "tracked": true
         },
         {
@@ -2704,8 +2703,18 @@
           "tracked": true
         },
         {
-          "name": "Arch Manning",
+          "name": "Austin Simmons",
           "pct": 3,
+          "tracked": false
+        },
+        {
+          "name": "Arch Manning",
+          "pct": 2,
+          "tracked": true
+        },
+        {
+          "name": "Dante Moore",
+          "pct": 2,
           "tracked": true
         },
         {
@@ -2717,16 +2726,6 @@
           "name": "Lincoln Kienholz",
           "pct": 2,
           "tracked": false
-        },
-        {
-          "name": "Austin Simmons",
-          "pct": 2,
-          "tracked": false
-        },
-        {
-          "name": "Dante Moore",
-          "pct": 1,
-          "tracked": true
         }
       ],
       "field_pct": 0,
@@ -2739,7 +2738,7 @@
       "candidates": [
         {
           "name": "Miami",
-          "pct": 36,
+          "pct": 38,
           "tracked": false
         },
         {
@@ -2788,7 +2787,7 @@
       "candidates": [
         {
           "name": "Jeremiah Smith",
-          "pct": 92,
+          "pct": 94,
           "tracked": false
         },
         {
