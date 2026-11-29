@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T02:45:03.259526+00:00",
+  "updated_at": "2026-11-29T05:00:29.949344+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -386,10 +386,16 @@
         "kickoff": "2026-11-29T00:30:00.000Z",
         "tbd": false,
         "neutral": false,
-        "state": "scheduled",
-        "label": "vs Washington"
+        "state": "final",
+        "result": "L",
+        "score": "27-33",
+        "label": "L 27-33 vs Washington"
       },
-      "game": null,
+      "game": {
+        "rush_att": 3,
+        "rush_yds": -6,
+        "rush_td": 0
+      },
       "next_game": null,
       "log": [
         {
@@ -1279,10 +1285,23 @@
         "kickoff": "2026-11-28T23:15:00.000Z",
         "tbd": false,
         "neutral": false,
-        "state": "scheduled",
-        "label": "vs Kansas"
+        "state": "final",
+        "result": "W",
+        "score": "49-47",
+        "label": "W 49-47 vs Kansas"
       },
-      "game": null,
+      "game": {
+        "cmp": 23,
+        "att": 44,
+        "pass_yds": 393,
+        "pass_td": 4,
+        "int": 0,
+        "rush_att": 3,
+        "rush_yds": 23,
+        "rush_td": 1,
+        "comp_pct": 52.3,
+        "ypa": 8.9
+      },
       "next_game": null,
       "log": [
         {
@@ -1495,24 +1514,43 @@
           "result": "W",
           "score": "30-27",
           "date": "2026-11-22T03:15:00.000Z"
+        },
+        {
+          "cmp": 23,
+          "att": 44,
+          "pass_yds": 393,
+          "pass_td": 4,
+          "int": 0,
+          "rush_att": 3,
+          "rush_yds": 23,
+          "rush_td": 1,
+          "comp_pct": 52.3,
+          "ypa": 8.9,
+          "event_id": "401856877",
+          "week": 13,
+          "opponent": "Kansas",
+          "home_away": "vs",
+          "result": "W",
+          "score": "49-47",
+          "date": "2026-11-28T23:15:00.000Z"
         }
       ],
       "season": {
-        "games": 11,
-        "record": "7-4",
-        "cmp": 263,
-        "att": 391,
-        "comp_pct": 67.3,
-        "pass_yds": 3533,
+        "games": 12,
+        "record": "8-4",
+        "cmp": 286,
+        "att": 435,
+        "comp_pct": 65.7,
+        "pass_yds": 3926,
         "ypa": 9.0,
-        "pass_td": 30,
+        "pass_td": 34,
         "int": 11,
-        "td_int": "30-11",
-        "rush_yds": 158,
-        "rush_td": 4,
-        "total_td": 34,
-        "ypg": 321,
-        "rating": 162.9,
+        "td_int": "34-11",
+        "rush_yds": 181,
+        "rush_td": 5,
+        "total_td": 39,
+        "ypg": 327,
+        "rating": 162.3,
         "epa_per_play": 0.292
       }
     },
@@ -2609,13 +2647,13 @@
   ],
   "news": [
     {
-      "headline": "Dante Moore suffered concussion, but no additional injuries on hit that sent him to hospital",
-      "source": "The New York Times",
-      "domain": "nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRGpKbFdVZlJzNjVJNVZwempQbGcwcEMtSTFIaV91bm92T2dBaHpLZXNYS3d0SFMwazlYQTBZZ1NISldObzFfbEN3dUdocTU0VkhGR2R6NElyQWE3RVVycDV5Zlp5UXRCUGVTd1pPbVMxcmhDVVBIRGNEcVJJTms0UUhYcE9uc3hDTnJ1X1RmOEZ1YjJIc0JmMjVfVQ?oc=5",
-      "player": "Dante Moore",
-      "age_hours": 1484,
-      "score": 22
+      "headline": "Two more starters OUT for Notre Dame against Syracuse | Pregame injury report",
+      "source": "On3",
+      "domain": "on3.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMWotczEtanUxRUpBbjU2dUdSLTRBTTYyQ0NDZkNnSzIwSkg2U2ZVQXdLanVuMHRqQTc4XzZRN2lCRmlNMnZsQTFsSHZHSEhycG9tbGMxbEVRVkpVRDk3MzFuSDBvQjFScWVKZkh1MXNGZ3ZqUlBRcG05dXJnb2ttRjBEZjJuSERsUW5FNmVnSDZwUl9sdTlvamlqZVh4U2swQ1dabXc4YTdZalN0WThReElpQ0xxR2wxOGRkc0FSbXJ4M0otR3ZzV1l3cmstQQ?oc=5",
+      "player": "CJ Carr",
+      "age_hours": 13,
+      "score": 27
     },
     {
       "headline": "Oregon Ducks Final Injury Report Updates Jordon Davison's Status",
@@ -2623,7 +2661,7 @@
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSllGMUlOMXdyZUtfaUtFUkZqSVV3THF6ZzY5enNwTHlpekRJZGdyNS0xOUZHV1lTYmo4U2JHU2oxYlcwTkREWERVM2RQX2lSd2tqRUlmSXFFcWIxdHVzMk11blpkVVNKVVBhSVY5S0pHeUhUMUZvZ2ZjWEN1NkR2YmZlTGJTX3VYQmgxTVBKd3NoNWUxblZzdGJSV2ZzOG5rUlpYVlg4SHo?oc=5",
       "player": "Dante Moore",
-      "age_hours": 4,
+      "age_hours": 6,
       "score": 21
     },
     {
@@ -2632,17 +2670,17 @@
       "domain": "sports.yahoo.com",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbk1RNHV2Q1dzbUdySllKRFZ4Y0NxS3NTZG9HZkh5UjRkYXFtY2Y0d2pOT2ZOa29IamFPX3NuV3JudjQwNHMzZnVWbFhuN1prOEFTOVpLajlxcy1UUmt5dUtQRWtiUHRtdGVLclFfM011Tlg0QUFWYUZ5bGxyay03clRIWGdqRjMxNXlzeS1LVGozYi1mb3UxeA?oc=5",
       "player": "Julian Sayin",
-      "age_hours": 12,
+      "age_hours": 14,
       "score": 21
     },
     {
-      "headline": "What's next for Dante Moore? Oregon QB's injury leaves 2027 NFL Draft, transfer options in play",
+      "headline": "Dante Moore injury: Oregon star ruled out vs. UCLA as he continues to recover from concussion",
       "source": "CBS Sports",
       "domain": "cbssports.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNmJ3dVpjellrQWxZajBMdHdhb1Rfb3dQTkZqZHJ2My1ncHV4NklISFVrblkyODRvbDd6MzN4bVd5ZUhPeE5iNTdESlVVRHlFaTJ4RkFsU1J3TVFjalltU3NPVnFyZTMyS3ZfVjBZZW5Pd2VoUXNqcUMwcHNSNXFkS3BzLWpiOHVfajlfQVVteW1vekxoT1lOR0RnTjN1eDVyUnZjeXlYYw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNGpDQTdpSi1uMzF6WHE2SmhxMWstRi1nejd5LVFrZkFzbVQzMnpQcWo1emZDaldjdjFTQ081SThnclRDMlRRbGpYSy1RdjJKbnAtaFhSSHhmSjhGLU4tVmtWNUFUcG83cHFZUFIxcXBWdWJjT1IwdkJFSmVMNGY0aU1rbTI1aDJEa3loSTRpZGQ5anJpVUN4ejZnYU42dXFtcW9oUjNUOG1pNnpYZ0VNQWdJQVh3WDc0Zy1sS0ZIeVFKUGExdFV0OVdrTnA0VWlVVmRsZU5QZHJwZw?oc=5",
       "player": "Dante Moore",
-      "age_hours": 788,
-      "score": 19
+      "age_hours": 1270,
+      "score": 20
     },
     {
       "headline": "A bloody nose, a tackle and Notre Dame QB CJ Carr's unconventional Heisman case",
@@ -2650,7 +2688,7 @@
       "domain": "on3.com",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMnBfUHIwd2VkZkpyc1ozNm1XX1VIMkNHbVpMQTZldlAtT0J5ZnYwOTJwN0JoVGVhNWlrUWNBNGE5UVI2WHhwYUZ6WXlIWTFxb0tVSDdXMVlxaG52aExfajZSRmI3SGMwb2JWb2lTNU5wbVZ2SWpMS095dFd3bFI3aWNWbXo0cWZORy1LT3RtU2xnQUJIdWdUZ3plWlpjMjVFV2NWX3hlTFZqYWk4S3BsQktHMy0talFOaTBOLUdLN2ZPdkdUTllqcTRJbUR4UQ?oc=5",
       "player": "CJ Carr",
-      "age_hours": 1,
+      "age_hours": 4,
       "score": 18
     },
     {
@@ -2659,23 +2697,23 @@
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaFp2bjA0QV90RkdjYmtKVVRpVVhZdENFRjlIemt6UkNvXzVrVWZrZVBCTnBpRlJjN1J0UTVLdG1GdGhjUmR3c0tSczZ3Y2ttVTZqaGYwS1FpYkRpczVVdXNObmdfQXZWMF9QSHZYb3Vadmx0M1pVQ0tTRTNLZ1NPM2VSNk5HSXIxMkE4aFVkT0JTZV9wTGhpYUN0cGJsVmk3VE9kYU45TQ?oc=5",
       "player": "Dante Moore",
-      "age_hours": 50,
+      "age_hours": 52,
       "score": 17
     },
     {
-      "headline": "Dante Moore\u2019s Heisman Odds Change After Concussion",
-      "source": "Sports Illustrated",
-      "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa1o2ODJTUzh6VFpWeThHMmIwanVtZDJMYXJNeGhUSXp1MW0xaHRleVlJSnExNWx4Q2J3djV1S2NCcU83RDFGV01EdHNwZWhlZXpMMlpPTVE1RUtiMUJBUTlJVUFtQzRMUVN1aEpfNmppdE9ydy13NXk4MjZyUF9Lb1VLaXlHeVFWeC1Va3Jn?oc=5",
-      "player": "Dante Moore",
-      "age_hours": 1388,
+      "headline": "Notre Dame is Playoff-bound after crushing Syracuse. When and where will Irish play next?",
+      "source": "The New York Times",
+      "domain": "nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZHRFc3hCZ2g2Ml9RRDV2WTNuUGNWclpGeURHVzVLUi1zNEowUjFvcVJNMDJaYjJldl9RN3pxQ3BTbUkyNzZMbDRfV3g3WnFYZDN4NmtKdjlfYWFtZDVQb2QxSUxSd0pQTHNIdDczNFhDaG1lWG1ZMTVaU3RjS1RaazFDcWlJQVhMOE04eVI2WG40UUZsVERFSmVOanV4X0FnbUdNMWdR?oc=5",
+      "player": "CJ Carr",
+      "age_hours": 8,
       "score": 17
     },
     {
-      "headline": "CJ Carr throws a dart to Elijah Burress to pad Notre Dame's lead",
+      "headline": "Notre Dame 52-17 Syracuse (Nov 28, 2026) Game Recap",
       "source": "ESPN",
       "domain": "espn.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbFFROEZjSDJKV3VxTWcwM3JRQlVyR1VibWQtcmIxbTY0Snp2LUJXTEdyaUgzdFQwOUlsREZsVE1vV0xyRUU3UWstbGxkQTVOdnp3NWdpOC0zN1dkSkV3NDJZYTBxNkJGLWNsSllJZG5fRlpEa1h0S1JjR3luZU01SVZkR0gtS1BNald5d0dNclZka1Q3bDRESlJlMkdOSmRNTWc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GUU9STE1pQ0lWVHVlMGRlcVJWTGZRUE5HT21FUlBZRGdXQlhiTTRlcTQ0UV9KbGxjRWxVUVJidWJPbmEtN3BGbTJLMGhwXzBLSVBNMHNMbXc0OWFMb3ZpMkJFRGxidXNnQU1jZEtQdw?oc=5",
       "player": "CJ Carr",
       "age_hours": 8,
       "score": 17
@@ -2689,23 +2727,18 @@
       "candidates": [
         {
           "name": "Jeremiah Smith",
-          "pct": 52,
+          "pct": 55,
           "tracked": false
         },
         {
           "name": "Drew Mestemaker",
-          "pct": 37,
+          "pct": 35,
           "tracked": true
         },
         {
           "name": "CJ Carr",
           "pct": 9,
           "tracked": true
-        },
-        {
-          "name": "Austin Simmons",
-          "pct": 3,
-          "tracked": false
         },
         {
           "name": "Arch Manning",
@@ -2719,6 +2752,11 @@
         },
         {
           "name": "Julian Sayin",
+          "pct": 2,
+          "tracked": true
+        },
+        {
+          "name": "Darian Mensah",
           "pct": 2,
           "tracked": true
         },
@@ -2748,7 +2786,7 @@
         },
         {
           "name": "Los Angeles C",
-          "pct": 16,
+          "pct": 14,
           "tracked": false
         },
         {
@@ -2787,13 +2825,18 @@
       "candidates": [
         {
           "name": "Jeremiah Smith",
-          "pct": 94,
+          "pct": 93,
           "tracked": false
         },
         {
           "name": "Devon Dampier",
-          "pct": 7,
+          "pct": 6,
           "tracked": false
+        },
+        {
+          "name": "Darian Mensah",
+          "pct": 2,
+          "tracked": true
         },
         {
           "name": "Julian Sayin",
@@ -2819,11 +2862,6 @@
           "name": "Trinidad Chambliss",
           "pct": 1,
           "tracked": true
-        },
-        {
-          "name": "Ahmad Hardy",
-          "pct": 1,
-          "tracked": false
         }
       ],
       "field_pct": 0,
