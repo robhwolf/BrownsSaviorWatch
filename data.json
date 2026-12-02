@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T01:10:28.586545+00:00",
+  "updated_at": "2026-12-02T10:12:15.849083+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -99,18 +99,8 @@
         "color": "#13294b"
       },
       "status": {
-        "event_id": "401856762",
-        "week": 13,
-        "opponent": "Mississippi State",
-        "opponent_id": 344,
-        "home_away": "vs",
-        "kickoff": "2026-11-27T17:00:00.000Z",
-        "tbd": false,
-        "neutral": false,
-        "state": "final",
-        "result": "W",
-        "score": "41-17",
-        "label": "W 41-17 vs Mississippi State"
+        "state": "idle",
+        "label": "No game this week"
       },
       "game": null,
       "next_game": null,
@@ -1568,18 +1558,8 @@
         "color": "#bf5700"
       },
       "status": {
-        "event_id": "401856756",
-        "week": 13,
-        "opponent": "Texas A&M",
-        "opponent_id": 245,
-        "home_away": "at",
-        "kickoff": "2026-11-28T00:30:00.000Z",
-        "tbd": false,
-        "neutral": false,
-        "state": "final",
-        "result": "W",
-        "score": "16-6",
-        "label": "W 16-6 at Texas A&M"
+        "state": "idle",
+        "label": "No game this week"
       },
       "game": null,
       "next_game": {
@@ -2695,35 +2675,26 @@
       "domain": "nytimes.com",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRGpKbFdVZlJzNjVJNVZwempQbGcwcEMtSTFIaV91bm92T2dBaHpLZXNYS3d0SFMwazlYQTBZZ1NISldObzFfbEN3dUdocTU0VkhGR2R6NElyQWE3RVVycDV5Zlp5UXRCUGVTd1pPbVMxcmhDVVBIRGNEcVJJTms0UUhYcE9uc3hDTnJ1X1RmOEZ1YjJIc0JmMjVfVQ?oc=5",
       "player": "Dante Moore",
-      "age_hours": 1530,
+      "age_hours": 1563,
       "score": 22
     },
     {
-      "headline": "NFL Draft 2027 takeaways: Is Jayden Maiava a Round 1 prospect? Which defenders are rising?",
+      "headline": "2027 NFL Draft QB prospect tiers: Who joins Drew Mestemaker, CJ Carr at top of class?",
       "source": "The New York Times",
       "domain": "nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcEluM0FWTW9tQ1lGdjBDOEc0V2ZTbnppVE0tRVlRYWx5dW9PbmFZQjVlNFJodUpKbGVxM3lGTFR5Nk9pR0Y4N094TTdQSzJGOTRYNU1nOXd2VG9nbWwyQUFrWFNZWXNkQWVNLW9ZYXFYX0gzMTNqcXJ3bnZCNHo2RTRkTklLWEgxMlRMdG5aaTJZaVVqamRR?oc=5",
-      "player": "Jayden Maiava",
-      "age_hours": 12,
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHJ0U3pQa0txcE5sY05lOVVqUWxpRFVPRDhmOEswR2RKczhSZG1xM1V6SFBZSkFnR2FaeUJtZE0wd2VTNUFWeDdod05lMXROc052eTgxZFBXSnpQQnNXS0FPMlBXTktQNGF2VlBId184UURHY0dxOTBtdTZZeElZZU0yMnlIbjdVNFNZQkJKbkwyLWxBX2tMSm5UQXY?oc=5",
+      "player": "CJ Carr",
+      "age_hours": 23,
       "score": 22
     },
     {
-      "headline": "Ole Miss football transfer portal tracker: Who's in, out for Pete Golding in 2027",
-      "source": "The Clarion-Ledger",
-      "domain": "clarionledger.com",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPU2dtNDEzWk9PM0YtdERGQkJnbUwzSFFxSER4TW95ZjZOMTN0M0w5cmZHZFNQYTJoWTJXd1lCYWdHMkZoOEo2RDJVR3RTQlZHVUJfOFdXc0ZVRzdtVDVXRGlrbVItVUkzRlNDcFJKN2daVXJadDdWY2hhbmxKU3FKdFp0VFU3cEFfSjNULVpadkxRT09VbWxNUkJTeWkzc3R2TTIwUllwNXY0QzNHTGsycjZaeERGcWdoeVJDV1ZVOXppSjRGS3hRd3VILTM3ekxMQUg5cFhWYmdvNUk?oc=5",
-      "player": "Trinidad Chambliss",
-      "age_hours": 7,
+      "headline": "Cowboys Insider: Why Drew Mestemaker Should Leave Oklahoma State for NFL Draft",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNEhBQ0lhX2dsN2FyRUozcldqV0hZZXZHMVprcjQ1bGJqcGwzY0RGNFg5NXU4VUVnOEg1eFhqTFoxZTZHYVRrRTJYbXA1ZjBnbnVUQ2hObUtseW1XeWQ2a1FTamR4MTNRQzV6enMzeUhDUVR5d3I2cnZ6VXJ4c0ZiMC1RMHl0WE93a2xqMHlHb01VODU4SHpoZ1RqbHJOcXYwRHJSaVgwUlk5OGM5OUVHZTQycWg3QmY5UVZuZnhJOEM?oc=5",
+      "player": "Drew Mestemaker",
+      "age_hours": 9,
       "score": 20
-    },
-    {
-      "headline": "Oregon QB Dante Moore\u2019s best career move: 2027 NFL Draft vs. 3 transfer portal destinations",
-      "source": "Yahoo Sports",
-      "domain": "sports.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNal80RC1iUEVxdUMzVGVwYUhtdVpVMEJBak1zYUhVUW13LXVUMHltc2RtNExlYzhuZDc0WWNGbG9zZUQ2SGFrYjBYd2ZYdE8tbFNZZGd4TUFESVl1TTcwWVdmRVdvdTJMNGpjZE1oSVN0cUp6bkliWWZyN2lGSXlDNzhCMi1rV25hams1WWE2RWNBdUJ4Y3Vn?oc=5",
-      "player": "Dante Moore",
-      "age_hours": 6,
-      "score": 19
     },
     {
       "headline": "What's next for Dante Moore? Oregon QB's injury leaves 2027 NFL Draft, transfer options in play",
@@ -2731,16 +2702,25 @@
       "domain": "cbssports.com",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNmJ3dVpjellrQWxZajBMdHdhb1Rfb3dQTkZqZHJ2My1ncHV4NklISFVrblkyODRvbDd6MzN4bVd5ZUhPeE5iNTdESlVVRHlFaTJ4RkFsU1J3TVFjalltU3NPVnFyZTMyS3ZfVjBZZW5Pd2VoUXNqcUMwcHNSNXFkS3BzLWpiOHVfajlfQVVteW1vekxoT1lOR0RnTjN1eDVyUnZjeXlYYw?oc=5",
       "player": "Dante Moore",
-      "age_hours": 834,
+      "age_hours": 867,
       "score": 19
     },
     {
-      "headline": "Oregon Ducks Final Injury Report Updates Jordon Davison's Status",
-      "source": "Sports Illustrated",
-      "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSllGMUlOMXdyZUtfaUtFUkZqSVV3THF6ZzY5enNwTHlpekRJZGdyNS0xOUZHV1lTYmo4U2JHU2oxYlcwTkREWERVM2RQX2lSd2tqRUlmSXFFcWIxdHVzMk11blpkVVNKVVBhSVY5S0pHeUhUMUZvZ2ZjWEN1NkR2YmZlTGJTX3VYQmgxTVBKd3NoNWUxblZzdGJSV2ZzOG5rUlpYVlg4SHo?oc=5",
+      "headline": "NFL Draft 2027 takeaways: Is Jayden Maiava a Round 1 prospect? Which defenders are rising?",
+      "source": "The New York Times",
+      "domain": "nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcEluM0FWTW9tQ1lGdjBDOEc0V2ZTbnppVE0tRVlRYWx5dW9PbmFZQjVlNFJodUpKbGVxM3lGTFR5Nk9pR0Y4N094TTdQSzJGOTRYNU1nOXd2VG9nbWwyQUFrWFNZWXNkQWVNLW9ZYXFYX0gzMTNqcXJ3bnZCNHo2RTRkTklLWEgxMlRMdG5aaTJZaVVqamRR?oc=5",
+      "player": "Jayden Maiava",
+      "age_hours": 50,
+      "score": 18
+    },
+    {
+      "headline": "Oregon QB Dante Moore beat GTA VI within 2 weeks of release",
+      "source": "ESPN",
+      "domain": "espn.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVl9sVWVfRWhMTmwwaVdnRnBob2ZoQ2NEU20wLWY0ZzE3alZvLV9EbGJITG5tUjlwYVBTX05XOXJ2c1BOLWJLWFRTT1ZuWGRuVC1aN3phWjJYRVdsdEVDYW13MjZ2dUdoYkFRNmFCNm1ab3ZpZkZhLUtYeGxrMDB0OF96TVV3LWlYZHJMb3I0eVRwRU9EdWwtWlRISQ?oc=5",
       "player": "Dante Moore",
-      "age_hours": 51,
+      "age_hours": 11,
       "score": 17
     },
     {
@@ -2749,7 +2729,7 @@
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa1o2ODJTUzh6VFpWeThHMmIwanVtZDJMYXJNeGhUSXp1MW0xaHRleVlJSnExNWx4Q2J3djV1S2NCcU83RDFGV01EdHNwZWhlZXpMMlpPTVE1RUtiMUJBUTlJVUFtQzRMUVN1aEpfNmppdE9ydy13NXk4MjZyUF9Lb1VLaXlHeVFWeC1Va3Jn?oc=5",
       "player": "Dante Moore",
-      "age_hours": 1434,
+      "age_hours": 1467,
       "score": 17
     },
     {
@@ -2758,7 +2738,7 @@
       "domain": "nytimes.com",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcFBMenFJckFDU3NwdVlBYVIyMXZVdlFfQkJUS0NVNXFvaEx6MzAyQjYyN1ZlWkVpd2pJYUdmSDdCYnRVWlFPSVIyVVpEOEVyUHJSejQtSXVGd1FGLVg5ZWhPT2JHLV9oLU5EVmtzYnY1Mm5hRUZGbTdSSjNiR0t3OENqUnZhb2FZZ2hDTEhNdzIxdnMtNXpJZ1BGYmROT1RPMkZ3amZmOA?oc=5",
       "player": "Darian Mensah",
-      "age_hours": 13,
+      "age_hours": 21,
       "score": 17
     }
   ],
@@ -2770,12 +2750,12 @@
       "candidates": [
         {
           "name": "Jeremiah Smith",
-          "pct": 47,
+          "pct": 52,
           "tracked": false
         },
         {
           "name": "Drew Mestemaker",
-          "pct": 36,
+          "pct": 35,
           "tracked": true
         },
         {
@@ -2785,27 +2765,27 @@
         },
         {
           "name": "Arch Manning",
-          "pct": 7,
-          "tracked": true
-        },
-        {
-          "name": "Trinidad Chambliss",
-          "pct": 3,
-          "tracked": true
-        },
-        {
-          "name": "Austin Simmons",
-          "pct": 3,
-          "tracked": false
-        },
-        {
-          "name": "Dante Moore",
-          "pct": 2,
+          "pct": 4,
           "tracked": true
         },
         {
           "name": "Julian Sayin",
           "pct": 2,
+          "tracked": true
+        },
+        {
+          "name": "Lincoln Kienholz",
+          "pct": 2,
+          "tracked": false
+        },
+        {
+          "name": "Austin Simmons",
+          "pct": 2,
+          "tracked": false
+        },
+        {
+          "name": "Dante Moore",
+          "pct": 1,
           "tracked": true
         }
       ],
@@ -2819,22 +2799,17 @@
       "candidates": [
         {
           "name": "Miami",
-          "pct": 40,
+          "pct": 49,
           "tracked": false
         },
         {
           "name": "Tennessee",
-          "pct": 30,
+          "pct": 28,
           "tracked": false
         },
         {
           "name": "Los Angeles C",
-          "pct": 15,
-          "tracked": false
-        },
-        {
-          "name": "New York J",
-          "pct": 7,
+          "pct": 12,
           "tracked": false
         },
         {
@@ -2854,6 +2829,11 @@
         },
         {
           "name": "Cleveland",
+          "pct": 2,
+          "tracked": false
+        },
+        {
+          "name": "Las Vegas",
           "pct": 2,
           "tracked": false
         }
@@ -2971,7 +2951,7 @@
       "scoreboard call failed - live status unavailable this run"
     ],
     "games_seen": 902,
-    "games_matched": 10,
+    "games_matched": 8,
     "teams_resolved": 10,
     "live_available": false,
     "live_games_now": 0
