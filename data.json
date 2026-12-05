@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T14:59:26.034410+00:00",
+  "updated_at": "2026-12-05T22:04:46.641251+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -757,22 +757,24 @@
         "kickoff": "2026-12-05T17:00:00.000Z",
         "tbd": false,
         "neutral": true,
-        "state": "scheduled",
-        "label": "vs Wake Forest"
+        "state": "final",
+        "result": "L",
+        "score": "31-34",
+        "label": "L 31-34 vs Wake Forest"
       },
-      "game": null,
-      "next_game": {
-        "event_id": "401858318",
-        "week": 14,
-        "opponent": "Wake Forest",
-        "opponent_id": 154,
-        "home_away": "vs",
-        "kickoff": "2026-12-05T17:00:00.000Z",
-        "tbd": false,
-        "neutral": true,
-        "state": "scheduled",
-        "label": "vs Wake Forest"
+      "game": {
+        "cmp": 28,
+        "att": 32,
+        "pass_yds": 222,
+        "pass_td": 2,
+        "int": 0,
+        "rush_att": 7,
+        "rush_yds": 28,
+        "rush_td": 0,
+        "comp_pct": 87.5,
+        "ypa": 6.9
       },
+      "next_game": null,
       "log": [
         {
           "cmp": 27,
@@ -1001,24 +1003,43 @@
           "result": "W",
           "score": "45-11",
           "date": "2026-11-28T17:00:00.000Z"
+        },
+        {
+          "cmp": 28,
+          "att": 32,
+          "pass_yds": 222,
+          "pass_td": 2,
+          "int": 0,
+          "rush_att": 7,
+          "rush_yds": 28,
+          "rush_td": 0,
+          "comp_pct": 87.5,
+          "ypa": 6.9,
+          "event_id": "401858318",
+          "week": 14,
+          "opponent": "Wake Forest",
+          "home_away": "vs",
+          "result": "L",
+          "score": "31-34",
+          "date": "2026-12-05T17:00:00.000Z"
         }
       ],
       "season": {
-        "games": 12,
-        "record": "11-1",
-        "cmp": 296,
-        "att": 394,
-        "comp_pct": 75.1,
-        "pass_yds": 3792,
-        "ypa": 9.6,
-        "pass_td": 34,
+        "games": 13,
+        "record": "11-2",
+        "cmp": 324,
+        "att": 426,
+        "comp_pct": 76.1,
+        "pass_yds": 4014,
+        "ypa": 9.4,
+        "pass_td": 36,
         "int": 4,
-        "td_int": "34-4",
-        "rush_yds": 164,
+        "td_int": "36-4",
+        "rush_yds": 192,
         "rush_td": 2,
-        "total_td": 36,
-        "ypg": 316,
-        "rating": 182.4,
+        "total_td": 38,
+        "ypg": 309,
+        "rating": 181.2,
         "epa_per_play": 0.539
       }
     },
@@ -1491,18 +1512,7 @@
         "label": "at Georgia"
       },
       "game": null,
-      "next_game": {
-        "event_id": "401869545",
-        "week": 14,
-        "opponent": "Georgia",
-        "opponent_id": 61,
-        "home_away": "at",
-        "kickoff": "2026-12-05T21:00:00.000Z",
-        "tbd": false,
-        "neutral": true,
-        "state": "scheduled",
-        "label": "at Georgia"
-      },
+      "next_game": null,
       "log": [
         {
           "cmp": 20,
@@ -2536,13 +2546,13 @@
   ],
   "news": [
     {
-      "headline": "USC Trojans Named Team to Watch in 'Weird' Transfer Portal Quarterback Market",
+      "headline": "Final Texas-Georgia Injury Report for the SEC Championship Game",
       "source": "Sports Illustrated",
       "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU183YnR3WklKU1ZPVW84Q1M2Ukt5U0JGd2Y1aTJNSm4zTEhnVHZLWmhLMkZxTVZFaE1iWmNGUWhBRzNudi1SV1BJdkMweUpqWm4xRGZTalNfazRWbmJMSFZSbHZNSFVQcEhkRlR1Z2oxaUpCblBweWxVU1pJUzNBdHJjamE4TjFYRno2T1FZTkpKb2htRXlEZ01oTElsRHhJcVctc2FvOHNXZw?oc=5",
-      "player": "Jayden Maiava",
-      "age_hours": 14,
-      "score": 20
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRlVydW11a19TRWRjdjhGYk5fdXZGUGhoYkxlTko4U0R3Z1FPUzZ0WjllY2tSM0tiOTVfN3l5UG94endfZVc3dGFCUnBBb2hhdkFIWWNOajJ2NmtFQzJLdmt1M0hqRE9DLUdtS2pUdUJQdExUbkdGRGk3WGtEZHIyb3VqblhtVk00dVBrZWJGc0ZscVY2bmlEQzJEc25QV0lRVVBR?oc=5",
+      "player": "Arch Manning",
+      "age_hours": 2,
+      "score": 21
     },
     {
       "headline": "What's next for Dante Moore? Oregon QB's injury leaves 2027 NFL Draft, transfer options in play",
@@ -2550,7 +2560,7 @@
       "domain": "cbssports.com",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNmJ3dVpjellrQWxZajBMdHdhb1Rfb3dQTkZqZHJ2My1ncHV4NklISFVrblkyODRvbDd6MzN4bVd5ZUhPeE5iNTdESlVVRHlFaTJ4RkFsU1J3TVFjalltU3NPVnFyZTMyS3ZfVjBZZW5Pd2VoUXNqcUMwcHNSNXFkS3BzLWpiOHVfajlfQVVteW1vekxoT1lOR0RnTjN1eDVyUnZjeXlYYw?oc=5",
       "player": "Dante Moore",
-      "age_hours": 944,
+      "age_hours": 951,
       "score": 19
     },
     {
@@ -2559,7 +2569,7 @@
       "domain": "espn.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTVF3ellReGRtazJyZllZNXRwcDBlQmVFZFF2blVDMU9kUDRMSG1RR2xFTWgydjRLZlR5ZlY1LTFGcUNZZC01OG5ndVk3Y0tzcF9zWW1IX3d4dGhPNnlqbnU2TkNjb1M5TlJackRya2J5a1p6ekZrRVViX0U1czI3UGRwd3NoeEtGRlZPR0ZyNTBnWmlQemljS2IwU20tbmVyRC03cEk4aTlhV1dMNXFTREFn?oc=5",
       "player": "Dante Moore",
-      "age_hours": 968,
+      "age_hours": 975,
       "score": 16
     },
     {
@@ -2568,7 +2578,7 @@
       "domain": "espn.com",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRHNWTVREOTAxTnFnSllXclh0ZmxHaE5qSDhSMnF5Ny02Q0htb214T1VTOGtlUU9iYkNkdnQ3dDg0SnN5YXRXT3BlRmFqYWhSQWJxUExhUWxhbEhseFBTSDctRUdsVTg3UDJjTEdlUWVnZ2daOW80XzNSVjJXTURtdjNQdm5Eckl1QmpiUmFWemtrUUNCN09WUnlJR3VBMGRFcXJzQlJHdDhXRmdXTUE?oc=5",
       "player": "Julian Sayin",
-      "age_hours": 1184,
+      "age_hours": 1191,
       "score": 16
     }
   ],
@@ -2580,22 +2590,22 @@
       "candidates": [
         {
           "name": "Jeremiah Smith",
-          "pct": 48,
+          "pct": 42,
           "tracked": false
         },
         {
           "name": "Drew Mestemaker",
-          "pct": 41,
+          "pct": 40,
           "tracked": true
         },
         {
           "name": "CJ Carr",
-          "pct": 12,
+          "pct": 11,
           "tracked": true
         },
         {
           "name": "Arch Manning",
-          "pct": 4,
+          "pct": 3,
           "tracked": true
         },
         {
@@ -2634,12 +2644,12 @@
         },
         {
           "name": "Tennessee",
-          "pct": 27,
+          "pct": 28,
           "tracked": false
         },
         {
           "name": "Los Angeles C",
-          "pct": 17,
+          "pct": 19,
           "tracked": false
         },
         {
@@ -2678,18 +2688,13 @@
       "candidates": [
         {
           "name": "Jeremiah Smith",
-          "pct": 88,
+          "pct": 89,
           "tracked": false
         },
         {
           "name": "Devon Dampier",
-          "pct": 12,
+          "pct": 9,
           "tracked": false
-        },
-        {
-          "name": "Darian Mensah",
-          "pct": 2,
-          "tracked": true
         },
         {
           "name": "Julian Sayin",
@@ -2715,6 +2720,11 @@
           "name": "Trinidad Chambliss",
           "pct": 1,
           "tracked": true
+        },
+        {
+          "name": "Ahmad Hardy",
+          "pct": 1,
+          "tracked": false
         }
       ],
       "field_pct": 0,
