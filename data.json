@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T05:18:21.793815+00:00",
+  "updated_at": "2026-12-06T15:01:21.232814+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -2578,31 +2578,13 @@
   ],
   "news": [
     {
-      "headline": "Final Texas-Georgia Injury Report for the SEC Championship Game",
-      "source": "Sports Illustrated",
-      "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRlVydW11a19TRWRjdjhGYk5fdXZGUGhoYkxlTko4U0R3Z1FPUzZ0WjllY2tSM0tiOTVfN3l5UG94endfZVc3dGFCUnBBb2hhdkFIWWNOajJ2NmtFQzJLdmt1M0hqRE9DLUdtS2pUdUJQdExUbkdGRGk3WGtEZHIyb3VqblhtVk00dVBrZWJGc0ZscVY2bmlEQzJEc25QV0lRVVBR?oc=5",
-      "player": "Arch Manning",
-      "age_hours": 9,
-      "score": 21
-    },
-    {
       "headline": "What's next for Dante Moore? Oregon QB's injury leaves 2027 NFL Draft, transfer options in play",
       "source": "CBS Sports",
       "domain": "cbssports.com",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNmJ3dVpjellrQWxZajBMdHdhb1Rfb3dQTkZqZHJ2My1ncHV4NklISFVrblkyODRvbDd6MzN4bVd5ZUhPeE5iNTdESlVVRHlFaTJ4RkFsU1J3TVFjalltU3NPVnFyZTMyS3ZfVjBZZW5Pd2VoUXNqcUMwcHNSNXFkS3BzLWpiOHVfajlfQVVteW1vekxoT1lOR0RnTjN1eDVyUnZjeXlYYw?oc=5",
       "player": "Dante Moore",
-      "age_hours": 958,
+      "age_hours": 968,
       "score": 19
-    },
-    {
-      "headline": "OPINION: Cristobal's tight decisions that failed were influenced by Miami Hurricanes defensive struggles as Miami fails to win ACC Championship",
-      "source": "On3",
-      "domain": "on3.com",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPaXVfeHhPTGhpQnVGclJxSUNoa2N3Qy1wbzF4bV9Ga2g5c0VTY3ZxbEpDaC1iOFhNV2ZkRTNZSXB0XzkxMFpFYk56ZURYdE04bHpnRFlTWG1rYWtiZHpaZGhJd1VBazJUbHhyWWdmR0o3Z1lGaWY4V2RNYVE1OVhPdHpvSmNGem5aTjhMYzZlakswVTZGdHVvV2owVGEyZUJFR2F3VWplb1I4NXpOaE4xZmVjWGtjcVFQMmVvbFdocFBLZ3MxN2hWZlVMaGlySDl5LVloZTN4UEtUUmx1RG5RMzdmSjZuUTZPdmxFMmZFbjV0WEtqWXlvUV9yZUZveVlCS0FMWnVBLWVEYmxTeENMMmRkXzdlMGVzNFE?oc=5",
-      "player": "Darian Mensah",
-      "age_hours": 4,
-      "score": 17
     },
     {
       "headline": "Georgia holds off Texas, wins third straight SEC title",
@@ -2610,7 +2592,7 @@
       "domain": "espn.com",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUl4cE45elFxMDRDTlNIV3NTTnVBdTJVZUZOX3N4SFRmSTlWYjFTdmpZa0FGczNxZ1dMQVpCaXR2V0VBY2VienczY1lRLUYtX1ZJekc0eUxYSXZPMFBzWTRFcjFaVnBBb2otNnc2bHNlLTRuYS1rSmFFSGpaM2Y3bHRIRGtUb3lIQzdMQnlGcU5kX3h3Z0sxLXNOXzRsLUFfUnF0U1V4RXBLZjg?oc=5",
       "player": "Arch Manning",
-      "age_hours": 4,
+      "age_hours": 14,
       "score": 17
     },
     {
@@ -2619,26 +2601,17 @@
       "domain": "nytimes.com",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNVB2cC1sazY4bVlXVjM1dmhvQTA4Rm9OSW9yVF9JbzNZQTlWd0lMc01iVGxjbVIzc0F0elpvRDE2X2U0UEExYWtVNUhnSk92VFZYMWVja2xlS3Y1UF9XZ1ZpLTlxYkdWRTVPMGZuSkZLeXl6WEkza3pjLTE0eGVjWU1IeUJxTC1QOFhkVDFyTDI1eUZJc0NfMEctUQ?oc=5",
       "player": "Arch Manning",
-      "age_hours": 1,
-      "score": 17
-    },
-    {
-      "headline": "Justin Williams explains how Georgia slowed down Texas",
-      "source": "ESPN",
-      "domain": "espn.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaDZWUlhjUlNORHduc1BNQkRMMk1yRnFrTjY2eTlkS3hoUjZEdENEYmROZGpkcEl0ME05OWdNNE5HQWRKbkNqUnN1QXB4aFRNTjJIZkpfTnA1WnU3dXNLOExnNW1iYTY5ZUNqaXhxNmc5MW5mY1FuNmRyZEFOZnFtczM2dXlreHI1ZFZISm1KVVE2V0pPd0l4V3pTNA?oc=5",
-      "player": "Arch Manning",
       "age_hours": 3,
       "score": 17
     },
     {
-      "headline": "Eagles mock draft analysis: Would Dylan Stewart and Trinidad Chambliss make sense?",
-      "source": "The New York Times",
-      "domain": "nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeXNDRU4zUUxCaXNaMmRiSk9yVUVWd3JqMHBsWlM4cC1OX1c5d3I0cmRPNWRCS093NmducjdYNHVrU2diWGI3S3ZDMFFYRFNKRDdtZGZpLXJyTm14WnY5eU5DZ1Q5NzlKZHB3dDdWdzREaGc2djBDZXNvNE4tZnF5cm9tUmRjNkM3UWVPT0t5YUpSeTF2cjBzb0FKby1kekVwTXduUVJR?oc=5",
-      "player": "Trinidad Chambliss",
-      "age_hours": 66,
-      "score": 16
+      "headline": "No. 1 Georgia beats No. 5 Texas 34-17 to close out SEC title game era with 3rd straight championship",
+      "source": "ESPN",
+      "domain": "espn.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80VmZNOE54Uk9GXzhJdVRYSkNVZHUxT1dsMlBDbXJoU0ZYN19kNXF0cnlSOUdrTF9KbUZUdERZaTBEUmY0WlNTQWJpTkQzenBXOU93bTV5Y1hFSnZiLXRWSXR3bjdxaWw2QjlzVQ?oc=5",
+      "player": "Arch Manning",
+      "age_hours": 3,
+      "score": 17
     },
     {
       "headline": "Oregon QB Dante Moore (concussion) not expected to return this season",
@@ -2646,7 +2619,34 @@
       "domain": "espn.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTVF3ellReGRtazJyZllZNXRwcDBlQmVFZFF2blVDMU9kUDRMSG1RR2xFTWgydjRLZlR5ZlY1LTFGcUNZZC01OG5ndVk3Y0tzcF9zWW1IX3d4dGhPNnlqbnU2TkNjb1M5TlJackRya2J5a1p6ekZrRVViX0U1czI3UGRwd3NoeEtGRlZPR0ZyNTBnWmlQemljS2IwU20tbmVyRC03cEk4aTlhV1dMNXFTREFn?oc=5",
       "player": "Dante Moore",
-      "age_hours": 982,
+      "age_hours": 992,
+      "score": 16
+    },
+    {
+      "headline": "Oregon quarterback Dante Moore sustains concussion from hit at USC",
+      "source": "ESPN",
+      "domain": "espn.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRUpXNENsSGl1RFdXb056OGpZZ25oei15Ny1mNXBKY3FLNVNqaG9HU2NmUTNqbm9Iczgza0lFNktNUU9neEpKMnZ0Y0QtZ2kta2RUNkhGa21Sb0tZS2R5Z2hIeEhJOXJMRWlCcmlIdFFlSG9BMlNOeUNpMmo5YVVzRXBlbTRmVm9GbVl0TjFXQk95Nk5XRUk2VElLZ0NCVUNwNDR1dy1UUGZRVkJ2UnQxbUNUOWpzbU0?oc=5",
+      "player": "Dante Moore",
+      "age_hours": 1688,
+      "score": 16
+    },
+    {
+      "headline": "Ohio State QB Julian Sayin out 'several weeks' with shoulder injury",
+      "source": "ESPN",
+      "domain": "espn.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRHNWTVREOTAxTnFnSllXclh0ZmxHaE5qSDhSMnF5Ny02Q0htb214T1VTOGtlUU9iYkNkdnQ3dDg0SnN5YXRXT3BlRmFqYWhSQWJxUExhUWxhbEhseFBTSDctRUdsVTg3UDJjTEdlUWVnZ2daOW80XzNSVjJXTURtdjNQdm5Eckl1QmpiUmFWemtrUUNCN09WUnlJR3VBMGRFcXJzQlJHdDhXRmdXTUE?oc=5",
+      "player": "Julian Sayin",
+      "age_hours": 1208,
+      "score": 16
+    },
+    {
+      "headline": "Oklahoma State\u2019s Big 12 Honorees Reflect Offseason Focus on Transfer Portal",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaVNsX09RaFg4M2JGeGYtMk1Db1hKWDdyZ3lYX1Z5aVcyNWQyV0dxX1F4SG9aT1h6SmM3OGcwSWFOZGJRU2tscmdSY2VXSXdBLTdLR0lQVWtEMFJycEFqMVdWc1JFZllrSjJVb202eGJDWTdmUjJJMm1SaVBRdWVvaG5lSmZSVThHYnRIdzVVZlJLc3ZNb3dRMGpFbTdWeW03V09KcG9tRmgxR09Da2czMUxPaWF1Z2ExT3ByZVZUUQ?oc=5",
+      "player": "Drew Mestemaker",
+      "age_hours": 62,
       "score": 16
     }
   ],
@@ -2658,12 +2658,12 @@
       "candidates": [
         {
           "name": "Jeremiah Smith",
-          "pct": 44,
+          "pct": 45,
           "tracked": false
         },
         {
           "name": "Drew Mestemaker",
-          "pct": 40,
+          "pct": 43,
           "tracked": true
         },
         {
@@ -2673,7 +2673,7 @@
         },
         {
           "name": "Arch Manning",
-          "pct": 3,
+          "pct": 4,
           "tracked": true
         },
         {
@@ -2717,7 +2717,7 @@
         },
         {
           "name": "Los Angeles C",
-          "pct": 17,
+          "pct": 20,
           "tracked": false
         },
         {
@@ -2756,12 +2756,12 @@
       "candidates": [
         {
           "name": "Jeremiah Smith",
-          "pct": 89,
+          "pct": 90,
           "tracked": false
         },
         {
           "name": "Devon Dampier",
-          "pct": 11,
+          "pct": 10,
           "tracked": false
         },
         {
