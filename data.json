@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T03:36:28.883971+00:00",
+  "updated_at": "2026-12-06T05:18:21.793815+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -2583,7 +2583,7 @@
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRlVydW11a19TRWRjdjhGYk5fdXZGUGhoYkxlTko4U0R3Z1FPUzZ0WjllY2tSM0tiOTVfN3l5UG94endfZVc3dGFCUnBBb2hhdkFIWWNOajJ2NmtFQzJLdmt1M0hqRE9DLUdtS2pUdUJQdExUbkdGRGk3WGtEZHIyb3VqblhtVk00dVBrZWJGc0ZscVY2bmlEQzJEc25QV0lRVVBR?oc=5",
       "player": "Arch Manning",
-      "age_hours": 8,
+      "age_hours": 9,
       "score": 21
     },
     {
@@ -2592,7 +2592,7 @@
       "domain": "cbssports.com",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNmJ3dVpjellrQWxZajBMdHdhb1Rfb3dQTkZqZHJ2My1ncHV4NklISFVrblkyODRvbDd6MzN4bVd5ZUhPeE5iNTdESlVVRHlFaTJ4RkFsU1J3TVFjalltU3NPVnFyZTMyS3ZfVjBZZW5Pd2VoUXNqcUMwcHNSNXFkS3BzLWpiOHVfajlfQVVteW1vekxoT1lOR0RnTjN1eDVyUnZjeXlYYw?oc=5",
       "player": "Dante Moore",
-      "age_hours": 957,
+      "age_hours": 958,
       "score": 19
     },
     {
@@ -2601,7 +2601,7 @@
       "domain": "on3.com",
       "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPaXVfeHhPTGhpQnVGclJxSUNoa2N3Qy1wbzF4bV9Ga2g5c0VTY3ZxbEpDaC1iOFhNV2ZkRTNZSXB0XzkxMFpFYk56ZURYdE04bHpnRFlTWG1rYWtiZHpaZGhJd1VBazJUbHhyWWdmR0o3Z1lGaWY4V2RNYVE1OVhPdHpvSmNGem5aTjhMYzZlakswVTZGdHVvV2owVGEyZUJFR2F3VWplb1I4NXpOaE4xZmVjWGtjcVFQMmVvbFdocFBLZ3MxN2hWZlVMaGlySDl5LVloZTN4UEtUUmx1RG5RMzdmSjZuUTZPdmxFMmZFbjV0WEtqWXlvUV9yZUZveVlCS0FMWnVBLWVEYmxTeENMMmRkXzdlMGVzNFE?oc=5",
       "player": "Darian Mensah",
-      "age_hours": 3,
+      "age_hours": 4,
       "score": 17
     },
     {
@@ -2610,7 +2610,16 @@
       "domain": "espn.com",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUl4cE45elFxMDRDTlNIV3NTTnVBdTJVZUZOX3N4SFRmSTlWYjFTdmpZa0FGczNxZ1dMQVpCaXR2V0VBY2VienczY1lRLUYtX1ZJekc0eUxYSXZPMFBzWTRFcjFaVnBBb2otNnc2bHNlLTRuYS1rSmFFSGpaM2Y3bHRIRGtUb3lIQzdMQnlGcU5kX3h3Z0sxLXNOXzRsLUFfUnF0U1V4RXBLZjg?oc=5",
       "player": "Arch Manning",
-      "age_hours": 3,
+      "age_hours": 4,
+      "score": 17
+    },
+    {
+      "headline": "Georgia wanted Arch Manning. It came out a winner with Gunner Stockton instead",
+      "source": "The New York Times",
+      "domain": "nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNVB2cC1sazY4bVlXVjM1dmhvQTA4Rm9OSW9yVF9JbzNZQTlWd0lMc01iVGxjbVIzc0F0elpvRDE2X2U0UEExYWtVNUhnSk92VFZYMWVja2xlS3Y1UF9XZ1ZpLTlxYkdWRTVPMGZuSkZLeXl6WEkza3pjLTE0eGVjWU1IeUJxTC1QOFhkVDFyTDI1eUZJc0NfMEctUQ?oc=5",
+      "player": "Arch Manning",
+      "age_hours": 1,
       "score": 17
     },
     {
@@ -2619,7 +2628,7 @@
       "domain": "espn.com",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaDZWUlhjUlNORHduc1BNQkRMMk1yRnFrTjY2eTlkS3hoUjZEdENEYmROZGpkcEl0ME05OWdNNE5HQWRKbkNqUnN1QXB4aFRNTjJIZkpfTnA1WnU3dXNLOExnNW1iYTY5ZUNqaXhxNmc5MW5mY1FuNmRyZEFOZnFtczM2dXlreHI1ZFZISm1KVVE2V0pPd0l4V3pTNA?oc=5",
       "player": "Arch Manning",
-      "age_hours": 1,
+      "age_hours": 3,
       "score": 17
     },
     {
@@ -2628,7 +2637,7 @@
       "domain": "nytimes.com",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeXNDRU4zUUxCaXNaMmRiSk9yVUVWd3JqMHBsWlM4cC1OX1c5d3I0cmRPNWRCS093NmducjdYNHVrU2diWGI3S3ZDMFFYRFNKRDdtZGZpLXJyTm14WnY5eU5DZ1Q5NzlKZHB3dDdWdzREaGc2djBDZXNvNE4tZnF5cm9tUmRjNkM3UWVPT0t5YUpSeTF2cjBzb0FKby1kekVwTXduUVJR?oc=5",
       "player": "Trinidad Chambliss",
-      "age_hours": 65,
+      "age_hours": 66,
       "score": 16
     },
     {
@@ -2637,16 +2646,7 @@
       "domain": "espn.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTVF3ellReGRtazJyZllZNXRwcDBlQmVFZFF2blVDMU9kUDRMSG1RR2xFTWgydjRLZlR5ZlY1LTFGcUNZZC01OG5ndVk3Y0tzcF9zWW1IX3d4dGhPNnlqbnU2TkNjb1M5TlJackRya2J5a1p6ekZrRVViX0U1czI3UGRwd3NoeEtGRlZPR0ZyNTBnWmlQemljS2IwU20tbmVyRC03cEk4aTlhV1dMNXFTREFn?oc=5",
       "player": "Dante Moore",
-      "age_hours": 981,
-      "score": 16
-    },
-    {
-      "headline": "Oregon quarterback Dante Moore sustains concussion from hit at USC",
-      "source": "ESPN",
-      "domain": "espn.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRUpXNENsSGl1RFdXb056OGpZZ25oei15Ny1mNXBKY3FLNVNqaG9HU2NmUTNqbm9Iczgza0lFNktNUU9neEpKMnZ0Y0QtZ2kta2RUNkhGa21Sb0tZS2R5Z2hIeEhJOXJMRWlCcmlIdFFlSG9BMlNOeUNpMmo5YVVzRXBlbTRmVm9GbVl0TjFXQk95Nk5XRUk2VElLZ0NCVUNwNDR1dy1UUGZRVkJ2UnQxbUNUOWpzbU0?oc=5",
-      "player": "Dante Moore",
-      "age_hours": 1677,
+      "age_hours": 982,
       "score": 16
     }
   ],
@@ -2663,7 +2663,7 @@
         },
         {
           "name": "Drew Mestemaker",
-          "pct": 41,
+          "pct": 40,
           "tracked": true
         },
         {
@@ -2756,7 +2756,7 @@
       "candidates": [
         {
           "name": "Jeremiah Smith",
-          "pct": 90,
+          "pct": 89,
           "tracked": false
         },
         {
