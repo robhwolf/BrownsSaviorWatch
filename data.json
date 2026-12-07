@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T21:37:24.454310+00:00",
+  "updated_at": "2026-12-07T06:26:53.724037+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -2578,22 +2578,22 @@
   ],
   "news": [
     {
+      "headline": "Oregon QB Dante Moore likely out for rest of season following concussion",
+      "source": "The New York Times",
+      "domain": "nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb2YxUlhaQjlpVHBrQ2UxZ3NCbThqVlhUZ1MwVDFtQTB0TFFnbFVXckZlRVNLZXJJVDA5NmJEUWw5WDgzai1xTWhVcGVnb3FmaGQ3UGZmX2E5TDhCNWtQN0lkUnpYTF83SExyTUhoWmQwSlhiTGhZelhSUDFsbzJMZDhCVEpTdFR4TXRTZjdNWU1qT19yMjBrZkF6bWJYdlV1Q2c?oc=5",
+      "player": "Dante Moore",
+      "age_hours": 1007,
+      "score": 22
+    },
+    {
       "headline": "What's next for Dante Moore? Oregon QB's injury leaves 2027 NFL Draft, transfer options in play",
       "source": "CBS Sports",
       "domain": "cbssports.com",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNmJ3dVpjellrQWxZajBMdHdhb1Rfb3dQTkZqZHJ2My1ncHV4NklISFVrblkyODRvbDd6MzN4bVd5ZUhPeE5iNTdESlVVRHlFaTJ4RkFsU1J3TVFjalltU3NPVnFyZTMyS3ZfVjBZZW5Pd2VoUXNqcUMwcHNSNXFkS3BzLWpiOHVfajlfQVVteW1vekxoT1lOR0RnTjN1eDVyUnZjeXlYYw?oc=5",
       "player": "Dante Moore",
-      "age_hours": 975,
+      "age_hours": 983,
       "score": 19
-    },
-    {
-      "headline": "Georgia holds off Texas, wins third straight SEC title",
-      "source": "ESPN",
-      "domain": "espn.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUl4cE45elFxMDRDTlNIV3NTTnVBdTJVZUZOX3N4SFRmSTlWYjFTdmpZa0FGczNxZ1dMQVpCaXR2V0VBY2VienczY1lRLUYtX1ZJekc0eUxYSXZPMFBzWTRFcjFaVnBBb2otNnc2bHNlLTRuYS1rSmFFSGpaM2Y3bHRIRGtUb3lIQzdMQnlGcU5kX3h3Z0sxLXNOXzRsLUFfUnF0U1V4RXBLZjg?oc=5",
-      "player": "Arch Manning",
-      "age_hours": 21,
-      "score": 17
     },
     {
       "headline": "Georgia wanted Arch Manning. It came out a winner with Gunner Stockton instead",
@@ -2601,16 +2601,25 @@
       "domain": "nytimes.com",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNVB2cC1sazY4bVlXVjM1dmhvQTA4Rm9OSW9yVF9JbzNZQTlWd0lMc01iVGxjbVIzc0F0elpvRDE2X2U0UEExYWtVNUhnSk92VFZYMWVja2xlS3Y1UF9XZ1ZpLTlxYkdWRTVPMGZuSkZLeXl6WEkza3pjLTE0eGVjWU1IeUJxTC1QOFhkVDFyTDI1eUZJc0NfMEctUQ?oc=5",
       "player": "Arch Manning",
-      "age_hours": 10,
+      "age_hours": 18,
       "score": 17
     },
     {
-      "headline": "Georgia 34-17 Texas (Dec 5, 2026) Game Recap",
+      "headline": "No. 1 Georgia beats No. 5 Texas 34-17 to close out SEC title game era with 3rd straight championship",
       "source": "ESPN",
       "domain": "espn.com",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80VmZNOE54Uk9GXzhJdVRYSkNVZHUxT1dsMlBDbXJoU0ZYN19kNXF0cnlSOUdrTF9KbUZUdERZaTBEUmY0WlNTQWJpTkQzenBXOU93bTV5Y1hFSnZiLXRWSXR3bjdxaWw2QjlzVQ?oc=5",
       "player": "Arch Manning",
-      "age_hours": 10,
+      "age_hours": 19,
+      "score": 17
+    },
+    {
+      "headline": "USC Quarterback Jayden Maiava's Season by the Numbers: Make or Break NFL Stock?",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLUxGMzlOdjF2ZnVCYXlacEVObXhLZjQta2l3TVJROXN1akhCRmFxbWRvM1pyaW91OTBBQklWVkhfTnJ2VG4xWW1kZ3lhUTRhNW5UMjIwMFVncGhjTlVZNnNkVUJCcDQycmx2Ymkwei16azZTWGt5Nk1pSnVCT3FQV1ZJRmhYeUM5cTd2Y0txaHZ0RWNZa01sR3duTkFLWmxpcTg5bktKZEhNQUlUOUpnak9lSQ?oc=5",
+      "player": "Jayden Maiava",
+      "age_hours": 3,
       "score": 17
     },
     {
@@ -2619,7 +2628,7 @@
       "domain": "espn.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTVF3ellReGRtazJyZllZNXRwcDBlQmVFZFF2blVDMU9kUDRMSG1RR2xFTWgydjRLZlR5ZlY1LTFGcUNZZC01OG5ndVk3Y0tzcF9zWW1IX3d4dGhPNnlqbnU2TkNjb1M5TlJackRya2J5a1p6ekZrRVViX0U1czI3UGRwd3NoeEtGRlZPR0ZyNTBnWmlQemljS2IwU20tbmVyRC03cEk4aTlhV1dMNXFTREFn?oc=5",
       "player": "Dante Moore",
-      "age_hours": 999,
+      "age_hours": 1007,
       "score": 16
     },
     {
@@ -2628,7 +2637,7 @@
       "domain": "espn.com",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRUpXNENsSGl1RFdXb056OGpZZ25oei15Ny1mNXBKY3FLNVNqaG9HU2NmUTNqbm9Iczgza0lFNktNUU9neEpKMnZ0Y0QtZ2kta2RUNkhGa21Sb0tZS2R5Z2hIeEhJOXJMRWlCcmlIdFFlSG9BMlNOeUNpMmo5YVVzRXBlbTRmVm9GbVl0TjFXQk95Nk5XRUk2VElLZ0NCVUNwNDR1dy1UUGZRVkJ2UnQxbUNUOWpzbU0?oc=5",
       "player": "Dante Moore",
-      "age_hours": 1695,
+      "age_hours": 1703,
       "score": 16
     },
     {
@@ -2637,16 +2646,7 @@
       "domain": "espn.com",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRHNWTVREOTAxTnFnSllXclh0ZmxHaE5qSDhSMnF5Ny02Q0htb214T1VTOGtlUU9iYkNkdnQ3dDg0SnN5YXRXT3BlRmFqYWhSQWJxUExhUWxhbEhseFBTSDctRUdsVTg3UDJjTEdlUWVnZ2daOW80XzNSVjJXTURtdjNQdm5Eckl1QmpiUmFWemtrUUNCN09WUnlJR3VBMGRFcXJzQlJHdDhXRmdXTUE?oc=5",
       "player": "Julian Sayin",
-      "age_hours": 1215,
-      "score": 16
-    },
-    {
-      "headline": "Oklahoma State\u2019s Big 12 Honorees Reflect Offseason Focus on Transfer Portal",
-      "source": "Sports Illustrated",
-      "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaVNsX09RaFg4M2JGeGYtMk1Db1hKWDdyZ3lYX1Z5aVcyNWQyV0dxX1F4SG9aT1h6SmM3OGcwSWFOZGJRU2tscmdSY2VXSXdBLTdLR0lQVWtEMFJycEFqMVdWc1JFZllrSjJVb202eGJDWTdmUjJJMm1SaVBRdWVvaG5lSmZSVThHYnRIdzVVZlJLc3ZNb3dRMGpFbTdWeW03V09KcG9tRmgxR09Da2czMUxPaWF1Z2ExT3ByZVZUUQ?oc=5",
-      "player": "Drew Mestemaker",
-      "age_hours": 68,
+      "age_hours": 1223,
       "score": 16
     }
   ],
@@ -2658,17 +2658,17 @@
       "candidates": [
         {
           "name": "Drew Mestemaker",
-          "pct": 46,
+          "pct": 43,
           "tracked": true
         },
         {
           "name": "Jeremiah Smith",
-          "pct": 38,
+          "pct": 39,
           "tracked": false
         },
         {
           "name": "CJ Carr",
-          "pct": 10,
+          "pct": 14,
           "tracked": true
         },
         {
@@ -2707,17 +2707,12 @@
       "candidates": [
         {
           "name": "Miami",
-          "pct": 54,
+          "pct": 50,
           "tracked": false
         },
         {
           "name": "Los Angeles C",
-          "pct": 20,
-          "tracked": false
-        },
-        {
-          "name": "Tennessee",
-          "pct": 8,
+          "pct": 23,
           "tracked": false
         },
         {
@@ -2727,6 +2722,11 @@
         },
         {
           "name": "Indianapolis",
+          "pct": 3,
+          "tracked": false
+        },
+        {
+          "name": "Tennessee",
           "pct": 3,
           "tracked": false
         },
@@ -2746,7 +2746,7 @@
           "tracked": false
         }
       ],
-      "field_pct": 3,
+      "field_pct": 9,
       "field_count": 24
     },
     {
@@ -2756,12 +2756,12 @@
       "candidates": [
         {
           "name": "Jeremiah Smith",
-          "pct": 93,
+          "pct": 94,
           "tracked": false
         },
         {
           "name": "Devon Dampier",
-          "pct": 7,
+          "pct": 5,
           "tracked": false
         },
         {
