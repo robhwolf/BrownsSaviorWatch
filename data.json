@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T06:26:53.724037+00:00",
+  "updated_at": "2026-12-08T01:20:48.240408+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -2578,13 +2578,22 @@
   ],
   "news": [
     {
-      "headline": "Oregon QB Dante Moore likely out for rest of season following concussion",
-      "source": "The New York Times",
-      "domain": "nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb2YxUlhaQjlpVHBrQ2UxZ3NCbThqVlhUZ1MwVDFtQTB0TFFnbFVXckZlRVNLZXJJVDA5NmJEUWw5WDgzai1xTWhVcGVnb3FmaGQ3UGZmX2E5TDhCNWtQN0lkUnpYTF83SExyTUhoWmQwSlhiTGhZelhSUDFsbzJMZDhCVEpTdFR4TXRTZjdNWU1qT19yMjBrZkF6bWJYdlV1Q2c?oc=5",
-      "player": "Dante Moore",
-      "age_hours": 1007,
-      "score": 22
+      "headline": "Wilson's 2027 NFL mock draft: CJ Carr is QB1, Cards trade up for a passer, Eagles load up on offense",
+      "source": "CBS Sports",
+      "domain": "cbssports.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMVgwa2dGX2hUZ2JLMzZSUEdaR1VzTlNmRnAtcDIwVm4wYm5qYXlUcl9vYWR3VVU3a2dEcS1qbHBZd0t1Q3YxRmFGUjZsZHVNR3hoRVJyMFFVWVZEZVNjd21rYlllcm10cFZOR2VHU1o2Nno5T2pBWENfcGJ6cVFtNzFpLXhHdGtJUGEtSEhOQ0tpN1VPS29waG9yZ0MtNWJtczEySmxhYlhvYXNGdnhzRGdxZ1I0U0g4cFE?oc=5",
+      "player": "CJ Carr",
+      "age_hours": 9,
+      "score": 20
+    },
+    {
+      "headline": "Early look at what offensive positions Ohio State might look for in the transfer portal",
+      "source": "247Sports",
+      "domain": "247sports.com",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSzdubG1CNF8xS3lJdzN5bkhUR0lBQXpjZU5reEJYRlA0elFZTjAtd0F4UW13OHZMSG4tQU1ITE9zcFlaQmFSN3prZTh2eWJJT3JWTndzZDRVdU10RU04UjNkT1NEbnppa0tUWmlUQ2lBYWY4RXZsWTdLdUFLamRJQ0xOdTdWclkySkZKcWl5VTlvWnlfNEN2UVRUaWNkU19Bdmt1VUwwWVB5UzhZamxVT0lrWWxEeFNoczlZeXFKN2ZRc3RnUzYyMGpoWS02VVNqNDhkRXVzd2ZSc01mQzRFUmdkOHQxR3R4MU80T0RkR3ZRZlM0N1Zn?oc=5",
+      "player": "Julian Sayin",
+      "age_hours": 7,
+      "score": 20
     },
     {
       "headline": "What's next for Dante Moore? Oregon QB's injury leaves 2027 NFL Draft, transfer options in play",
@@ -2592,35 +2601,8 @@
       "domain": "cbssports.com",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNmJ3dVpjellrQWxZajBMdHdhb1Rfb3dQTkZqZHJ2My1ncHV4NklISFVrblkyODRvbDd6MzN4bVd5ZUhPeE5iNTdESlVVRHlFaTJ4RkFsU1J3TVFjalltU3NPVnFyZTMyS3ZfVjBZZW5Pd2VoUXNqcUMwcHNSNXFkS3BzLWpiOHVfajlfQVVteW1vekxoT1lOR0RnTjN1eDVyUnZjeXlYYw?oc=5",
       "player": "Dante Moore",
-      "age_hours": 983,
+      "age_hours": 1002,
       "score": 19
-    },
-    {
-      "headline": "Georgia wanted Arch Manning. It came out a winner with Gunner Stockton instead",
-      "source": "The New York Times",
-      "domain": "nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNVB2cC1sazY4bVlXVjM1dmhvQTA4Rm9OSW9yVF9JbzNZQTlWd0lMc01iVGxjbVIzc0F0elpvRDE2X2U0UEExYWtVNUhnSk92VFZYMWVja2xlS3Y1UF9XZ1ZpLTlxYkdWRTVPMGZuSkZLeXl6WEkza3pjLTE0eGVjWU1IeUJxTC1QOFhkVDFyTDI1eUZJc0NfMEctUQ?oc=5",
-      "player": "Arch Manning",
-      "age_hours": 18,
-      "score": 17
-    },
-    {
-      "headline": "No. 1 Georgia beats No. 5 Texas 34-17 to close out SEC title game era with 3rd straight championship",
-      "source": "ESPN",
-      "domain": "espn.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80VmZNOE54Uk9GXzhJdVRYSkNVZHUxT1dsMlBDbXJoU0ZYN19kNXF0cnlSOUdrTF9KbUZUdERZaTBEUmY0WlNTQWJpTkQzenBXOU93bTV5Y1hFSnZiLXRWSXR3bjdxaWw2QjlzVQ?oc=5",
-      "player": "Arch Manning",
-      "age_hours": 19,
-      "score": 17
-    },
-    {
-      "headline": "USC Quarterback Jayden Maiava's Season by the Numbers: Make or Break NFL Stock?",
-      "source": "Sports Illustrated",
-      "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLUxGMzlOdjF2ZnVCYXlacEVObXhLZjQta2l3TVJROXN1akhCRmFxbWRvM1pyaW91OTBBQklWVkhfTnJ2VG4xWW1kZ3lhUTRhNW5UMjIwMFVncGhjTlVZNnNkVUJCcDQycmx2Ymkwei16azZTWGt5Nk1pSnVCT3FQV1ZJRmhYeUM5cTd2Y0txaHZ0RWNZa01sR3duTkFLWmxpcTg5bktKZEhNQUlUOUpnak9lSQ?oc=5",
-      "player": "Jayden Maiava",
-      "age_hours": 3,
-      "score": 17
     },
     {
       "headline": "Oregon QB Dante Moore (concussion) not expected to return this season",
@@ -2628,16 +2610,16 @@
       "domain": "espn.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTVF3ellReGRtazJyZllZNXRwcDBlQmVFZFF2blVDMU9kUDRMSG1RR2xFTWgydjRLZlR5ZlY1LTFGcUNZZC01OG5ndVk3Y0tzcF9zWW1IX3d4dGhPNnlqbnU2TkNjb1M5TlJackRya2J5a1p6ekZrRVViX0U1czI3UGRwd3NoeEtGRlZPR0ZyNTBnWmlQemljS2IwU20tbmVyRC03cEk4aTlhV1dMNXFTREFn?oc=5",
       "player": "Dante Moore",
-      "age_hours": 1007,
+      "age_hours": 1026,
       "score": 16
     },
     {
-      "headline": "Oregon quarterback Dante Moore sustains concussion from hit at USC",
-      "source": "ESPN",
-      "domain": "espn.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRUpXNENsSGl1RFdXb056OGpZZ25oei15Ny1mNXBKY3FLNVNqaG9HU2NmUTNqbm9Iczgza0lFNktNUU9neEpKMnZ0Y0QtZ2kta2RUNkhGa21Sb0tZS2R5Z2hIeEhJOXJMRWlCcmlIdFFlSG9BMlNOeUNpMmo5YVVzRXBlbTRmVm9GbVl0TjFXQk95Nk5XRUk2VElLZ0NCVUNwNDR1dy1UUGZRVkJ2UnQxbUNUOWpzbU0?oc=5",
-      "player": "Dante Moore",
-      "age_hours": 1703,
+      "headline": "Heisman Trophy won't go to Darian Mensah. Mario Cristobal made sure of that",
+      "source": "USA Today",
+      "domain": "usatoday.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZjI4MUNYUDBxc2l2UFYwbVFGRzNrLWY0b0FCSDRkbG9HNHBzRmhnV2Y4cWlJWWdDanIxZnl4ZndlVUFtZzlUMlZVVldqNDd1SVNRQWlTVVVWSW5hRXA1QmN0RmZPNm9GUm8zU2drenYtOHFfZmUwOHFvRDlhT1dWRnQ2NGlyRWNTc0dleWQ4eU9zT0JFcUQzZ0JqRXdzbHJlX3JsbUROcENMcm52UjJWdGJfNjByRjNna2hlY2NwZExJU0xBemU0MnZXV2s?oc=5",
+      "player": "Darian Mensah",
+      "age_hours": 5,
       "score": 16
     },
     {
@@ -2646,7 +2628,7 @@
       "domain": "espn.com",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRHNWTVREOTAxTnFnSllXclh0ZmxHaE5qSDhSMnF5Ny02Q0htb214T1VTOGtlUU9iYkNkdnQ3dDg0SnN5YXRXT3BlRmFqYWhSQWJxUExhUWxhbEhseFBTSDctRUdsVTg3UDJjTEdlUWVnZ2daOW80XzNSVjJXTURtdjNQdm5Eckl1QmpiUmFWemtrUUNCN09WUnlJR3VBMGRFcXJzQlJHdDhXRmdXTUE?oc=5",
       "player": "Julian Sayin",
-      "age_hours": 1223,
+      "age_hours": 1242,
       "score": 16
     }
   ],
@@ -2658,28 +2640,28 @@
       "candidates": [
         {
           "name": "Drew Mestemaker",
-          "pct": 43,
+          "pct": 46,
           "tracked": true
         },
         {
           "name": "Jeremiah Smith",
-          "pct": 39,
+          "pct": 38,
           "tracked": false
         },
         {
           "name": "CJ Carr",
-          "pct": 14,
-          "tracked": true
-        },
-        {
-          "name": "Arch Manning",
-          "pct": 4,
+          "pct": 9,
           "tracked": true
         },
         {
           "name": "Austin Simmons",
-          "pct": 3,
+          "pct": 9,
           "tracked": false
+        },
+        {
+          "name": "Arch Manning",
+          "pct": 5,
+          "tracked": true
         },
         {
           "name": "Julian Sayin",
@@ -2712,7 +2694,12 @@
         },
         {
           "name": "Los Angeles C",
-          "pct": 23,
+          "pct": 33,
+          "tracked": false
+        },
+        {
+          "name": "Tennessee",
+          "pct": 10,
           "tracked": false
         },
         {
@@ -2722,11 +2709,6 @@
         },
         {
           "name": "Indianapolis",
-          "pct": 3,
-          "tracked": false
-        },
-        {
-          "name": "Tennessee",
           "pct": 3,
           "tracked": false
         },
@@ -2746,7 +2728,7 @@
           "tracked": false
         }
       ],
-      "field_pct": 9,
+      "field_pct": 0,
       "field_count": 24
     },
     {
@@ -2756,47 +2738,27 @@
       "candidates": [
         {
           "name": "Jeremiah Smith",
-          "pct": 94,
+          "pct": 95,
           "tracked": false
         },
         {
           "name": "Devon Dampier",
-          "pct": 5,
+          "pct": 6,
           "tracked": false
         },
         {
-          "name": "Julian Sayin",
+          "name": "Darian Mensah",
           "pct": 1,
           "tracked": true
         },
         {
-          "name": "Gunner Stockton",
-          "pct": 1,
-          "tracked": false
-        },
-        {
-          "name": "Malachi Toney",
-          "pct": 1,
-          "tracked": false
-        },
-        {
-          "name": "Arch Manning",
-          "pct": 1,
-          "tracked": true
-        },
-        {
-          "name": "Trinidad Chambliss",
-          "pct": 1,
-          "tracked": true
-        },
-        {
-          "name": "Ahmad Hardy",
+          "name": "Gio Lopez",
           "pct": 1,
           "tracked": false
         }
       ],
-      "field_pct": 0,
-      "field_count": 44
+      "field_pct": null,
+      "field_count": 0
     }
   ],
   "references": {
