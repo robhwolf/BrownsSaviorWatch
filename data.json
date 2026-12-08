@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T01:20:48.240408+00:00",
+  "updated_at": "2026-12-08T23:09:29.193928+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -2578,21 +2578,48 @@
   ],
   "news": [
     {
-      "headline": "Wilson's 2027 NFL mock draft: CJ Carr is QB1, Cards trade up for a passer, Eagles load up on offense",
-      "source": "CBS Sports",
-      "domain": "cbssports.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMVgwa2dGX2hUZ2JLMzZSUEdaR1VzTlNmRnAtcDIwVm4wYm5qYXlUcl9vYWR3VVU3a2dEcS1qbHBZd0t1Q3YxRmFGUjZsZHVNR3hoRVJyMFFVWVZEZVNjd21rYlllcm10cFZOR2VHU1o2Nno5T2pBWENfcGJ6cVFtNzFpLXhHdGtJUGEtSEhOQ0tpN1VPS29waG9yZ0MtNWJtczEySmxhYlhvYXNGdnhzRGdxZ1I0U0g4cFE?oc=5",
-      "player": "CJ Carr",
-      "age_hours": 9,
+      "headline": "Jeremiah Smith joined by QBs Dampier, Lopez and Mensah as Heisman finalists",
+      "source": "ESPN",
+      "domain": "espn.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZmNEUEIzakZBX3lMVnpaekE3ZlB2cV9mUWpFRU1ONGlyeWhUaS1HMlR4eTAzTGZub1d1WDA1akNBSlJuT3cwSlpYdnhobTRfMnJGMGJIMHZqbEszYk5ZVzd1bGc1Mk1aWHFCY24xTWloUWtSNldoLTJncUtCOWk2dzZMVWJfb2hUV243OW5fdnRhRHo1endZSTZJenhVbWZ0Vm9xOGtXYlQwTEI5Nm1QcQ?oc=5",
+      "player": "Darian Mensah",
+      "age_hours": 23,
       "score": 20
     },
     {
-      "headline": "Early look at what offensive positions Ohio State might look for in the transfer portal",
-      "source": "247Sports",
-      "domain": "247sports.com",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSzdubG1CNF8xS3lJdzN5bkhUR0lBQXpjZU5reEJYRlA0elFZTjAtd0F4UW13OHZMSG4tQU1ITE9zcFlaQmFSN3prZTh2eWJJT3JWTndzZDRVdU10RU04UjNkT1NEbnppa0tUWmlUQ2lBYWY4RXZsWTdLdUFLamRJQ0xOdTdWclkySkZKcWl5VTlvWnlfNEN2UVRUaWNkU19Bdmt1VUwwWVB5UzhZamxVT0lrWWxEeFNoczlZeXFKN2ZRc3RnUzYyMGpoWS02VVNqNDhkRXVzd2ZSc01mQzRFUmdkOHQxR3R4MU80T0RkR3ZRZlM0N1Zn?oc=5",
-      "player": "Julian Sayin",
-      "age_hours": 7,
+      "headline": "Playoffs Here, Portal Coming Soon ... Evaluating Miami Hurricanes\u2019 2027 Transfer Portal Needs On Offense",
+      "source": "On3",
+      "domain": "on3.com",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTXg3ckZoM2ZiVHlWUzFtMFpSMjJ5UlpwVGM2Zm1yQjJqZVVNSDdLbmRBS19xMVExY296Y2syanlRV3dILTNRckJKdmdZNDRXeE1Da0JHNDZDTjhYbkJ3Q0hVdXVvelpuZTBzXzZjUmtZQVQxTFNiUnJCOXd4c0FUOHg1WlhfNHRZOGZWYzNENjd5ejJXakVIcmdHWVRqSUVidjR2RGRnbURPQWNiSVhPRFJEeFNIRXJ5VEU2d19aS3dkTGlLcDB2LUp6RkZpb1RNQkphYUpwLXlhZUwxQVZiTw?oc=5",
+      "player": "Darian Mensah",
+      "age_hours": 12,
+      "score": 20
+    },
+    {
+      "headline": "2027 NFL Draft: Top 50 Prospects After College Football Regular Season",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOU93S3F2bVBuVnpTOXVrMVUyX3BBWnVIb1RWM3FnM2NqbVAyVmY5dGEyb0ZmM2psQWZSQlN0OXRRdF8zZF83Uk9mNFd3UVhsY0tfMzhuNE5XcHFfcC1ab0k2eW9wamxPU3Q0bTh4OVNqaU5pbUVJblpiT1lyYllxYUgtUEZZQUJkd1Fham5BNUhjNk5OUXdJ?oc=5",
+      "player": "Drew Mestemaker",
+      "age_hours": 12,
+      "score": 20
+    },
+    {
+      "headline": "Ranking USC Trojans Starters Most Likely to Declare for the NFL Draft",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZTB2dURrV3BHOGoxWkZEM1d2aDNqb3VLOVZPam92QkFpcWQ2UjR4cVdSZFhUNDBnM3MwNlpXZ3Vvc2hTNXdfVElyNE5FaVdLZHdtaWo5VXJNdHBNNTdxNkNSWWZFdVdmWThPXzI1Qm1tNUJibmhfVGpkbGkzLVFsY0V5cVdZVzlpVXFtbFBzSW1HQVFxNXdYdzBBYWFXQlE?oc=5",
+      "player": "Jayden Maiava",
+      "age_hours": 1,
+      "score": 20
+    },
+    {
+      "headline": "USC Football: Five Way-Too-Early Transfer Portal Needs for 2027",
+      "source": "On3",
+      "domain": "on3.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMmc1MlQ0bzJHR3ZjeG5vWXdfQnBDSGJtVi0zRTEybjVaeVFJcTJzbkdIQi1kSVFpd1V3ekhIUHRKTzF2RXhyNVp3Y1Mta3dfR0R2bzRKWW16aWdka0NOZHNRNVZlbEozSTVydEpWWno2OUk5Y2lTWHh0ZGNJZWcya09OTEhnR0pUWnRyVjN6NG9rQ1lwQWZqM2xIMDJEZTJlZUNkNmtwOXdOZw?oc=5",
+      "player": "Jayden Maiava",
+      "age_hours": 8,
       "score": 20
     },
     {
@@ -2601,8 +2628,17 @@
       "domain": "cbssports.com",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNmJ3dVpjellrQWxZajBMdHdhb1Rfb3dQTkZqZHJ2My1ncHV4NklISFVrblkyODRvbDd6MzN4bVd5ZUhPeE5iNTdESlVVRHlFaTJ4RkFsU1J3TVFjalltU3NPVnFyZTMyS3ZfVjBZZW5Pd2VoUXNqcUMwcHNSNXFkS3BzLWpiOHVfajlfQVVteW1vekxoT1lOR0RnTjN1eDVyUnZjeXlYYw?oc=5",
       "player": "Dante Moore",
-      "age_hours": 1002,
+      "age_hours": 1024,
       "score": 19
+    },
+    {
+      "headline": "Notre Dame QB CJ Carr falls short of Heisman Trophy finalist recognition",
+      "source": "On3",
+      "domain": "on3.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVENQb25udDBSLW9ONWxSdTU2ejBTVDNhNnZjT1l5dXNXeWgzelBkUGZ1TWVtZUVUS0xsTDZlNWZ1eUNwRDVENHRwMG9LdmxZZWJ3bFlXMEs1cDBVVjNxbVdqMG9IOTVIaTZ1TTlxSklIbHJSX3A5MlZsX0RBaWRxQXVDckpNTkhuMGV6X3NZdWpoaUhTZm5uZVRkYUpvLTlkMVhyYVBJSTFHUjFsRFJOc3dzWVhHWHE1VUVKYUtkTWVWWnRtbzJJbQ?oc=5",
+      "player": "CJ Carr",
+      "age_hours": 23,
+      "score": 18
     },
     {
       "headline": "Oregon QB Dante Moore (concussion) not expected to return this season",
@@ -2610,25 +2646,7 @@
       "domain": "espn.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTVF3ellReGRtazJyZllZNXRwcDBlQmVFZFF2blVDMU9kUDRMSG1RR2xFTWgydjRLZlR5ZlY1LTFGcUNZZC01OG5ndVk3Y0tzcF9zWW1IX3d4dGhPNnlqbnU2TkNjb1M5TlJackRya2J5a1p6ekZrRVViX0U1czI3UGRwd3NoeEtGRlZPR0ZyNTBnWmlQemljS2IwU20tbmVyRC03cEk4aTlhV1dMNXFTREFn?oc=5",
       "player": "Dante Moore",
-      "age_hours": 1026,
-      "score": 16
-    },
-    {
-      "headline": "Heisman Trophy won't go to Darian Mensah. Mario Cristobal made sure of that",
-      "source": "USA Today",
-      "domain": "usatoday.com",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZjI4MUNYUDBxc2l2UFYwbVFGRzNrLWY0b0FCSDRkbG9HNHBzRmhnV2Y4cWlJWWdDanIxZnl4ZndlVUFtZzlUMlZVVldqNDd1SVNRQWlTVVVWSW5hRXA1QmN0RmZPNm9GUm8zU2drenYtOHFfZmUwOHFvRDlhT1dWRnQ2NGlyRWNTc0dleWQ4eU9zT0JFcUQzZ0JqRXdzbHJlX3JsbUROcENMcm52UjJWdGJfNjByRjNna2hlY2NwZExJU0xBemU0MnZXV2s?oc=5",
-      "player": "Darian Mensah",
-      "age_hours": 5,
-      "score": 16
-    },
-    {
-      "headline": "Ohio State QB Julian Sayin out 'several weeks' with shoulder injury",
-      "source": "ESPN",
-      "domain": "espn.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRHNWTVREOTAxTnFnSllXclh0ZmxHaE5qSDhSMnF5Ny02Q0htb214T1VTOGtlUU9iYkNkdnQ3dDg0SnN5YXRXT3BlRmFqYWhSQWJxUExhUWxhbEhseFBTSDctRUdsVTg3UDJjTEdlUWVnZ2daOW80XzNSVjJXTURtdjNQdm5Eckl1QmpiUmFWemtrUUNCN09WUnlJR3VBMGRFcXJzQlJHdDhXRmdXTUE?oc=5",
-      "player": "Julian Sayin",
-      "age_hours": 1242,
+      "age_hours": 1048,
       "score": 16
     }
   ],
@@ -2640,23 +2658,23 @@
       "candidates": [
         {
           "name": "Drew Mestemaker",
-          "pct": 46,
+          "pct": 43,
           "tracked": true
         },
         {
           "name": "Jeremiah Smith",
-          "pct": 38,
+          "pct": 40,
+          "tracked": false
+        },
+        {
+          "name": "Austin Simmons",
+          "pct": 10,
           "tracked": false
         },
         {
           "name": "CJ Carr",
           "pct": 9,
           "tracked": true
-        },
-        {
-          "name": "Austin Simmons",
-          "pct": 9,
-          "tracked": false
         },
         {
           "name": "Arch Manning",
@@ -2694,17 +2712,17 @@
         },
         {
           "name": "Los Angeles C",
-          "pct": 33,
-          "tracked": false
-        },
-        {
-          "name": "Tennessee",
-          "pct": 10,
+          "pct": 39,
           "tracked": false
         },
         {
           "name": "New York J",
-          "pct": 6,
+          "pct": 4,
+          "tracked": false
+        },
+        {
+          "name": "Tennessee",
+          "pct": 4,
           "tracked": false
         },
         {
@@ -2743,7 +2761,7 @@
         },
         {
           "name": "Devon Dampier",
-          "pct": 6,
+          "pct": 5,
           "tracked": false
         },
         {
