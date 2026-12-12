@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T11:42:44.963141+00:00",
+  "updated_at": "2026-12-12T13:13:54.603986+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -2541,7 +2541,7 @@
       "domain": "on3.com",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSGVIaHNlQUtqSnE4WDhiMF85Z0VQclR1M3FxRnplSk8wX3RBR29hUTV1YUdXREwycWxUcV8yN19JVlI4NkpMWjlXT3NVZlFRS3hjTkp4Nkt2RWtzeDRXMzQyeVR3M01zdHd0c0N3R2IzemxhVTdLbm96N0dINXJ5UzNZeDNWMmZBV0dFWFVBLXRrcDBEZUNpZmkyQ29YWGEwZzVJOGUwM0ttR0Faa1I0ZmFsNlRxSGRrQ0xIT2FxcU9oOXZueWZheUJ1ZXZrNEI2b3dWZU9jV0IxR05CVlQw?oc=5",
       "player": "Darian Mensah",
-      "age_hours": 0,
+      "age_hours": 2,
       "score": 23
     },
     {
@@ -2550,7 +2550,7 @@
       "domain": "on3.com",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVG5tQU0wUTJmaWlvN1JfX0RuUDBJaDl3c0dzdmZ1M18wZklRWmxWcDBpNXo3TFJUZmFQcWdtOFlQcjF5TVBZNVRUakNYV0w4NmEwQ09WMnBCdnVBQlVZRFJzOVFYeVNhWnFiVlB3ZXBUdnhqRmlFaGtVZ25EdThUbHlLczlCU3YxTmgwQnJkMEdhZHVZb0V3QjQ4NjRseXRxT1FkeXNONVBKSllBR1NHbE02UnZqQkhSYUtGd2J1dw?oc=5",
       "player": "Arch Manning",
-      "age_hours": 16,
+      "age_hours": 17,
       "score": 21
     },
     {
@@ -2559,7 +2559,7 @@
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY3dPcWdDQm1jMEdqanBNTlNad3dWWGNIakdCNlZRNGpPM1lEMU9qZ0k0VW90NEVJbUZlMnlSWG5LY2ZjQXFxOUZNVzJsMFNNdG9Zd2tyS0d5dHdVNGZ6TkZFYnpLYTNrV3Z0SHRIZjZfQW1uRHU1U3BNcnZzbTBOSTczRjNNY1BmckJON0pEMDRBMF9MMUZxR1VmS3lTMnBmaW5qWHA0X1dhakhBS2VQYk53?oc=5",
       "player": "Dante Moore",
-      "age_hours": 13,
+      "age_hours": 14,
       "score": 20
     },
     {
@@ -2568,7 +2568,7 @@
       "domain": "247sports.com",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOX0VVdmZ6QzdkSzhnbjNuMHdSNks0MHkyUFNPcDhwMlUtUDBoc3l2ZDhoejNnaG1RMDFGNEtfTHMxVmlHaWhQR0RaZ0tsdFYxVng4RFlROEUtNmJ3dkV1cDUtMEYwdFdGZ0lSa3VkRUVxZUZiWjQzYzdZbmF0ejdaWTRvYlViOUpEdDZ6VEVkejBqdWNzbzdka3lyX0JHR0NEUW81TGFsTDRyN1BSbEVNdy11WklnZ2dnSHB3dmZzVmNZLVBTZzRmQUMwNHlWNE13NHBnM1FoTEZHYUd3WGtCbkhCZ3luYnBlMDJLTGxHMk1tRDg?oc=5",
       "player": "Arch Manning",
-      "age_hours": 13,
+      "age_hours": 14,
       "score": 20
     },
     {
@@ -2577,17 +2577,8 @@
       "domain": "cbssports.com",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNmJ3dVpjellrQWxZajBMdHdhb1Rfb3dQTkZqZHJ2My1ncHV4NklISFVrblkyODRvbDd6MzN4bVd5ZUhPeE5iNTdESlVVRHlFaTJ4RkFsU1J3TVFjalltU3NPVnFyZTMyS3ZfVjBZZW5Pd2VoUXNqcUMwcHNSNXFkS3BzLWpiOHVfajlfQVVteW1vekxoT1lOR0RnTjN1eDVyUnZjeXlYYw?oc=5",
       "player": "Dante Moore",
-      "age_hours": 1109,
+      "age_hours": 1110,
       "score": 19
-    },
-    {
-      "headline": "2027 NFL Draft: Will CJ Carr and Drew Mestemaker declare? 8 decisions to watch",
-      "source": "The New York Times",
-      "domain": "nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWjVmLVE2YTBfb3lzYWdrNXQxYnVlM0lFZjZrR3B0RHNJZnBoSGlqZ2Fpei1VVnFLU0NyVkxLbGtBMXBWN2tYMUlpcWk0cWlmRTVPdXEzRGdaYzM0Q19oMkIyOUZ1b1FZekJ1VjZEYjJabGxYSVM3ZmU2TVBhRFhabGFwd2ptRVo4bG9GZ19veWZidWR3VTJHX0NHWW1tN2tUMnc?oc=5",
-      "player": "CJ Carr",
-      "age_hours": 72,
-      "score": 18
     },
     {
       "headline": "Oklahoma State Pop-Tarts Bowl Availability Tracker: Injuries, Opt-Outs and Decisions",
@@ -2595,17 +2586,26 @@
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONk55OGJyZXBYVGNTUkZvdXpCMVVrYWNZVWI5Z1hGMF92R3Z1WmtJV1V6X0RIRE9TekhpRWVBNDNfMlJ1bml5Z1FyMGxVWEowTnRWdDJhZ0pmSTJKemgyaDdTRjZ4eFdnVjh5bXFaM1g3bUx2LXRWWGlWWmJ6UXVEQ0xVSmV3VGNmcXNyMF9aQUxIcHdZMml3Q1NpNGJ3SWdwLWY5Um1meFR6NnRuMUJ1ai1FM3lRNnJXNTJXbl80TXRHQWM3NjJN?oc=5",
       "player": "Drew Mestemaker",
-      "age_hours": 35,
+      "age_hours": 36,
       "score": 17
     },
     {
-      "headline": "Arch Manning Urged to Make Career Move After Injury Update",
-      "source": "Athlon Sports",
-      "domain": "athlonsports.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOay1sbE9aMXVPcWZjYzdXclBpcmFDbHZJMnNXS25YaUU5MzZxeDVNbmxzaU55T2xpbnJBdVFYaUlWYjVEbjZfVXJKeVhwb3lWeldWODhZblNMamZxR3RuYXBYaFIyTzhzVW5WWGVZMW1QcUJVRDRna28xOU9EcUZRQ0lISl9fODFQRXlqSjZ0MVRFbDdJMEpOMHdxQUNaVGJqWkE?oc=5",
-      "player": "Arch Manning",
-      "age_hours": 23,
-      "score": 17
+      "headline": "Oregon's Dante Moore Addresses Future Amid NFL Draft Rumors, Concussion Recovery, Chip Kelly Reunion",
+      "source": "Bleacher Report",
+      "domain": "bleacherreport.com",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRmxMVjhIb3lXWUFhY0lkQUsxUGk0UGw5UUpkU0lpRXFFX25hSTFQMndady1ucFlWM0hqNmJ5eFRoUTFEQkpEMm5MaWxtT1pkZ1hGNEZKU3ZLOTdBdGoyNTlvSVdzTU1ibi1LMTlHb1daUnlYZkJ6cUlubDZ1OHpKX2lCN1FTS2V3QzBIaVk1U3JLOXpMMHBySWZIQnRxdExmajRibnFiNzNuMm5wUWhZSzZEZFdlTF9oZ0k1cV9KUy1QcEpzQmZFelFpX0x0YllEVE92Vm40Q0VIdw?oc=5",
+      "player": "Dante Moore",
+      "age_hours": 37,
+      "score": 16
+    },
+    {
+      "headline": "Oregon QB Dante Moore (concussion) not expected to return this season",
+      "source": "ESPN",
+      "domain": "espn.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTVF3ellReGRtazJyZllZNXRwcDBlQmVFZFF2blVDMU9kUDRMSG1RR2xFTWgydjRLZlR5ZlY1LTFGcUNZZC01OG5ndVk3Y0tzcF9zWW1IX3d4dGhPNnlqbnU2TkNjb1M5TlJackRya2J5a1p6ekZrRVViX0U1czI3UGRwd3NoeEtGRlZPR0ZyNTBnWmlQemljS2IwU20tbmVyRC03cEk4aTlhV1dMNXFTREFn?oc=5",
+      "player": "Dante Moore",
+      "age_hours": 1134,
+      "score": 16
     }
   ],
   "kalshi": [
@@ -2621,7 +2621,7 @@
         },
         {
           "name": "Jeremiah Smith",
-          "pct": 37,
+          "pct": 36,
           "tracked": false
         },
         {
@@ -2714,7 +2714,7 @@
       "candidates": [
         {
           "name": "Jeremiah Smith",
-          "pct": 95,
+          "pct": 96,
           "tracked": false
         },
         {
