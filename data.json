@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T13:13:54.603986+00:00",
+  "updated_at": "2026-12-13T05:45:12.400278+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -2536,39 +2536,66 @@
   ],
   "news": [
     {
-      "headline": "Darian Mensah Heads to Heisman Announcement tonight with NFL Draft Decision Prominent in his mind",
-      "source": "On3",
-      "domain": "on3.com",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSGVIaHNlQUtqSnE4WDhiMF85Z0VQclR1M3FxRnplSk8wX3RBR29hUTV1YUdXREwycWxUcV8yN19JVlI4NkpMWjlXT3NVZlFRS3hjTkp4Nkt2RWtzeDRXMzQyeVR3M01zdHd0c0N3R2IzemxhVTdLbm96N0dINXJ5UzNZeDNWMmZBV0dFWFVBLXRrcDBEZUNpZmkyQ29YWGEwZzVJOGUwM0ttR0Faa1I0ZmFsNlRxSGRrQ0xIT2FxcU9oOXZueWZheUJ1ZXZrNEI2b3dWZU9jV0IxR05CVlQw?oc=5",
+      "headline": "Drew Mestemaker declares for 2027 NFL Draft. Will he be the No. 1 pick? - The Athletic",
+      "source": "The New York Times",
+      "domain": "nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQblNHdVN6MEUyZHBzVzlUZThyQlptNnRNaW91MUpTbmloLW9NVmo0ZVJqeFpSd3FmeldmSXJUNEFUYTZ1ZGlLRzB6YmtRbXp4bjlMZjV5WHdzVURjampqRVYycndDME5obFBaMEs3Q3RaN0JqYV9HOFpOUjR1M0VHa21qZnJRNXB3TE1iaVNkRVBPUFp3YmUtWg?oc=5",
+      "player": "Drew Mestemaker",
+      "age_hours": 15,
+      "score": 22
+    },
+    {
+      "headline": "Darian Mensah's bow tie leads Heisman Trophy finalist fashion",
+      "source": "ESPN",
+      "domain": "espn.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcnZTVjRkU3dsUGNqaXR6NVJwNUZXbjBPQkh1RnJxRnlaeVZYaGpXc2VzU01PWUpkS096NzJMM1NxQXM3dVg0U3lvNlNRM3dSeFlrRmJ0TWowUjR5aE4tMzRkS214eFVKZUdYb0gtR3cwSDQ0ZzNpWjlpTVdFb05ZNHREY1hlT2xMWE1SYU1fNWdERGtXQm9CQnJ2c3REYmJZZmc?oc=5",
       "player": "Darian Mensah",
-      "age_hours": 2,
-      "score": 23
-    },
-    {
-      "headline": "Inside the Program: Texas\u2019 New OL Changes, Arch\u2019s Injury Status & RB Depth Chart",
-      "source": "On3",
-      "domain": "on3.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVG5tQU0wUTJmaWlvN1JfX0RuUDBJaDl3c0dzdmZ1M18wZklRWmxWcDBpNXo3TFJUZmFQcWdtOFlQcjF5TVBZNVRUakNYV0w4NmEwQ09WMnBCdnVBQlVZRFJzOVFYeVNhWnFiVlB3ZXBUdnhqRmlFaGtVZ25EdThUbHlLczlCU3YxTmgwQnJkMEdhZHVZb0V3QjQ4NjRseXRxT1FkeXNONVBKSllBR1NHbE02UnZqQkhSYUtGd2J1dw?oc=5",
-      "player": "Arch Manning",
-      "age_hours": 17,
-      "score": 21
-    },
-    {
-      "headline": "Transfer Portal Dominoes Falling as Oregon Deals With Quarterback Uncertainty",
-      "source": "Sports Illustrated",
-      "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY3dPcWdDQm1jMEdqanBNTlNad3dWWGNIakdCNlZRNGpPM1lEMU9qZ0k0VW90NEVJbUZlMnlSWG5LY2ZjQXFxOUZNVzJsMFNNdG9Zd2tyS0d5dHdVNGZ6TkZFYnpLYTNrV3Z0SHRIZjZfQW1uRHU1U3BNcnZzbTBOSTczRjNNY1BmckJON0pEMDRBMF9MMUZxR1VmS3lTMnBmaW5qWHA0X1dhakhBS2VQYk53?oc=5",
-      "player": "Dante Moore",
-      "age_hours": 14,
+      "age_hours": 6,
       "score": 20
     },
     {
-      "headline": "Texas football transfer portal tracker: All of the Longhorns comings, goings & scoop as player movement begins",
+      "headline": "The Race For No. 1 Begins: Oklahoma State QB Drew Mestemaker Declares For NFL Draft",
+      "source": "FOX Sports",
+      "domain": "foxsports.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ0tVaVQxaTFlTDUzSnBkcnN4WERSUlVyS2M5dEdKZmRaeEh2dHVHVjFVcnlJZDc2YTZqRjlxT1NDeXdNNEVNaGFCWjFSWEVUTDBxdWhrNWJ6RGNRNDc0bWUxZFFJNERsODlNRjNGd0hiX1lnY1Y1RzVuWHFMRDNqNjJrR1RKZGs0T1ZzRU1fRGRoX1NTYmdEdmd4akpJNEhkTUhqLV9Ud2g5VnJyTng5czdkRHk3U0FEZkFKdk15dGp0NHpD0gHEAUFVX3lxTE9lUVVOT0lITmlpTnpvR25VNVJPeWV6eTE4aEtTRFB5UWY4ZVhMSU1WUHZxQlBSVGQwYnZVRUNueU1tWWRCM3hFRTlMZWtJbC0tbjB0bHVMNVkyZXQ5eDYya25TZjFJb1hpei16ZTlhVERrY0FYNDFBQmRFVWRzQVJNVk1JcjhCRWRpeWJrN2x2Z1dlcVNPY1EwMHRLY3dOMjhoNXFTd1NIM2c3WnpRaF9GZDZsSU14cU41Mm1FMUFVdFpaRm4?oc=5",
+      "player": "Drew Mestemaker",
+      "age_hours": 3,
+      "score": 20
+    },
+    {
+      "headline": "Drew Mestemaker to Leave Oklahoma State, Declare for 2027 NFL Draft",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMXJIR3pQV1JUU0FxVUd1Z2xpcFlxOVVnU3lUYUxtdlVDekZac3ZUbXB2RTNkNUQ3d3BVUndtcHFpVmVIci1ueW5UOVg5OV9zcUNxOXdYV1NPV2tkdnRDcUM4SGFoSGVUdGlQTmtvbVdZbXhtZVJNeDVpdHRpdDkyVGM3XzFQYnlOQl9lVWkyeVo5SU1mekgxRk1wNlNzbE04cjdKTmdpSXc4LWVrVGstUGZFVQ?oc=5",
+      "player": "Drew Mestemaker",
+      "age_hours": 16,
+      "score": 20
+    },
+    {
+      "headline": "Quarterback Drew Mestemaker leaving OSU to enter NFL Draft, per report",
       "source": "247Sports",
       "domain": "247sports.com",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOX0VVdmZ6QzdkSzhnbjNuMHdSNks0MHkyUFNPcDhwMlUtUDBoc3l2ZDhoejNnaG1RMDFGNEtfTHMxVmlHaWhQR0RaZ0tsdFYxVng4RFlROEUtNmJ3dkV1cDUtMEYwdFdGZ0lSa3VkRUVxZUZiWjQzYzdZbmF0ejdaWTRvYlViOUpEdDZ6VEVkejBqdWNzbzdka3lyX0JHR0NEUW81TGFsTDRyN1BSbEVNdy11WklnZ2dnSHB3dmZzVmNZLVBTZzRmQUMwNHlWNE13NHBnM1FoTEZHYUd3WGtCbkhCZ3luYnBlMDJLTGxHMk1tRDg?oc=5",
-      "player": "Arch Manning",
-      "age_hours": 14,
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUUlfUVNlSjNlUDlua3ZTX1dUb2RQRllXQTZuMkozSUk3YjB1VllJdkRZWkZCbjVJLVpIblJXZXBTbUh2Z3k1LW1uckVsRlI3QTZzTUdXY3hBZEE0WEtBczB1QVlZZWNEbHJYU3pzMzVCa2htNVJRTjZNdUF4Ukg1RVlZUU05WUxkbkxNN2cyaWRtRldZbmVhNnRfdWdiMGtHc0g2OTNSZmQ1bnYzUXY4aG13Z3hvSDBEeXRBVWs5c3l0V1NFM3hVVVJiNnA?oc=5",
+      "player": "Drew Mestemaker",
+      "age_hours": 16,
+      "score": 20
+    },
+    {
+      "headline": "Oklahoma State Potential Transfer Portal Targets to Replace Drew Mestemaker",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdGl0NHcwZzhDYW50YTNiekI3REFCQlc2eFF4Smk0UmVneVFsTWVEOGxnWUs0dTdNUU40S2p4OFBYSlllWlFmYVVncWVSUXVQV2VwdFZjQVhKWHVGVGY1T1ZyTExURDVsWXZhM1RzdnQtLWJ0TmdCWHpmdmU1bkw4M1dDWjNPNGk2VGxEalRycnRkQXZqS0l3V1VNZTRURWRCS0tvZjQtd0YtTXB3Qkk4QVBlS2ltZnVvMjAwOXNlZw?oc=5",
+      "player": "Drew Mestemaker",
+      "age_hours": 12,
+      "score": 20
+    },
+    {
+      "headline": "Drew Mestemaker declares for 2027 NFL Draft, opts out of Pop-Tarts Bowl",
+      "source": "On3",
+      "domain": "on3.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTkxKc1ltZk5NaG1DbE8wNWNCZ0JmQXlaS0p2dFByRG90dGxzM2w3bUpBNVN1RDkyVEtTT1BNVWZocklKLTc5SGNxdmEwcXVYb3B0dlpnQW1ldTRVMUZGa001dHlSWUdOaGdjQkxIcmZvSFRNc2ZVZGJXOTBtM3NBZzNNSEdDTlY3SU5ya2hwc2dsbThyaXA2bkxDVDc?oc=5",
+      "player": "Drew Mestemaker",
+      "age_hours": 16,
       "score": 20
     },
     {
@@ -2577,35 +2604,8 @@
       "domain": "cbssports.com",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNmJ3dVpjellrQWxZajBMdHdhb1Rfb3dQTkZqZHJ2My1ncHV4NklISFVrblkyODRvbDd6MzN4bVd5ZUhPeE5iNTdESlVVRHlFaTJ4RkFsU1J3TVFjalltU3NPVnFyZTMyS3ZfVjBZZW5Pd2VoUXNqcUMwcHNSNXFkS3BzLWpiOHVfajlfQVVteW1vekxoT1lOR0RnTjN1eDVyUnZjeXlYYw?oc=5",
       "player": "Dante Moore",
-      "age_hours": 1110,
+      "age_hours": 1127,
       "score": 19
-    },
-    {
-      "headline": "Oklahoma State Pop-Tarts Bowl Availability Tracker: Injuries, Opt-Outs and Decisions",
-      "source": "Sports Illustrated",
-      "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONk55OGJyZXBYVGNTUkZvdXpCMVVrYWNZVWI5Z1hGMF92R3Z1WmtJV1V6X0RIRE9TekhpRWVBNDNfMlJ1bml5Z1FyMGxVWEowTnRWdDJhZ0pmSTJKemgyaDdTRjZ4eFdnVjh5bXFaM1g3bUx2LXRWWGlWWmJ6UXVEQ0xVSmV3VGNmcXNyMF9aQUxIcHdZMml3Q1NpNGJ3SWdwLWY5Um1meFR6NnRuMUJ1ai1FM3lRNnJXNTJXbl80TXRHQWM3NjJN?oc=5",
-      "player": "Drew Mestemaker",
-      "age_hours": 36,
-      "score": 17
-    },
-    {
-      "headline": "Oregon's Dante Moore Addresses Future Amid NFL Draft Rumors, Concussion Recovery, Chip Kelly Reunion",
-      "source": "Bleacher Report",
-      "domain": "bleacherreport.com",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRmxMVjhIb3lXWUFhY0lkQUsxUGk0UGw5UUpkU0lpRXFFX25hSTFQMndady1ucFlWM0hqNmJ5eFRoUTFEQkpEMm5MaWxtT1pkZ1hGNEZKU3ZLOTdBdGoyNTlvSVdzTU1ibi1LMTlHb1daUnlYZkJ6cUlubDZ1OHpKX2lCN1FTS2V3QzBIaVk1U3JLOXpMMHBySWZIQnRxdExmajRibnFiNzNuMm5wUWhZSzZEZFdlTF9oZ0k1cV9KUy1QcEpzQmZFelFpX0x0YllEVE92Vm40Q0VIdw?oc=5",
-      "player": "Dante Moore",
-      "age_hours": 37,
-      "score": 16
-    },
-    {
-      "headline": "Oregon QB Dante Moore (concussion) not expected to return this season",
-      "source": "ESPN",
-      "domain": "espn.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTVF3ellReGRtazJyZllZNXRwcDBlQmVFZFF2blVDMU9kUDRMSG1RR2xFTWgydjRLZlR5ZlY1LTFGcUNZZC01OG5ndVk3Y0tzcF9zWW1IX3d4dGhPNnlqbnU2TkNjb1M5TlJackRya2J5a1p6ekZrRVViX0U1czI3UGRwd3NoeEtGRlZPR0ZyNTBnWmlQemljS2IwU20tbmVyRC03cEk4aTlhV1dMNXFTREFn?oc=5",
-      "player": "Dante Moore",
-      "age_hours": 1134,
-      "score": 16
     }
   ],
   "kalshi": [
@@ -2616,22 +2616,22 @@
       "candidates": [
         {
           "name": "Drew Mestemaker",
-          "pct": 44,
+          "pct": 49,
           "tracked": true
         },
         {
           "name": "Jeremiah Smith",
-          "pct": 36,
+          "pct": 35,
           "tracked": false
         },
         {
           "name": "CJ Carr",
-          "pct": 10,
+          "pct": 8,
           "tracked": true
         },
         {
           "name": "Austin Simmons",
-          "pct": 5,
+          "pct": 4,
           "tracked": false
         },
         {
@@ -2640,18 +2640,18 @@
           "tracked": true
         },
         {
-          "name": "Julian Sayin",
-          "pct": 2,
-          "tracked": true
-        },
-        {
-          "name": "Darian Mensah",
-          "pct": 2,
-          "tracked": true
-        },
-        {
           "name": "Lincoln Kienholz",
           "pct": 2,
+          "tracked": false
+        },
+        {
+          "name": "Dante Moore",
+          "pct": 1,
+          "tracked": true
+        },
+        {
+          "name": "DJ Lagway",
+          "pct": 1,
           "tracked": false
         }
       ],
@@ -2665,12 +2665,12 @@
       "candidates": [
         {
           "name": "Miami",
-          "pct": 51,
+          "pct": 52,
           "tracked": false
         },
         {
           "name": "Los Angeles C",
-          "pct": 39,
+          "pct": 32,
           "tracked": false
         },
         {
@@ -2711,28 +2711,7 @@
       "key": "heisman",
       "title": "2027 Heisman Trophy winner",
       "url": "https://kalshi.com/markets/kxheisman/heisman-trophy-winner/kxheisman-27",
-      "candidates": [
-        {
-          "name": "Jeremiah Smith",
-          "pct": 96,
-          "tracked": false
-        },
-        {
-          "name": "Devon Dampier",
-          "pct": 4,
-          "tracked": false
-        },
-        {
-          "name": "Darian Mensah",
-          "pct": 1,
-          "tracked": true
-        },
-        {
-          "name": "Gio Lopez",
-          "pct": 1,
-          "tracked": false
-        }
-      ],
+      "candidates": [],
       "field_pct": null,
       "field_count": 0
     }
