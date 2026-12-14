@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T04:49:22.132761+00:00",
+  "updated_at": "2026-12-14T12:38:02.281557+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -351,7 +351,7 @@
         "total_td": 34,
         "ypg": 258,
         "rating": 142.9,
-        "epa_per_play": 0.334
+        "epa_per_play": 0.332
       }
     },
     {
@@ -732,7 +732,7 @@
         "total_td": 31,
         "ypg": 247,
         "rating": 164.1,
-        "epa_per_play": 0.428
+        "epa_per_play": 0.445
       }
     },
     {
@@ -1019,7 +1019,7 @@
         "total_td": 38,
         "ypg": 309,
         "rating": 181.2,
-        "epa_per_play": 0.539
+        "epa_per_play": 0.551
       }
     },
     {
@@ -1462,7 +1462,7 @@
         "total_td": 39,
         "ypg": 327,
         "rating": 162.3,
-        "epa_per_play": 0.292
+        "epa_per_play": 0.32
       }
     },
     {
@@ -1750,7 +1750,7 @@
         "total_td": 28,
         "ypg": 217,
         "rating": 139.3,
-        "epa_per_play": 0.178
+        "epa_per_play": 0.125
       }
     },
     {
@@ -2015,7 +2015,7 @@
         "total_td": 29,
         "ypg": 271,
         "rating": 147.7,
-        "epa_per_play": 0.276
+        "epa_per_play": 0.272
       }
     },
     {
@@ -2260,7 +2260,7 @@
         "total_td": 24,
         "ypg": 264,
         "rating": 145.0,
-        "epa_per_play": 0.306
+        "epa_per_play": 0.317
       }
     },
     {
@@ -2530,19 +2530,19 @@
         "total_td": 35,
         "ypg": 307,
         "rating": 167.6,
-        "epa_per_play": 0.314
+        "epa_per_play": 0.334
       }
     }
   ],
   "news": [
     {
-      "headline": "Julian Sayin Spurns NFL Draft, Reportedly Agrees To Deal To Remain At Ohio State",
-      "source": "FOX Sports",
-      "domain": "foxsports.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQklXYk4zSVBzU3owRnNwbF9udHRVLWU4QlprTnVRNnZrWjI5bzBkR2NadWIxNmIyNTRvX05FdUQtV3YzZk83WFlWdE5jQzY2dG5vOTFtYm93Nmt2LWx2M2Q5VGdMVzloLS1zeHJiMGd0eXZ6X054TEN5STAzQXRMTmNaQ2lsRF9TTjQ1TmFBd0wzVnBrQ1VDUtIBmAFBVV95cUxPcUFBVS1yZmZ0a1NQRy1KT1dOb1Vpcl9xSWUtc0xPMjFtR2ZTYV84TmRFQXRDUWQtUG55MWlTZmFRZzF5dy1XZldMbVlIbzZRQmNkaGhDZjdkNlgxbFNJMi13SmpnSXZPbXpnbC1yNVJQcXVKbGozWW9XdzE0Z2xmYjNNT19SV05uMGR0azdKbkJfMlI4RnlGYg?oc=5",
-      "player": "Julian Sayin",
-      "age_hours": 11,
-      "score": 20
+      "headline": "What is Drew Mestemaker\u2019s NFL Draft outlook? Breaking down the top-ranked QB\u2019s tape",
+      "source": "The New York Times",
+      "domain": "nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYXlydnJ3SmRoZDVSZGtYeklERXphemtiMy1FemZNODhVR1RoeS1xZk9FZ3BPVlZ1NVVSb2VIa1gyTTZIalI4dWFhRmphWUtOc1lYanFhY3N6Wno0ZnloUFdWMVh2cEY2TmRJV1pXSnJWbXFLSzFCb3NtbnpzMmJ4QmRnZ3gtNE9aR0pQbkpsOUJQdkk?oc=5",
+      "player": "Drew Mestemaker",
+      "age_hours": 2,
+      "score": 22
     },
     {
       "headline": "Ranking Oklahoma State Players Most Likely to Be Drafted to NFL Next Year",
@@ -2550,7 +2550,7 @@
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOejljeFZEYUl4VDVtYjFzaEtGVEpuaXZWNU40SC05N3VfejI2VWZjdTlGSkN6QjZocWh3anNreW9wdW45a0kzRlZlT1RySDdFVnVEbHFOMF9XaHAxemFBc1dvSWRsaXdpWmFfenZHYXlBc3VKNTZ2a1ozOTMycUZxd1JEbEZCOFBEa1YtV1A3OEMyNjNNV2M0LTI2VGFfdm9scE9iVTlremhGdnVnWkZCVU5oNllCSFI1akFXRQ?oc=5",
       "player": "Drew Mestemaker",
-      "age_hours": 11,
+      "age_hours": 19,
       "score": 20
     },
     {
@@ -2559,7 +2559,7 @@
       "domain": "cbssports.com",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNmJ3dVpjellrQWxZajBMdHdhb1Rfb3dQTkZqZHJ2My1ncHV4NklISFVrblkyODRvbDd6MzN4bVd5ZUhPeE5iNTdESlVVRHlFaTJ4RkFsU1J3TVFjalltU3NPVnFyZTMyS3ZfVjBZZW5Pd2VoUXNqcUMwcHNSNXFkS3BzLWpiOHVfajlfQVVteW1vekxoT1lOR0RnTjN1eDVyUnZjeXlYYw?oc=5",
       "player": "Dante Moore",
-      "age_hours": 1150,
+      "age_hours": 1158,
       "score": 19
     },
     {
@@ -2568,7 +2568,7 @@
       "domain": "on3.com",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSGVIaHNlQUtqSnE4WDhiMF85Z0VQclR1M3FxRnplSk8wX3RBR29hUTV1YUdXREwycWxUcV8yN19JVlI4NkpMWjlXT3NVZlFRS3hjTkp4Nkt2RWtzeDRXMzQyeVR3M01zdHd0c0N3R2IzemxhVTdLbm96N0dINXJ5UzNZeDNWMmZBV0dFWFVBLXRrcDBEZUNpZmkyQ29YWGEwZzVJOGUwM0ttR0Faa1I0ZmFsNlRxSGRrQ0xIT2FxcU9oOXZueWZheUJ1ZXZrNEI2b3dWZU9jV0IxR05CVlQw?oc=5",
       "player": "Darian Mensah",
-      "age_hours": 41,
+      "age_hours": 49,
       "score": 19
     },
     {
@@ -2577,7 +2577,7 @@
       "domain": "on3.com",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOenEzRkIxSjhWQ04ySjdidWx2Z1k1UHA5cFoybEVzZnRzOWhWM2poV01xaDlhQktVOUZiSGJrbWtyaEdyZ1Rib2hldTBDMXN4LVRXeUJUSU1iTGVLUjhvS1VWX3J6ZS1qN3NmaWVxWjhRZTkyUGJTNWhNR3JvUjFKdlJra2VxRkN1OWlpRXBUOWFMX0ZFQlNHSlVId0Zsa1AzU3Flb00yajZpLTZfaVBvT0dCYzB5Z2VzdWg5eV96UFU0OXhWTXZzcHVMNXlZQjl2MW1FWFJLM3o?oc=5",
       "player": "CJ Carr",
-      "age_hours": 11,
+      "age_hours": 19,
       "score": 18
     },
     {
@@ -2586,26 +2586,26 @@
       "domain": "nytimes.com",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQblNHdVN6MEUyZHBzVzlUZThyQlptNnRNaW91MUpTbmloLW9NVmo0ZVJqeFpSd3FmeldmSXJUNEFUYTZ1ZGlLRzB6YmtRbXp4bjlMZjV5WHdzVURjampqRVYycndDME5obFBaMEs3Q3RaN0JqYV9HOFpOUjR1M0VHa21qZnJRNXB3TE1iaVNkRVBPUFp3YmUtWg?oc=5",
       "player": "Drew Mestemaker",
-      "age_hours": 38,
+      "age_hours": 46,
       "score": 18
     },
     {
-      "headline": "Julian Sayin announces he\u2019ll return to Ohio State in 2027",
-      "source": "The New York Times",
-      "domain": "nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUURudjFuZG5GYk9ZRW1kMGFQOUJkeGV0a1lJY1VoQTRTU2lFZ0RRNDlfb0lFZVFRQ0NEaEUwMmxKRlJTT0ZtZ2pHbldoV0VyYUFEQUdjVkpmOTN1VmY3aWd6RnExT3BPbXRBVFc3WVlBM3VYX1RTMklJdEd6UmdRbXFMM1pObUJQNURaRDh5NjJCUQ?oc=5",
-      "player": "Julian Sayin",
-      "age_hours": 10,
+      "headline": "Inside the Program: Texas\u2019 New OL Changes, Arch\u2019s Injury Status & RB Depth Chart",
+      "source": "On3",
+      "domain": "on3.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVG5tQU0wUTJmaWlvN1JfX0RuUDBJaDl3c0dzdmZ1M18wZklRWmxWcDBpNXo3TFJUZmFQcWdtOFlQcjF5TVBZNVRUakNYV0w4NmEwQ09WMnBCdnVBQlVZRFJzOVFYeVNhWnFiVlB3ZXBUdnhqRmlFaGtVZ25EdThUbHlLczlCU3YxTmgwQnJkMEdhZHVZb0V3QjQ4NjRseXRxT1FkeXNONVBKSllBR1NHbE02UnZqQkhSYUtGd2J1dw?oc=5",
+      "player": "Arch Manning",
+      "age_hours": 65,
       "score": 17
     },
     {
-      "headline": "Drew Mestemaker\u2019s Most Likely NFL Landing Spots After Leaving Oklahoma State",
+      "headline": "Oregon Quarterback Dante Moore Makes One Thing Clear About His NFL Draft Timeline",
       "source": "Sports Illustrated",
       "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdXZpdDVXaFE5aHZYMXIwYUs2bVpyUnY4OC1DdDg0RERxRllnTTJOemdmOEVtLWx0RWM1NjlwNjYxVnp6U1VUY2tWdTc1clFXeWVLVHdvTUl3eXd2eE9xYjdlUndaMmcycjRXTThOZGk4SlBiT0FReS10Z29Ybm5tRWhreFN2R3kxYmQyamNWSXVwTlNENm5JcWI3VVkyS3N3ampYbl9TaFlGbVFiT2czQVhtbjBHVGY3dnNXQ05fRkxfUVR3?oc=5",
-      "player": "Drew Mestemaker",
-      "age_hours": 13,
-      "score": 17
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOTZLVm9uc1FwaHdLWUx3T1I5dzJxcFl6T2t1SnpDUGZydHpTeUg0TEczUlVmQzlEMVNFbnotV3dNRnpWZFFfNk1Yc0o2RHdWdmdXYml4TzR6WlotRU1FQS15N3Q1NGJHcDc1SVNNTGZlZEg2Y21jX0NTck4xZnBfSXVEQjZvTlRuS3FITzVSQ3NxXzFYX0k5UXFJN3d4UUZrS2d4S19zMk5TbU9YODJjdWFHSF9qSk9tSWg0MA?oc=5",
+      "player": "Dante Moore",
+      "age_hours": 65,
+      "score": 16
     }
   ],
   "kalshi": [
@@ -2616,12 +2616,12 @@
       "candidates": [
         {
           "name": "Drew Mestemaker",
-          "pct": 51,
+          "pct": 50,
           "tracked": true
         },
         {
           "name": "Jeremiah Smith",
-          "pct": 34,
+          "pct": 35,
           "tracked": false
         },
         {
@@ -2631,7 +2631,7 @@
         },
         {
           "name": "Austin Simmons",
-          "pct": 4,
+          "pct": 5,
           "tracked": false
         },
         {
@@ -2665,26 +2665,26 @@
       "candidates": [
         {
           "name": "Miami",
-          "pct": 69,
+          "pct": 61,
           "tracked": false
         },
         {
           "name": "Los Angeles C",
-          "pct": 13,
-          "tracked": false
-        },
-        {
-          "name": "New York J",
-          "pct": 4,
-          "tracked": false
-        },
-        {
-          "name": "Indianapolis",
-          "pct": 3,
+          "pct": 11,
           "tracked": false
         },
         {
           "name": "Tennessee",
+          "pct": 7,
+          "tracked": false
+        },
+        {
+          "name": "New York J",
+          "pct": 6,
+          "tracked": false
+        },
+        {
+          "name": "Indianapolis",
           "pct": 3,
           "tracked": false
         },
@@ -2704,7 +2704,7 @@
           "tracked": false
         }
       ],
-      "field_pct": 2,
+      "field_pct": 6,
       "field_count": 24
     },
     {
