@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T13:42:40.122548+00:00",
+  "updated_at": "2026-12-16T08:22:36.478654+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -2536,57 +2536,39 @@
   ],
   "news": [
     {
-      "headline": "Dante Moore returning to Oregon: Ducks QB spurns NFL Draft again after injury-shortened 2026",
-      "source": "CBS Sports",
-      "domain": "cbssports.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY0dubmhrZDFESndhSkJoLV9ybHUyZ3pOZG9rOGJGa3FZTTV5Z2VFcy16Mk1pZ2NYTE9IUXVTQkhlRHIyODE3dG5ERzBkaE5oZDBtSzZCenduMlE1LUZMdUloWVNmR19YRFVIeUR0LTV2ZXFyMDJqV0JxVDRGOU1OWGhsRzZHYzRUaEhMMERfYjN3OUxONXU4aEdIM1VSU0Zm?oc=5",
-      "player": "Dante Moore",
-      "age_hours": 14,
-      "score": 26
-    },
-    {
-      "headline": "NFL Draft 2027 underclassman tracker: Drew Mestemaker, Ryan Coleman-Williams declare",
-      "source": "The New York Times",
-      "domain": "nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSnFTYVhyay0zT2x5bGhJMVNmOXFJVUVNMEJuY09sUF9xWGlnUXY1dzZveUVJdFB3MkI2aXlKT1IwU3lwTGh1a05wdHc1WV82Y1lmX2hmMFMtOUp1bk1WOWhwbkp3U0oxUGJRWlFqdC1ZTDdlNC1tZWpHQll1YU5CcW5RZGZyM01Hajc1YWFWS1psdw?oc=5",
-      "player": "Drew Mestemaker",
-      "age_hours": 13,
-      "score": 22
-    },
-    {
-      "headline": "Record-Breaking Quarterback Rises as Transfer Portal Option for USC Trojans",
-      "source": "Sports Illustrated",
-      "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUmJSZEJfeTNNSGt6MGt6RVItZnJtbnlMYVAzN2xKQnVFbDhWTTNneWpNX3dZVzZVVzZ1NnRCYmFsM3AyS21xZTB1bXBDTzlWRFZaSVNCTl8tT2hjZk5qa2xOU2VTUElSQnZFY1h4bmlPUXFOZlBQcGJaS0Q3YmpJOVZ0R2dYWWdPRUduVGRxb2c2azc3Yk5IcHZsdzJoSHRlLWJteklaRHpzVy1tcUxwSzh3cU1USl9NbnFFZkE0WQ?oc=5",
-      "player": "Jayden Maiava",
-      "age_hours": 16,
-      "score": 22
-    },
-    {
       "headline": "Sling-free Arch Manning updates injury status, talks Texas football future beyond 2026",
       "source": "247Sports",
       "domain": "247sports.com",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOY1BzOG52ZkZSU1lCOXIwSXJnV0Vhd3Y5R29nbEZfcjluV0FpeEhEM3ptSkNueFhKVWVwekVic2RXTFo1ekF6UXNVQ21fcks4eFB5c3h6OTN5NktmMTJzTlMzZVJnY1NqSlNiSG5JdEhtazVtUkFzYnl6RHI3aXE2V3RXblJnMVFBRVotaHhtNWxfR3pjeWZyNHhJcWV0ajl2TVVldFJtXzJ6UUhmSVpBdWF0RHJqT21fa2JtVHdXMjNLRTdHMlJkNXFRbWY1Y0FGNnRYbDRxaw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX293eDZwVU5PVllvenF0bzBTb21CY2t5M1Y5enE3UnlQOThpZ1hMM0plLXFyaG92YTBaa3phMUljTHhCN2ctTUkzQ2FraXJqTXVfZEZTOGR0QUt1MnM5cTdjV0wzaDlOaEZ3QW1FMDF0X1JXSHdjeUpJQUN1NXlGYXNyRmZNekgzTDVkb2VnNEItalhsYTNwX0FQamJQMTZWNXlUeHhoNlNUV0NJeEJxWTZyRGNMa3hmamltbVVHRTNEenIw?oc=5",
       "player": "Arch Manning",
-      "age_hours": 16,
+      "age_hours": 22,
       "score": 21
     },
     {
-      "headline": "Arch Manning Makes Scary Concussion Admission After HC Steve Sarkisian Comes Clean on QB's Injury",
-      "source": "Yahoo Sports",
-      "domain": "sports.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQWU3ZnMtQ3RNb09IOFZiVmM4MXRkVk11M19Za2d5akY3OWJzcG1FeGZKZ1JBT2k0MVA3LTFGZXBadTg3RHIwaDBpSGswbnJ4bmFMZkpXNzJ4TTZ0aExmVWYtcXR1MDB2R0RzODVUbktkdDVDdG9DZ2otSzdSaTBMU1lVZW9kMnJJejZWQ2s1ZDZBQ3QtNUFZWDY3bVJ1YmZLRTBv?oc=5",
+      "headline": "Texas Longhorns Practice Observations, Injury Notes Before CFP",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa1ZFdnVSS2owcURzanUtQURxekZVWjZOZkdiVjkyQzl4R2tGRVFJVEllNTRjTTZBM3Z3aVRDRW5jNzdjak9ja1JITnVVcE1tcXM3bmFBRDhxVjE5eG1uUm4wV2wyUXo1UHFQU01fank0dHVLX3kwVnFxSWE2d0tvd3hNZURhX2gxdGpFYjAyXzdjeWN4ZHBOdnByVTJBMzJVRG5OWEd3?oc=5",
       "player": "Arch Manning",
-      "age_hours": 11,
+      "age_hours": 12,
       "score": 21
     },
     {
-      "headline": "QB Dante Moore Passes On NFL Draft Again, Will Return To Oregon For Fifth Season",
-      "source": "FOX Sports",
-      "domain": "foxsports.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNDNjZGFBcnFZRW94dmtqb1pmMWtuSFotWmh1S3lVd2Y5aDBtQnFlZWpIZ3dIRHNVUlo2U051eFZKbTgwSFJ6QkVLUWdGQ3Q3Y296XzNhNlJzS0l2T2Z0bGx5M2tZZmJRcHFZaFk0aXJPbTR2VzdHN0NkWmY0NktuVV9WRmhMZlMxUEZrRNIBjAFBVV95cUxQUFJhYnYyV3diZWJCUXZMem5ST21ta3BMMkYtckQ4bXpIUW94dFdtdS1HWDBLNHdTSnFRSzZ5OEVHV3J3Wnc5dGdJWHZhWGJGLURUdGRoU2NFWnVsYzFMZFhxalFXcGppRldqcWJ0cWgyNnV0d1JSUGVuNWZpUkNPLUMwYlpUUVZQU1NmNQ?oc=5",
+      "headline": "NFL Draft Dominoes Falling for Oregon Ducks With Dante Moore Decision",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc1NKMElQTGw0YUpDM1E1cWJfa1FwTkZ3dlZYR0hRcEQ3VEZzUkwyNVZ3bVlGNUpBOHlNT2NURTdiTUhOYzV0WmpfN2dYTGw4MWVDZmdvNWJIZERWRGF4OVhyMUxBMWR3WlRGbXJiX3g3UzZDYnE3YXgxdU5SaWV2QmoyWUI2clg4ZzBlcVhmLUctbU5DYTR2bWVsNG9YTWprcU85TnB3?oc=5",
       "player": "Dante Moore",
       "age_hours": 13,
+      "score": 20
+    },
+    {
+      "headline": "Oregon Fans Will Love How Ducks Receivers Reacted to Dante Moore's NFL Draft Choice",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVE9qMFlzZHB1YWs0VmZtS2dUc1YzYUpVUG9kMWtjNFRUY25TMlJOamJuMVJUMzREaFYtUDVuaUpwVVY5U2pON3JYTzRieWVFaGlxV3BrZ3Y2Q1FIeDlTMnZrQk1jZkJmWXQtVE9wVHdVOXREX0lqS1JqcG0zMlVjQjh0NFJCMzdqTFMtMTVhbkh6Mmc4bEdVZXJwZkJXZWNwOEdHclJuWnRVaEwzTG51SVB3?oc=5",
+      "player": "Dante Moore",
+      "age_hours": 9,
       "score": 20
     },
     {
@@ -2595,17 +2577,35 @@
       "domain": "nytimes.com",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTklUd3NHaVZ3ZGkxQ1ItTDRNenpjenk0RGVzbkFUbmdZekxYa2VaVVg4c0xGUDZCODJLbFlZLU1mYlFJNlBHQkVQSTEzcXhnRlFwa0swQnZ3UmlRZVRobUY4b3A3XzVUZFN0ajk2TFM1eGNXUE5KckIybGlld1E4aHVGQjBVUFpsaFkxSGFGcXM3ZkdlV202SXItX19zdVU?oc=5",
       "player": "CJ Carr",
-      "age_hours": 3,
+      "age_hours": 21,
       "score": 19
     },
     {
-      "headline": "Notre Dame 2027 Transfer Portal QB Tracker: Evaluating Potential Options If CJ Carr Leaves for the 2027 NFL Draft",
-      "source": "A to Z Sports",
-      "domain": "atozsports.com",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQb1hQUEpRbWVCTHRvYUhMbDFnMlJhSl9FcGRUWXVSNl9JWU5vQ3RSaUdyRDRlRlR3amZVUDB4NzB1b2VBZFVNbmY1V0FzbFNSQ0xqNzdJSnFTb3lXS0dQaEVBYlJpZ3hoRy1lanY2T1JHbFNNN2pWcVpnbkl4eUpwOXExWHpBRGFidm5nM3FueUFNVzFGeFUwU2duSVFBX2tRUGFaeWVuSzFnRVV3WFUwQXVicHBKaTFxLXlpcUhfakstbmoyX2lUM2tZU3RTMnJ1Z1NPOWdrdkdVcklES1pncVFrY2czRW5Za1hDTTZOZmtuZnNDZC00LTZkS0liMlA3Qjd0RDF1TWdvaGw2d3o0Y0Y4UGkyZGp1WWRzclRRZzh0ZFE?oc=5",
+      "headline": "NFL draft early entrant tracker: Who is in and who is still deciding?",
+      "source": "USA Today",
+      "domain": "usatoday.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUHRoUmJGTmF4bHRlRGNXRjJHd2gtcmN3bEZnUy10U29YaVJEOVZJVDExbE9Vd2dibDFTUUNfeG1uUEdVYzZoNW1NQWtORVdDNktsUl9YZjFuWElBeGhnblUyak55UHh3RG5oUzBKUG9Qa1VSR3lBX2hOZEN5VGlvZkVtLUJmNTB3MXNOMG1mNG5lYU5obzZkNHBKQTE5MjNvbTc3eFkydnVSTHhIUnN4UWt2MDRnblFxZnVldFBOT2VHT0U?oc=5",
       "player": "CJ Carr",
-      "age_hours": 22,
-      "score": 19
+      "age_hours": 16,
+      "score": 18
+    },
+    {
+      "headline": "Drew Mestemaker declares for 2027 NFL Draft. Will he be the No. 1 pick?",
+      "source": "The New York Times",
+      "domain": "nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQblNHdVN6MEUyZHBzVzlUZThyQlptNnRNaW91MUpTbmloLW9NVmo0ZVJqeFpSd3FmeldmSXJUNEFUYTZ1ZGlLRzB6YmtRbXp4bjlMZjV5WHdzVURjampqRVYycndDME5obFBaMEs3Q3RaN0JqYV9HOFpOUjR1M0VHa21qZnJRNXB3TE1iaVNkRVBPUFp3YmUtWg?oc=5",
+      "player": "Drew Mestemaker",
+      "age_hours": 30,
+      "score": 18
+    },
+    {
+      "headline": "Record-Breaking Quarterback Rises as Transfer Portal Option for USC Trojans",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUmJSZEJfeTNNSGt6MGt6RVItZnJtbnlMYVAzN2xKQnVFbDhWTTNneWpNX3dZVzZVVzZ1NnRCYmFsM3AyS21xZTB1bXBDTzlWRFZaSVNCTl8tT2hjZk5qa2xOU2VTUElSQnZFY1h4bmlPUXFOZlBQcGJaS0Q3YmpJOVZ0R2dYWWdPRUduVGRxb2c2azc3Yk5IcHZsdzJoSHRlLWJteklaRHpzVy1tcUxwSzh3cU1USl9NbnFFZkE0WQ?oc=5",
+      "player": "Jayden Maiava",
+      "age_hours": 34,
+      "score": 18
     }
   ],
   "kalshi": [
@@ -2616,33 +2616,33 @@
       "candidates": [
         {
           "name": "Drew Mestemaker",
-          "pct": 48,
+          "pct": 52,
           "tracked": true
         },
         {
           "name": "Jeremiah Smith",
-          "pct": 42,
+          "pct": 28,
           "tracked": false
         },
         {
           "name": "CJ Carr",
-          "pct": 9,
+          "pct": 10,
           "tracked": true
         },
         {
           "name": "Austin Simmons",
-          "pct": 4,
+          "pct": 9,
           "tracked": false
-        },
-        {
-          "name": "Arch Manning",
-          "pct": 2,
-          "tracked": true
         },
         {
           "name": "Lincoln Kienholz",
           "pct": 2,
           "tracked": false
+        },
+        {
+          "name": "Arch Manning",
+          "pct": 1,
+          "tracked": true
         },
         {
           "name": "Dante Moore",
@@ -2670,12 +2670,17 @@
         },
         {
           "name": "Los Angeles C",
-          "pct": 18,
+          "pct": 14,
+          "tracked": false
+        },
+        {
+          "name": "New York J",
+          "pct": 11,
           "tracked": false
         },
         {
           "name": "Tennessee",
-          "pct": 13,
+          "pct": 8,
           "tracked": false
         },
         {
@@ -2695,11 +2700,6 @@
         },
         {
           "name": "Cleveland",
-          "pct": 2,
-          "tracked": false
-        },
-        {
-          "name": "Las Vegas",
           "pct": 2,
           "tracked": false
         }
