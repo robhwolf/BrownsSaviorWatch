@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T17:25:47.452148+00:00",
+  "updated_at": "2026-12-18T21:37:45.981235+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -2536,21 +2536,21 @@
   ],
   "news": [
     {
-      "headline": "No. 5 Texas vs. No. 12 Boise State: How to Watch, Odds, Injuries, and More",
-      "source": "Sports Illustrated",
-      "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYk9ueVVCTmRpM2M5TFpaUmZrdElPbzdESnJNUnlEZ1V5eG1lNXl2dkdPRUJxZGtfb0t1b2dXeF9rbHJmTVhqWkc5dng5LVQ5OWctM0dhVmsxVmpwTURvOGs2Wld5Zl9CMGZXWndTSkI2akoxTVhXc2swTXRXZmRON19Cd2pRTnpNbTdXdjZubS1JZlhKbTlTdlQyM0RjSXl4eTI5UE1IMzB5RjRjekE?oc=5",
-      "player": "Arch Manning",
-      "age_hours": 22,
-      "score": 21
-    },
-    {
       "headline": "Quarterback Dylan Raiola\u2019s Potential Transfer Portal Decision Gets New Wrinkle",
       "source": "Sports Illustrated",
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLXJvR1A4WkJRVUJYMXRfaHZZQmNSZnY2S3FCbE1wUVpxQ0ZrQXJnTk9JS0NfR0thLUNUeFpUY1NPcmIyR1Jma2pUOVN6WlBTZ1JSQ2g2OFZxX2pKamtoQXhBVGt3b3dFWnYzd0FrTjFDUEY3Wjl3MWdYM3NsTDBwRjVYTFVfZm9zMFdHRlMybjNvcHFEZmI3X0dSQjZ2WGtVVk5vc01Ucmt6aUU5SmlvYURwcGk?oc=5",
       "player": "Dante Moore",
-      "age_hours": 4,
+      "age_hours": 8,
+      "score": 20
+    },
+    {
+      "headline": "Transfer Portal announcements begin for Oklahoma State (Sort of)",
+      "source": "On3",
+      "domain": "on3.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHZCVXVoNE1Zb3VRbG5TczlmdVBYTGJoN2FRYXJraXRodjFPSTZLRlZtYlloOGZMcDg3QURLOGR3ZTVVSE9DRGhYQ0JwcTY3dVZaZkZMN09SbW9yaDN3RTJVWGtsY19YaWdjVE5xWkhld0J6WV9PdWw3cmJrdlItZVpMbTJzWkJ1VU9CR1QtUFlMZ0lPd3JEcm1wX2loOVlsbjhYbzVPYnc?oc=5",
+      "player": "Drew Mestemaker",
+      "age_hours": 3,
       "score": 20
     },
     {
@@ -2559,7 +2559,7 @@
       "domain": "on3.com",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbXAyT0dqWmMyaWplTmRBemxXZXRPamVmQ0FDVzF4d1BfUnFjUVQ0VVZJODY1Z3hrMjBvNTdCajFaUUlxcmlkZVhqcVF1MlJ2SmQ5V3JNeDc2TFpPMTZJMEZrUnNiY0lQYkIwWG1ES2RJVVZxaVpFR21aNUFITFJraS16ZmdWSTAyOVhPV0FCVjRjZnNTSFI4ZjdUTV90eDhFTks1NEoyRzZGT2tQdUgw?oc=5",
       "player": "Drew Mestemaker",
-      "age_hours": 3,
+      "age_hours": 7,
       "score": 20
     },
     {
@@ -2568,7 +2568,7 @@
       "domain": "cbssports.com",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1dBbmxjSmNHenpvTXlqLW5iQmxqcVo3Vi01b3l2RUktRnRvLWd0MXB5a1dfSnZ1MkR6RWVybTNKVkFnU3FXNHpucl9fb1BGX0NkTllrc1l3NldDeUcwSlZ4MG14RURZWXV1cEhQLUpDVUY4RVg0MlJ4ZVprZjRYdFAwcDhLNkFtQ0w1dGJjaU1oemY4MjJTTW5oYw?oc=5",
       "player": "Dante Moore",
-      "age_hours": 89,
+      "age_hours": 93,
       "score": 19
     },
     {
@@ -2577,7 +2577,7 @@
       "domain": "espn.com",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb2xyM3FnU0ZFNThoSHRnQWhOaUZlMTJueS1nNDM5RXRqOWk0bmZtX1ZyZjdJYXpzRzV2WEFsQ2dsWWF4ZmpsUWxzdnhHdWFlUE9nbmV3NHh2TUtRYVlVcEMwUDJkQXlFcnJhNUNEelp6bU9JRFpDc0VfMzAxZnRYTVl1RV9lZm1lV2NPaTI4dlpqd1JiNG9UMFRSQnJKOHNkWHU5Rmk4TlJEX0E?oc=5",
       "player": "CJ Carr",
-      "age_hours": 54,
+      "age_hours": 58,
       "score": 18
     },
     {
@@ -2586,25 +2586,25 @@
       "domain": "on3.com",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KSjRkaVR0SmdCcC1iUkVROVF4WElQdGZTQkQwZEJ3b1MzRzh0cDJxcFM5Z3lZTFBZcjFzWmRuZDVsNEthUVVKYU4yeVFkVHNReUVYZlRCbmwtZS1OTjlTNERMVHM0NkZXWU1ZcE1ySjdPTWNzLW1YZVlQaw?oc=5",
       "player": "Darian Mensah",
-      "age_hours": 7,
+      "age_hours": 11,
       "score": 18
     },
     {
-      "headline": "NFL Draft 2027 underclassman tracker: Drew Mestemaker, Ashton Hampton declare",
+      "headline": "2027 NFL Draft QBs decision updates: Who\u2019s turning pro? Who\u2019s returning to school?",
       "source": "The New York Times",
       "domain": "nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSnFTYVhyay0zT2x5bGhJMVNmOXFJVUVNMEJuY09sUF9xWGlnUXY1dzZveUVJdFB3MkI2aXlKT1IwU3lwTGh1a05wdHc1WV82Y1lmX2hmMFMtOUp1bk1WOWhwbkp3U0oxUGJRWlFqdC1ZTDdlNC1tZWpHQll1YU5CcW5RZGZyM01Hajc1YWFWS1psdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN0EwMnItSXJyc0QwV3RzUDVrNlY2RVdMSUo2Mi1sZkdQR1ZXUTRvZXpjV1Q0eFJidS1JOTVjbzk5Tjd6cXNNZURaNHZWMGxaS2dGX25WTkFHd2doTGRaODBtTjhQRXVlMDFsTG9wZTBmTUhnMlVaV0xTZEptQkpyN2hQWS14SHZPQzRyanNVM05aUQ?oc=5",
       "player": "Drew Mestemaker",
-      "age_hours": 27,
+      "age_hours": 52,
       "score": 18
     },
     {
-      "headline": "TCU Coach Jason Eck Pokes Fun at Dante Moore's NFL Decision",
+      "headline": "No. 5 Texas vs. No. 12 Boise State: How to Watch, Odds, Injuries, and More",
       "source": "Sports Illustrated",
       "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaFo3aDJROVI3eHlUeEVMUVAtd1lXUkZ3Xy14eHhmbmFyRC00ODEtNDNxUTBlbWNSMk04bXF4N1JYU3hLbGx2WkVoanFkWHVjaGxUN2UyZTY5VG9CRG1mRUplNEhtbkJWQUVnSzY2Z2xhclBDT3lQTHBFQUYwLTZqcmVUSDhJRVF2aVBXc3d2bmg5SnRPSFRaN29lR0dMWjdYQlRwNUN1T3VBY01NZl9Z?oc=5",
-      "player": "Dante Moore",
-      "age_hours": 22,
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYk9ueVVCTmRpM2M5TFpaUmZrdElPbzdESnJNUnlEZ1V5eG1lNXl2dkdPRUJxZGtfb0t1b2dXeF9rbHJmTVhqWkc5dng5LVQ5OWctM0dhVmsxVmpwTURvOGs2Wld5Zl9CMGZXWndTSkI2akoxTVhXc2swTXRXZmRON19Cd2pRTnpNbTdXdjZubS1JZlhKbTlTdlQyM0RjSXl4eTI5UE1IMzB5RjRjekE?oc=5",
+      "player": "Arch Manning",
+      "age_hours": 27,
       "score": 17
     }
   ],
@@ -2626,7 +2626,7 @@
         },
         {
           "name": "CJ Carr",
-          "pct": 6,
+          "pct": 10,
           "tracked": true
         },
         {
@@ -2669,8 +2669,8 @@
           "tracked": false
         },
         {
-          "name": "Tennessee",
-          "pct": 11,
+          "name": "Los Angeles C",
+          "pct": 14,
           "tracked": false
         },
         {
@@ -2679,7 +2679,7 @@
           "tracked": false
         },
         {
-          "name": "Los Angeles C",
+          "name": "Tennessee",
           "pct": 9,
           "tracked": false
         },
