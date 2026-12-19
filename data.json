@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:57:45.322339+00:00",
+  "updated_at": "2026-12-19T21:51:38.568394+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -2536,21 +2536,12 @@
   ],
   "news": [
     {
-      "headline": "NFL Draft 2027 underclassman tracker: Drew Mestemaker, Ashton Hampton declare",
-      "source": "The New York Times",
-      "domain": "nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSnFTYVhyay0zT2x5bGhJMVNmOXFJVUVNMEJuY09sUF9xWGlnUXY1dzZveUVJdFB3MkI2aXlKT1IwU3lwTGh1a05wdHc1WV82Y1lmX2hmMFMtOUp1bk1WOWhwbkp3U0oxUGJRWlFqdC1ZTDdlNC1tZWpHQll1YU5CcW5RZGZyM01Hajc1YWFWS1psdw?oc=5",
-      "player": "Drew Mestemaker",
-      "age_hours": 9,
-      "score": 22
-    },
-    {
       "headline": "Scouts split on Arch Manning as first-round NFL draft pick if he leaves Texas",
       "source": "ESPN",
       "domain": "espn.com",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQU1meGVlS2FxSzFXSkNJaW9CN0dvOWpkTzhqN0JMd0RoOGZYalVLam9sdlJrVzZWOWFCVnpYUkhTRklXdjJnVVk1ODJ0cHYtTUgyS3ZvaFpaRVRkVFliZElCNFpZUHUwblNpWnlPbERCMWVfcVBFalVNZC1NWjRyMllXZDlmYlhpU2hTLUZsWkNjY0VjaGZtVVhRQ2MwNkFqLTM3RGZVY1dCZU96XzFn?oc=5",
       "player": "Arch Manning",
-      "age_hours": 3,
+      "age_hours": 6,
       "score": 22
     },
     {
@@ -2559,7 +2550,7 @@
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcnF1VkEwRVJ5U0hoOTVLQjlQT0lnTVBZVFdGWmpsOG1KZjhBQ25RRF9HWHU3SWgtbWRCcm5tZ2VVanc3azNfZ1dpWVFvbGJTb0pVa1lXMzkyczlXYVk2SkFTMnZOLThVVDUyRWl4bUVoQU8wWWZEeEE2WFZ1MC1WaWxxMlNYc0ZiWXgwcGNEa0RPbHNQMThVN1R6SnA0RlZLLU5wblRXcUJ6MkpLZk52QlUtYy1kWXIx?oc=5",
       "player": "Dante Moore",
-      "age_hours": 5,
+      "age_hours": 8,
       "score": 21
     },
     {
@@ -2568,7 +2559,7 @@
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTnc4OEFiU2lhdGdoVXBsRE5qVkdsNnNPQ1hsTzBaRGtseVNHeHM2NS1nMTBRS0t4NmNVanlYNzJkQi1wVVN0MVRxRWswVWlNUkdmWVlZOVNYWXJEZk1IaldXN0didVNmTjlPTUNlRktFOVBvQ3JFNTdQQXdUU2pEd2JKamNsbEh4V2F4UDV4WkZWb21kcFMwQXhlRExnWUU?oc=5",
       "player": "Darian Mensah",
-      "age_hours": 2,
+      "age_hours": 5,
       "score": 21
     },
     {
@@ -2577,7 +2568,16 @@
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdlF4a3l3UWZ5eUVldGJqS2RFc2ZKTjBoN202cDBkWnZaZkdPUVNyVERrNGJtbkY3RGwyUWNDR1paR1YzMjlCWTg4QTVaT0t6dGVDSzlqLWFtdHR6TnVMSWFGUVo4TXZPbWV5YzZFQTQ5YlphMDFTQXNIU2RxXzVlUGZiYjlTeVNWTU9WQ1FzRDlNOUJMdFhiX3dHS3hEZzlWM05xYkdzMVFOOGk5?oc=5",
       "player": "Dante Moore",
-      "age_hours": 21,
+      "age_hours": 24,
+      "score": 20
+    },
+    {
+      "headline": "Six Oregon Ducks Starters Whose NFL Draft Decisions Loom Large",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSmc1SFZiVEI4NmtDRWM3MkJrOFNRMkpJaVV4RjFOQUk5WjJ6aVlyU2NFaFpZY1NCN2U5U3VYdG9MMFpsWFVweXE5Z1lGOXQtU3FLU0dELW0yRWZBM0VYQ3MwYl9GWGlxVW9XLXM5MWRFd28yUFNhV0lKSzg3YWI5enRIYmVUaFh0TDhyWktsN0FxVkhRNHZ3TkJOR3Vhd0IwZVNwM2V1UGpLX3ExNTVqWjU3eTlJNGtvRUJwRlhNcnkzM05TT0Nv?oc=5",
+      "player": "Dante Moore",
+      "age_hours": 1,
       "score": 20
     },
     {
@@ -2586,7 +2586,7 @@
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOS1xWkNrRHBtNjNMTmhRb2drbXIzNGcycm80R0F3RFFrbzJwQTRKcXV1UW9jZDR3MkxwdWhZd0tjc1RHeTZhaHd2V2VRUEtkQmF3cHNMMGdleThWVGVZRjlfc3JpWV9ELUxOMzVVZl9RUU5PREduYWprTW9jLXp1d2JOVXlPZUhzalhqdGRJSHlZRkE?oc=5",
       "player": "Dante Moore",
-      "age_hours": 4,
+      "age_hours": 7,
       "score": 20
     },
     {
@@ -2595,16 +2595,16 @@
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTnNGaFBzZE9Tb2VBOGhqdXVHWlN4b2U0M3dLVHlRVzZUZnpESVZSejBsYkpvSms0WDBPSUI5ZDI2c1Zfb3p2UUdwNUU2eXF4dDRzak12V243QVFfTUZnUExtdmdtaXlObHZFbkpvQXBaZzcwQ3F1R3Z5YVg4QW5ITDQydkoxMHdVWUNwVEprVDViUUpiTktiVmRKZVhrVGEwMnlUeGR6Si1fcXVTN0E?oc=5",
       "player": "Darian Mensah",
-      "age_hours": 2,
+      "age_hours": 5,
       "score": 20
     },
     {
-      "headline": "Transfer Portal announcements begin for Oklahoma State (Sort of)",
-      "source": "On3",
-      "domain": "on3.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR3NPM0Q1cUo1OWU0NFRPeGlPeF83ZW1PUGhFd2JGUXI3NEplVW1CQmVIYVFEeVhRMTZIbVZ3dGpkNWYwLVZOeEpPNHN1QlBkbnpEeHkyanY4b19xWTVHWmJCc3UtNFN5RG9fYjM2blJrWTEzbEQtWElEVmJmd1NOQXBIWktGWVVNdnppWHpnS01kTUltTFhtaFg0TTNYeUloaU9CX3BjamJRZw?oc=5",
+      "headline": "Braden Atkinson, Keali'i Ah Yat Give Oklahoma State New QB Transfer Portal Options",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY2QzMjRxMGJvZ245WjUzdXdLazZqZ0hTczNxcHE2MnpTTnBNaldxcnVFeXREamdjaUR0aWNoUklDeXNmVFVtX1BONy0wOUtBVFU4a3hVLXZPSlU0ZjVaVDUwQmhyRVNXOUhURmZiemtfa3lNMmh5Q1hBVUNZbTE3eWVvUDNWMm9mWjU4MFVHc1FIZl9iUGIxcmgtbXQtOTVsVy1yT1NRM2NqOFM1Q2d5Y2ZmRjdCckcteHU0T21aTnRXUHc4ZDJibHBJaw?oc=5",
       "player": "Drew Mestemaker",
-      "age_hours": 24,
+      "age_hours": 0,
       "score": 20
     }
   ],
@@ -2621,7 +2621,7 @@
         },
         {
           "name": "Jeremiah Smith",
-          "pct": 29,
+          "pct": 30,
           "tracked": false
         },
         {
@@ -2631,7 +2631,7 @@
         },
         {
           "name": "Austin Simmons",
-          "pct": 8,
+          "pct": 5,
           "tracked": false
         },
         {
@@ -2665,7 +2665,7 @@
       "candidates": [
         {
           "name": "Miami",
-          "pct": 63,
+          "pct": 57,
           "tracked": false
         },
         {
@@ -2680,7 +2680,7 @@
         },
         {
           "name": "Tennessee",
-          "pct": 9,
+          "pct": 10,
           "tracked": false
         },
         {
