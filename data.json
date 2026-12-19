@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:01:05.787408+00:00",
+  "updated_at": "2026-12-19T03:26:47.691169+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -2536,12 +2536,30 @@
   ],
   "news": [
     {
+      "headline": "NFL Draft 2027 underclassman tracker: Drew Mestemaker, Ashton Hampton declare",
+      "source": "The New York Times",
+      "domain": "nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSnFTYVhyay0zT2x5bGhJMVNmOXFJVUVNMEJuY09sUF9xWGlnUXY1dzZveUVJdFB3MkI2aXlKT1IwU3lwTGh1a05wdHc1WV82Y1lmX2hmMFMtOUp1bk1WOWhwbkp3U0oxUGJRWlFqdC1ZTDdlNC1tZWpHQll1YU5CcW5RZGZyM01Hajc1YWFWS1psdw?oc=5",
+      "player": "Drew Mestemaker",
+      "age_hours": 9,
+      "score": 22
+    },
+    {
       "headline": "Oregon Star Dakorien Moore Clarifies Transfer Portal Status",
       "source": "Sports Illustrated",
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdlF4a3l3UWZ5eUVldGJqS2RFc2ZKTjBoN202cDBkWnZaZkdPUVNyVERrNGJtbkY3RGwyUWNDR1paR1YzMjlCWTg4QTVaT0t6dGVDSzlqLWFtdHR6TnVMSWFGUVo4TXZPbWV5YzZFQTQ5YlphMDFTQXNIU2RxXzVlUGZiYjlTeVNWTU9WQ1FzRDlNOUJMdFhiX3dHS3hEZzlWM05xYkdzMVFOOGk5?oc=5",
       "player": "Dante Moore",
-      "age_hours": 3,
+      "age_hours": 5,
+      "score": 20
+    },
+    {
+      "headline": "Why Early NFL Mock Drafts See Oklahoma State\u2019s Drew Mestemaker as Top Pick",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR19BY0sxX1hIQmp1Z0d6R18xYzVBaHVlRXk4bHBEQ3gxRU1xUjFnTUQxRW9WQ3dWc2VndDNjUEZUM3dkUXdyVmxEcWpqcmo0N3lfcU4yNWk4M3Q0Nk9RZWpYSUZ1QjEzOS1WdjdURXN4aEp6MUFDQ0NYcHlsMkFCVDc1US1mSGpnMm5jQ2tfYnhJMFFBN3BUQ1ZQX0FMN2s5S3RrZzhHM0ZOeEZhUERMbA?oc=5",
+      "player": "Drew Mestemaker",
+      "age_hours": 10,
       "score": 20
     },
     {
@@ -2550,7 +2568,7 @@
       "domain": "on3.com",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHZCVXVoNE1Zb3VRbG5TczlmdVBYTGJoN2FRYXJraXRodjFPSTZLRlZtYlloOGZMcDg3QURLOGR3ZTVVSE9DRGhYQ0JwcTY3dVZaZkZMN09SbW9yaDN3RTJVWGtsY19YaWdjVE5xWkhld0J6WV9PdWw3cmJrdlItZVpMbTJzWkJ1VU9CR1QtUFlMZ0lPd3JEcm1wX2loOVlsbjhYbzVPYnc?oc=5",
       "player": "Drew Mestemaker",
-      "age_hours": 6,
+      "age_hours": 8,
       "score": 20
     },
     {
@@ -2559,7 +2577,7 @@
       "domain": "on3.com",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbXAyT0dqWmMyaWplTmRBemxXZXRPamVmQ0FDVzF4d1BfUnFjUVQ0VVZJODY1Z3hrMjBvNTdCajFaUUlxcmlkZVhqcVF1MlJ2SmQ5V3JNeDc2TFpPMTZJMEZrUnNiY0lQYkIwWG1ES2RJVVZxaVpFR21aNUFITFJraS16ZmdWSTAyOVhPV0FCVjRjZnNTSFI4ZjdUTV90eDhFTks1NEoyRzZGT2tQdUgw?oc=5",
       "player": "Drew Mestemaker",
-      "age_hours": 11,
+      "age_hours": 13,
       "score": 20
     },
     {
@@ -2568,7 +2586,7 @@
       "domain": "foxsports.com",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVXdDOE1zU2s4eU1jM3JJTHZwbHdXQ2pQNXlKS1BVZHRaVDBIMGRjRnJrUEhWV3hqS0stSmFQTEZWOWhWSGVEa2lGMmk0ZWMxRFBaV2plc1RpR3RCMVp1anQ3bF9OYzExRGs5Y2dtbUVHSGhUNVlxYTdIa2lvS1ZTRndYZmk3X2ZrSkloRFg1NnFqTzdXMXh5LVFFQTVGZWVxUVN1Rjd2SzRzMTRMbnfSAa4BQVVfeXFMT0o1ZjV3Q252cWZ3Vld6TmdxS2NNY2hoa3VfMi1UblYtdmRWVGYzRVBhSHFKQmFka3lOR1lfZG9WUm1jS0lhRHZWZ3N1WGVqbEtmUWd6MU43RTBMY0FyVVFueVNxcXNYazhQMGJQZzJWbnlKS0NteEVHVnQzWnp6NkRGY2dpcXVIN05nYTAzMC1saExzMllvSWpHMjRhZEU5WmZSVGplaUc1ZGlYcXhn?oc=5",
       "player": "Arch Manning",
-      "age_hours": 4,
+      "age_hours": 6,
       "score": 20
     },
     {
@@ -2577,7 +2595,7 @@
       "domain": "cbssports.com",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1dBbmxjSmNHenpvTXlqLW5iQmxqcVo3Vi01b3l2RUktRnRvLWd0MXB5a1dfSnZ1MkR6RWVybTNKVkFnU3FXNHpucl9fb1BGX0NkTllrc1l3NldDeUcwSlZ4MG14RURZWXV1cEhQLUpDVUY4RVg0MlJ4ZVprZjRYdFAwcDhLNkFtQ0w1dGJjaU1oemY4MjJTTW5oYw?oc=5",
       "player": "Dante Moore",
-      "age_hours": 96,
+      "age_hours": 99,
       "score": 19
     },
     {
@@ -2586,25 +2604,7 @@
       "domain": "espn.com",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb2xyM3FnU0ZFNThoSHRnQWhOaUZlMTJueS1nNDM5RXRqOWk0bmZtX1ZyZjdJYXpzRzV2WEFsQ2dsWWF4ZmpsUWxzdnhHdWFlUE9nbmV3NHh2TUtRYVlVcEMwUDJkQXlFcnJhNUNEelp6bU9JRFpDc0VfMzAxZnRYTVl1RV9lZm1lV2NPaTI4dlpqd1JiNG9UMFRSQnJKOHNkWHU5Rmk4TlJEX0E?oc=5",
       "player": "CJ Carr",
-      "age_hours": 62,
-      "score": 18
-    },
-    {
-      "headline": "Cane Moms: How Naomi Mensah Sacrificed and Raised a Heisman Finalist",
-      "source": "On3",
-      "domain": "on3.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KSjRkaVR0SmdCcC1iUkVROVF4WElQdGZTQkQwZEJ3b1MzRzh0cDJxcFM5Z3lZTFBZcjFzWmRuZDVsNEthUVVKYU4yeVFkVHNReUVYZlRCbmwtZS1OTjlTNERMVHM0NkZXWU1ZcE1ySjdPTWNzLW1YZVlQaw?oc=5",
-      "player": "Darian Mensah",
-      "age_hours": 15,
-      "score": 18
-    },
-    {
-      "headline": "2027 NFL Draft QBs decision updates: Who\u2019s turning pro? Who\u2019s returning to school?",
-      "source": "The New York Times",
-      "domain": "nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN0EwMnItSXJyc0QwV3RzUDVrNlY2RVdMSUo2Mi1sZkdQR1ZXUTRvZXpjV1Q0eFJidS1JOTVjbzk5Tjd6cXNNZURaNHZWMGxaS2dGX25WTkFHd2doTGRaODBtTjhQRXVlMDFsTG9wZTBmTUhnMlVaV0xTZEptQkpyN2hQWS14SHZPQzRyanNVM05aUQ?oc=5",
-      "player": "Drew Mestemaker",
-      "age_hours": 55,
+      "age_hours": 64,
       "score": 18
     }
   ],
@@ -2616,12 +2616,12 @@
       "candidates": [
         {
           "name": "Drew Mestemaker",
-          "pct": 54,
+          "pct": 52,
           "tracked": true
         },
         {
           "name": "Jeremiah Smith",
-          "pct": 33,
+          "pct": 28,
           "tracked": false
         },
         {
