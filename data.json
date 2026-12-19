@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:37:45.981235+00:00",
+  "updated_at": "2026-12-19T01:01:05.787408+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -2536,12 +2536,12 @@
   ],
   "news": [
     {
-      "headline": "Quarterback Dylan Raiola\u2019s Potential Transfer Portal Decision Gets New Wrinkle",
+      "headline": "Oregon Star Dakorien Moore Clarifies Transfer Portal Status",
       "source": "Sports Illustrated",
       "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLXJvR1A4WkJRVUJYMXRfaHZZQmNSZnY2S3FCbE1wUVpxQ0ZrQXJnTk9JS0NfR0thLUNUeFpUY1NPcmIyR1Jma2pUOVN6WlBTZ1JSQ2g2OFZxX2pKamtoQXhBVGt3b3dFWnYzd0FrTjFDUEY3Wjl3MWdYM3NsTDBwRjVYTFVfZm9zMFdHRlMybjNvcHFEZmI3X0dSQjZ2WGtVVk5vc01Ucmt6aUU5SmlvYURwcGk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdlF4a3l3UWZ5eUVldGJqS2RFc2ZKTjBoN202cDBkWnZaZkdPUVNyVERrNGJtbkY3RGwyUWNDR1paR1YzMjlCWTg4QTVaT0t6dGVDSzlqLWFtdHR6TnVMSWFGUVo4TXZPbWV5YzZFQTQ5YlphMDFTQXNIU2RxXzVlUGZiYjlTeVNWTU9WQ1FzRDlNOUJMdFhiX3dHS3hEZzlWM05xYkdzMVFOOGk5?oc=5",
       "player": "Dante Moore",
-      "age_hours": 8,
+      "age_hours": 3,
       "score": 20
     },
     {
@@ -2550,7 +2550,7 @@
       "domain": "on3.com",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHZCVXVoNE1Zb3VRbG5TczlmdVBYTGJoN2FRYXJraXRodjFPSTZLRlZtYlloOGZMcDg3QURLOGR3ZTVVSE9DRGhYQ0JwcTY3dVZaZkZMN09SbW9yaDN3RTJVWGtsY19YaWdjVE5xWkhld0J6WV9PdWw3cmJrdlItZVpMbTJzWkJ1VU9CR1QtUFlMZ0lPd3JEcm1wX2loOVlsbjhYbzVPYnc?oc=5",
       "player": "Drew Mestemaker",
-      "age_hours": 3,
+      "age_hours": 6,
       "score": 20
     },
     {
@@ -2559,7 +2559,16 @@
       "domain": "on3.com",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbXAyT0dqWmMyaWplTmRBemxXZXRPamVmQ0FDVzF4d1BfUnFjUVQ0VVZJODY1Z3hrMjBvNTdCajFaUUlxcmlkZVhqcVF1MlJ2SmQ5V3JNeDc2TFpPMTZJMEZrUnNiY0lQYkIwWG1ES2RJVVZxaVpFR21aNUFITFJraS16ZmdWSTAyOVhPV0FCVjRjZnNTSFI4ZjdUTV90eDhFTks1NEoyRzZGT2tQdUgw?oc=5",
       "player": "Drew Mestemaker",
-      "age_hours": 7,
+      "age_hours": 11,
+      "score": 20
+    },
+    {
+      "headline": "Who Is The No. 1 QB In 2027 Draft? How Good Is Arch Manning? NFL Scouts, Execs Weigh In",
+      "source": "FOX Sports",
+      "domain": "foxsports.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVXdDOE1zU2s4eU1jM3JJTHZwbHdXQ2pQNXlKS1BVZHRaVDBIMGRjRnJrUEhWV3hqS0stSmFQTEZWOWhWSGVEa2lGMmk0ZWMxRFBaV2plc1RpR3RCMVp1anQ3bF9OYzExRGs5Y2dtbUVHSGhUNVlxYTdIa2lvS1ZTRndYZmk3X2ZrSkloRFg1NnFqTzdXMXh5LVFFQTVGZWVxUVN1Rjd2SzRzMTRMbnfSAa4BQVVfeXFMT0o1ZjV3Q252cWZ3Vld6TmdxS2NNY2hoa3VfMi1UblYtdmRWVGYzRVBhSHFKQmFka3lOR1lfZG9WUm1jS0lhRHZWZ3N1WGVqbEtmUWd6MU43RTBMY0FyVVFueVNxcXNYazhQMGJQZzJWbnlKS0NteEVHVnQzWnp6NkRGY2dpcXVIN05nYTAzMC1saExzMllvSWpHMjRhZEU5WmZSVGplaUc1ZGlYcXhn?oc=5",
+      "player": "Arch Manning",
+      "age_hours": 4,
       "score": 20
     },
     {
@@ -2568,7 +2577,7 @@
       "domain": "cbssports.com",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1dBbmxjSmNHenpvTXlqLW5iQmxqcVo3Vi01b3l2RUktRnRvLWd0MXB5a1dfSnZ1MkR6RWVybTNKVkFnU3FXNHpucl9fb1BGX0NkTllrc1l3NldDeUcwSlZ4MG14RURZWXV1cEhQLUpDVUY4RVg0MlJ4ZVprZjRYdFAwcDhLNkFtQ0w1dGJjaU1oemY4MjJTTW5oYw?oc=5",
       "player": "Dante Moore",
-      "age_hours": 93,
+      "age_hours": 96,
       "score": 19
     },
     {
@@ -2577,7 +2586,7 @@
       "domain": "espn.com",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb2xyM3FnU0ZFNThoSHRnQWhOaUZlMTJueS1nNDM5RXRqOWk0bmZtX1ZyZjdJYXpzRzV2WEFsQ2dsWWF4ZmpsUWxzdnhHdWFlUE9nbmV3NHh2TUtRYVlVcEMwUDJkQXlFcnJhNUNEelp6bU9JRFpDc0VfMzAxZnRYTVl1RV9lZm1lV2NPaTI4dlpqd1JiNG9UMFRSQnJKOHNkWHU5Rmk4TlJEX0E?oc=5",
       "player": "CJ Carr",
-      "age_hours": 58,
+      "age_hours": 62,
       "score": 18
     },
     {
@@ -2586,7 +2595,7 @@
       "domain": "on3.com",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KSjRkaVR0SmdCcC1iUkVROVF4WElQdGZTQkQwZEJ3b1MzRzh0cDJxcFM5Z3lZTFBZcjFzWmRuZDVsNEthUVVKYU4yeVFkVHNReUVYZlRCbmwtZS1OTjlTNERMVHM0NkZXWU1ZcE1ySjdPTWNzLW1YZVlQaw?oc=5",
       "player": "Darian Mensah",
-      "age_hours": 11,
+      "age_hours": 15,
       "score": 18
     },
     {
@@ -2595,17 +2604,8 @@
       "domain": "nytimes.com",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN0EwMnItSXJyc0QwV3RzUDVrNlY2RVdMSUo2Mi1sZkdQR1ZXUTRvZXpjV1Q0eFJidS1JOTVjbzk5Tjd6cXNNZURaNHZWMGxaS2dGX25WTkFHd2doTGRaODBtTjhQRXVlMDFsTG9wZTBmTUhnMlVaV0xTZEptQkpyN2hQWS14SHZPQzRyanNVM05aUQ?oc=5",
       "player": "Drew Mestemaker",
-      "age_hours": 52,
+      "age_hours": 55,
       "score": 18
-    },
-    {
-      "headline": "No. 5 Texas vs. No. 12 Boise State: How to Watch, Odds, Injuries, and More",
-      "source": "Sports Illustrated",
-      "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYk9ueVVCTmRpM2M5TFpaUmZrdElPbzdESnJNUnlEZ1V5eG1lNXl2dkdPRUJxZGtfb0t1b2dXeF9rbHJmTVhqWkc5dng5LVQ5OWctM0dhVmsxVmpwTURvOGs2Wld5Zl9CMGZXWndTSkI2akoxTVhXc2swTXRXZmRON19Cd2pRTnpNbTdXdjZubS1JZlhKbTlTdlQyM0RjSXl4eTI5UE1IMzB5RjRjekE?oc=5",
-      "player": "Arch Manning",
-      "age_hours": 27,
-      "score": 17
     }
   ],
   "kalshi": [
@@ -2670,7 +2670,7 @@
         },
         {
           "name": "Los Angeles C",
-          "pct": 14,
+          "pct": 15,
           "tracked": false
         },
         {
