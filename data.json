@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T09:51:47.366565+00:00",
+  "updated_at": "2026-12-20T18:08:44.206858+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -2541,16 +2541,7 @@
       "domain": "nytimes.com",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSnFTYVhyay0zT2x5bGhJMVNmOXFJVUVNMEJuY09sUF9xWGlnUXY1dzZveUVJdFB3MkI2aXlKT1IwU3lwTGh1a05wdHc1WV82Y1lmX2hmMFMtOUp1bk1WOWhwbkp3U0oxUGJRWlFqdC1ZTDdlNC1tZWpHQll1YU5CcW5RZGZyM01Hajc1YWFWS1psdw?oc=5",
       "player": "Drew Mestemaker",
-      "age_hours": 12,
-      "score": 22
-    },
-    {
-      "headline": "Scouts split on Arch Manning as first-round NFL draft pick if he leaves Texas",
-      "source": "ESPN",
-      "domain": "espn.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQU1meGVlS2FxSzFXSkNJaW9CN0dvOWpkTzhqN0JMd0RoOGZYalVLam9sdlJrVzZWOWFCVnpYUkhTRklXdjJnVVk1ODJ0cHYtTUgyS3ZvaFpaRVRkVFliZElCNFpZUHUwblNpWnlPbERCMWVfcVBFalVNZC1NWjRyMllXZDlmYlhpU2hTLUZsWkNjY0VjaGZtVVhRQ2MwNkFqLTM3RGZVY1dCZU96XzFn?oc=5",
-      "player": "Arch Manning",
-      "age_hours": 18,
+      "age_hours": 21,
       "score": 22
     },
     {
@@ -2559,26 +2550,8 @@
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZUMxaV92dHZ3SUw4T2JUZXREQ1hVYTE3V2Jmd05GclVZdDZDa3o1Y3FvV1ZPQ0FLcENHYmlyS0dNdE1nWFJ0dkVCaEVUZHY4cFJPd3EtT2NZc3hmQTE2QlBkTmx1SjBNdFpWTkNuMG4yc216UVR6ZGNCWDFkVERPUTlJeHVhRndjMWVOdGhFOVVXa254U1E0NU13aXRKQnJ4WEt5TXlGSkJqdElZdW1QMXp0X3U?oc=5",
       "player": "Trinidad Chambliss",
-      "age_hours": 12,
+      "age_hours": 21,
       "score": 21
-    },
-    {
-      "headline": "Miami RB Javian Mallory leaves CFP game vs. Texas Tech with injury in overtime",
-      "source": "On3",
-      "domain": "on3.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGRnejIxcmVjelNoNXp4bncwNDlZMEd3U0xjU3ZJZzZJRnJ6U1hpN2JWRTV1cnF6RnktaFd4NXM3aFRGTk5VZTk2dEVjUEpUUk5rcWxPSWRWZmtodzZLTk5qM29GbTNpYTZOQnljb0thSmdxcXVCbkNJVk9PRXM4SkhDSVRUS3h5OXBYMEkxMHl1ZVNnajhwM2Rfam5zTGNmbVo5SXNR?oc=5",
-      "player": "Darian Mensah",
-      "age_hours": 5,
-      "score": 21
-    },
-    {
-      "headline": "Oregon Ducks Transfer Portal Count Stands Out Against USC, Rest of Big Ten",
-      "source": "Sports Illustrated",
-      "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOS1xWkNrRHBtNjNMTmhRb2drbXIzNGcycm80R0F3RFFrbzJwQTRKcXV1UW9jZDR3MkxwdWhZd0tjc1RHeTZhaHd2V2VRUEtkQmF3cHNMMGdleThWVGVZRjlfc3JpWV9ELUxOMzVVZl9RUU5PREduYWprTW9jLXp1d2JOVXlPZUhzalhqdGRJSHlZRkE?oc=5",
-      "player": "Dante Moore",
-      "age_hours": 19,
-      "score": 20
     },
     {
       "headline": "Six Oregon Ducks Starters Whose NFL Draft Decisions Loom Large",
@@ -2586,16 +2559,7 @@
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSmc1SFZiVEI4NmtDRWM3MkJrOFNRMkpJaVV4RjFOQUk5WjJ6aVlyU2NFaFpZY1NCN2U5U3VYdG9MMFpsWFVweXE5Z1lGOXQtU3FLU0dELW0yRWZBM0VYQ3MwYl9GWGlxVW9XLXM5MWRFd28yUFNhV0lKSzg3YWI5enRIYmVUaFh0TDhyWktsN0FxVkhRNHZ3TkJOR3Vhd0IwZVNwM2V1UGpLX3ExNTVqWjU3eTlJNGtvRUJwRlhNcnkzM05TT0Nv?oc=5",
       "player": "Dante Moore",
-      "age_hours": 13,
-      "score": 20
-    },
-    {
-      "headline": "One Surprising Transfer Portal Quarterback Target for USC Trojans, Lincoln Riley",
-      "source": "Sports Illustrated",
-      "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSEpXRHRHazNLTEdkQThuc1VDX0pUVmozQWItUWZaUlJCZ3pOQ1cxODZtLXpCR3RuOHNoUHBLMEJSTkZEeU8wdWxHeWxMQ3BxY1VxeGxJSThZRHFiVTQ5a0JtclI5cWxDTjRib3pMcFpFNUlXZjR3bGtESXZtc1JOQWdaOUI0QjVwNFluVWJEMmtOdThaLWR6QlhKZDVfMDhkM2htcGRtLVEtbGk0LXpQaVM4Y3RuUQ?oc=5",
-      "player": "Jayden Maiava",
-      "age_hours": 20,
+      "age_hours": 21,
       "score": 20
     },
     {
@@ -2604,8 +2568,44 @@
       "domain": "cbssports.com",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1dBbmxjSmNHenpvTXlqLW5iQmxqcVo3Vi01b3l2RUktRnRvLWd0MXB5a1dfSnZ1MkR6RWVybTNKVkFnU3FXNHpucl9fb1BGX0NkTllrc1l3NldDeUcwSlZ4MG14RURZWXV1cEhQLUpDVUY4RVg0MlJ4ZVprZjRYdFAwcDhLNkFtQ0w1dGJjaU1oemY4MjJTTW5oYw?oc=5",
       "player": "Dante Moore",
-      "age_hours": 129,
+      "age_hours": 138,
       "score": 19
+    },
+    {
+      "headline": "Arch Manning injury update: Is Texas QB playing vs Boise State in CFP?",
+      "source": "USA Today",
+      "domain": "usatoday.com",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN3REWndSdVNDaEVBaUhHcWlmcVkyZE1QYmQxaU55N1pFUkpKNE9HYmg2SWgzX1c4MmExTUlTS0N2THBvUThhYXh4Skc2a3c3UXl0eDBnbzdRUDVsSFZsVXY4UkJFS05yaEd6aXg5SDJTTUZzbDNYU1c5TXBHeWxjLWp4VVlvS2dsV0JMYWJncm1pb3ZKZXpKMm9YVW9SS29TeXE0UXRxT2tOZ0ZXRVp5SnhjUF9ubG1zNFNfR18xSkUxRUYxN3BaSG14czg4b0J0dW0wclV0MkhOZw?oc=5",
+      "player": "Arch Manning",
+      "age_hours": 23,
+      "score": 19
+    },
+    {
+      "headline": "Scouts split on Arch Manning as first-round NFL draft pick if he leaves Texas",
+      "source": "ESPN",
+      "domain": "espn.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQU1meGVlS2FxSzFXSkNJaW9CN0dvOWpkTzhqN0JMd0RoOGZYalVLam9sdlJrVzZWOWFCVnpYUkhTRklXdjJnVVk1ODJ0cHYtTUgyS3ZvaFpaRVRkVFliZElCNFpZUHUwblNpWnlPbERCMWVfcVBFalVNZC1NWjRyMllXZDlmYlhpU2hTLUZsWkNjY0VjaGZtVVhRQ2MwNkFqLTM3RGZVY1dCZU96XzFn?oc=5",
+      "player": "Arch Manning",
+      "age_hours": 26,
+      "score": 18
+    },
+    {
+      "headline": "Injuries Impact Oregon\u2019s Projected Alamo Bowl Starters vs. Houston Cougars",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcnF1VkEwRVJ5U0hoOTVLQjlQT0lnTVBZVFdGWmpsOG1KZjhBQ25RRF9HWHU3SWgtbWRCcm5tZ2VVanc3azNfZ1dpWVFvbGJTb0pVa1lXMzkyczlXYVk2SkFTMnZOLThVVDUyRWl4bUVoQU8wWWZEeEE2WFZ1MC1WaWxxMlNYc0ZiWXgwcGNEa0RPbHNQMThVN1R6SnA0RlZLLU5wblRXcUJ6MkpLZk52QlUtYy1kWXIx?oc=5",
+      "player": "Dante Moore",
+      "age_hours": 28,
+      "score": 17
+    },
+    {
+      "headline": "Miami rallies from brink, stuns Texas Tech in 2OT to reach CFP quarterfinals",
+      "source": "ESPN",
+      "domain": "espn.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMjNadDdOS3lBWEh4aldyTDN4QktEY041LW9CTTQ0SFVua1h1MElXTEVpWE1MSTdZRVpER0FOQzM1SG5Fdi1uYUprazVPSWdpUTY2bFhraGZMdkV2Q0xnR2kwMnE4R0pqZVFKeThRbGQ2eHpGWnFWS0ptUTloaEpxMEEzMzVuWDV5ZGdERUFZYW9WRnp4a1cyajA0eVRDVlppLXlNQWFveF9UajBW?oc=5",
+      "player": "Darian Mensah",
+      "age_hours": 13,
+      "score": 17
     }
   ],
   "kalshi": [
@@ -2616,7 +2616,7 @@
       "candidates": [
         {
           "name": "Drew Mestemaker",
-          "pct": 52,
+          "pct": 53,
           "tracked": true
         },
         {
@@ -2636,7 +2636,7 @@
         },
         {
           "name": "Arch Manning",
-          "pct": 3,
+          "pct": 4,
           "tracked": true
         },
         {
@@ -2665,12 +2665,12 @@
       "candidates": [
         {
           "name": "Miami",
-          "pct": 59,
+          "pct": 61,
           "tracked": false
         },
         {
           "name": "Los Angeles C",
-          "pct": 12,
+          "pct": 15,
           "tracked": false
         },
         {
@@ -2704,7 +2704,7 @@
           "tracked": false
         }
       ],
-      "field_pct": 9,
+      "field_pct": 4,
       "field_count": 24
     },
     {
