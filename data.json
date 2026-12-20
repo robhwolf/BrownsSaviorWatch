@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T03:12:19.830644+00:00",
+  "updated_at": "2026-12-20T09:51:47.366565+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -2536,12 +2536,12 @@
   ],
   "news": [
     {
-      "headline": "NFL Draft 2027 underclassman tracker: Drew Mestemaker, Ashton Hampton declare - The Athletic",
+      "headline": "NFL Draft 2027 underclassman tracker: Drew Mestemaker, Ashton Hampton declare",
       "source": "The New York Times",
       "domain": "nytimes.com",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSnFTYVhyay0zT2x5bGhJMVNmOXFJVUVNMEJuY09sUF9xWGlnUXY1dzZveUVJdFB3MkI2aXlKT1IwU3lwTGh1a05wdHc1WV82Y1lmX2hmMFMtOUp1bk1WOWhwbkp3U0oxUGJRWlFqdC1ZTDdlNC1tZWpHQll1YU5CcW5RZGZyM01Hajc1YWFWS1psdw?oc=5",
       "player": "Drew Mestemaker",
-      "age_hours": 2,
+      "age_hours": 12,
       "score": 22
     },
     {
@@ -2550,25 +2550,25 @@
       "domain": "espn.com",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQU1meGVlS2FxSzFXSkNJaW9CN0dvOWpkTzhqN0JMd0RoOGZYalVLam9sdlJrVzZWOWFCVnpYUkhTRklXdjJnVVk1ODJ0cHYtTUgyS3ZvaFpaRVRkVFliZElCNFpZUHUwblNpWnlPbERCMWVfcVBFalVNZC1NWjRyMllXZDlmYlhpU2hTLUZsWkNjY0VjaGZtVVhRQ2MwNkFqLTM3RGZVY1dCZU96XzFn?oc=5",
       "player": "Arch Manning",
-      "age_hours": 11,
+      "age_hours": 18,
       "score": 22
     },
     {
-      "headline": "Injuries Impact Oregon\u2019s Projected Alamo Bowl Starters vs. Houston Cougars",
+      "headline": "USC Trojans Key Injuries, Projected Starters vs. Ole Miss in Las Vegas Bowl",
       "source": "Sports Illustrated",
       "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcnF1VkEwRVJ5U0hoOTVLQjlQT0lnTVBZVFdGWmpsOG1KZjhBQ25RRF9HWHU3SWgtbWRCcm5tZ2VVanc3azNfZ1dpWVFvbGJTb0pVa1lXMzkyczlXYVk2SkFTMnZOLThVVDUyRWl4bUVoQU8wWWZEeEE2WFZ1MC1WaWxxMlNYc0ZiWXgwcGNEa0RPbHNQMThVN1R6SnA0RlZLLU5wblRXcUJ6MkpLZk52QlUtYy1kWXIx?oc=5",
-      "player": "Dante Moore",
-      "age_hours": 13,
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZUMxaV92dHZ3SUw4T2JUZXREQ1hVYTE3V2Jmd05GclVZdDZDa3o1Y3FvV1ZPQ0FLcENHYmlyS0dNdE1nWFJ0dkVCaEVUZHY4cFJPd3EtT2NZc3hmQTE2QlBkTmx1SjBNdFpWTkNuMG4yc216UVR6ZGNCWDFkVERPUTlJeHVhRndjMWVOdGhFOVVXa254U1E0NU13aXRKQnJ4WEt5TXlGSkJqdElZdW1QMXp0X3U?oc=5",
+      "player": "Trinidad Chambliss",
+      "age_hours": 12,
       "score": 21
     },
     {
-      "headline": "No. 10 Texas Tech at No. 10 Miami CFP Game Central: Injury, Weather, and Analysis Updates",
-      "source": "Sports Illustrated",
-      "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTnc4OEFiU2lhdGdoVXBsRE5qVkdsNnNPQ1hsTzBaRGtseVNHeHM2NS1nMTBRS0t4NmNVanlYNzJkQi1wVVN0MVRxRWswVWlNUkdmWVlZOVNYWXJEZk1IaldXN0didVNmTjlPTUNlRktFOVBvQ3JFNTdQQXdUU2pEd2JKamNsbEh4V2F4UDV4WkZWb21kcFMwQXhlRExnWUU?oc=5",
+      "headline": "Miami RB Javian Mallory leaves CFP game vs. Texas Tech with injury in overtime",
+      "source": "On3",
+      "domain": "on3.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGRnejIxcmVjelNoNXp4bncwNDlZMEd3U0xjU3ZJZzZJRnJ6U1hpN2JWRTV1cnF6RnktaFd4NXM3aFRGTk5VZTk2dEVjUEpUUk5rcWxPSWRWZmtodzZLTk5qM29GbTNpYTZOQnljb0thSmdxcXVCbkNJVk9PRXM4SkhDSVRUS3h5OXBYMEkxMHl1ZVNnajhwM2Rfam5zTGNmbVo5SXNR?oc=5",
       "player": "Darian Mensah",
-      "age_hours": 10,
+      "age_hours": 5,
       "score": 21
     },
     {
@@ -2577,7 +2577,7 @@
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOS1xWkNrRHBtNjNMTmhRb2drbXIzNGcycm80R0F3RFFrbzJwQTRKcXV1UW9jZDR3MkxwdWhZd0tjc1RHeTZhaHd2V2VRUEtkQmF3cHNMMGdleThWVGVZRjlfc3JpWV9ELUxOMzVVZl9RUU5PREduYWprTW9jLXp1d2JOVXlPZUhzalhqdGRJSHlZRkE?oc=5",
       "player": "Dante Moore",
-      "age_hours": 12,
+      "age_hours": 19,
       "score": 20
     },
     {
@@ -2586,26 +2586,26 @@
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSmc1SFZiVEI4NmtDRWM3MkJrOFNRMkpJaVV4RjFOQUk5WjJ6aVlyU2NFaFpZY1NCN2U5U3VYdG9MMFpsWFVweXE5Z1lGOXQtU3FLU0dELW0yRWZBM0VYQ3MwYl9GWGlxVW9XLXM5MWRFd28yUFNhV0lKSzg3YWI5enRIYmVUaFh0TDhyWktsN0FxVkhRNHZ3TkJOR3Vhd0IwZVNwM2V1UGpLX3ExNTVqWjU3eTlJNGtvRUJwRlhNcnkzM05TT0Nv?oc=5",
       "player": "Dante Moore",
-      "age_hours": 6,
+      "age_hours": 13,
       "score": 20
     },
     {
-      "headline": "7 Biggest NFL Draft Prospects to Watch In Miami-Texas Tech CFP Matchup",
+      "headline": "One Surprising Transfer Portal Quarterback Target for USC Trojans, Lincoln Riley",
       "source": "Sports Illustrated",
       "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTnNGaFBzZE9Tb2VBOGhqdXVHWlN4b2U0M3dLVHlRVzZUZnpESVZSejBsYkpvSms0WDBPSUI5ZDI2c1Zfb3p2UUdwNUU2eXF4dDRzak12V243QVFfTUZnUExtdmdtaXlObHZFbkpvQXBaZzcwQ3F1R3Z5YVg4QW5ITDQydkoxMHdVWUNwVEprVDViUUpiTktiVmRKZVhrVGEwMnlUeGR6Si1fcXVTN0E?oc=5",
-      "player": "Darian Mensah",
-      "age_hours": 10,
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSEpXRHRHazNLTEdkQThuc1VDX0pUVmozQWItUWZaUlJCZ3pOQ1cxODZtLXpCR3RuOHNoUHBLMEJSTkZEeU8wdWxHeWxMQ3BxY1VxeGxJSThZRHFiVTQ5a0JtclI5cWxDTjRib3pMcFpFNUlXZjR3bGtESXZtc1JOQWdaOUI0QjVwNFluVWJEMmtOdThaLWR6QlhKZDVfMDhkM2htcGRtLVEtbGk0LXpQaVM4Y3RuUQ?oc=5",
+      "player": "Jayden Maiava",
+      "age_hours": 20,
       "score": 20
     },
     {
-      "headline": "Braden Atkinson, Keali'i Ah Yat Give Oklahoma State New QB Transfer Portal Options",
-      "source": "Sports Illustrated",
-      "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY2QzMjRxMGJvZ245WjUzdXdLazZqZ0hTczNxcHE2MnpTTnBNaldxcnVFeXREamdjaUR0aWNoUklDeXNmVFVtX1BONy0wOUtBVFU4a3hVLXZPSlU0ZjVaVDUwQmhyRVNXOUhURmZiemtfa3lNMmh5Q1hBVUNZbTE3eWVvUDNWMm9mWjU4MFVHc1FIZl9iUGIxcmgtbXQtOTVsVy1yT1NRM2NqOFM1Q2d5Y2ZmRjdCckcteHU0T21aTnRXUHc4ZDJibHBJaw?oc=5",
-      "player": "Drew Mestemaker",
-      "age_hours": 6,
-      "score": 20
+      "headline": "Dante Moore returning to Oregon: Ducks QB spurns NFL Draft again after injury-shortened 2026",
+      "source": "CBS Sports",
+      "domain": "cbssports.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1dBbmxjSmNHenpvTXlqLW5iQmxqcVo3Vi01b3l2RUktRnRvLWd0MXB5a1dfSnZ1MkR6RWVybTNKVkFnU3FXNHpucl9fb1BGX0NkTllrc1l3NldDeUcwSlZ4MG14RURZWXV1cEhQLUpDVUY4RVg0MlJ4ZVprZjRYdFAwcDhLNkFtQ0w1dGJjaU1oemY4MjJTTW5oYw?oc=5",
+      "player": "Dante Moore",
+      "age_hours": 129,
+      "score": 19
     }
   ],
   "kalshi": [
@@ -2616,12 +2616,12 @@
       "candidates": [
         {
           "name": "Drew Mestemaker",
-          "pct": 50,
+          "pct": 52,
           "tracked": true
         },
         {
           "name": "Jeremiah Smith",
-          "pct": 29,
+          "pct": 31,
           "tracked": false
         },
         {
@@ -2636,7 +2636,7 @@
         },
         {
           "name": "Arch Manning",
-          "pct": 4,
+          "pct": 3,
           "tracked": true
         },
         {
@@ -2655,7 +2655,7 @@
           "tracked": false
         }
       ],
-      "field_pct": 2,
+      "field_pct": 0,
       "field_count": 14
     },
     {
@@ -2679,11 +2679,6 @@
           "tracked": false
         },
         {
-          "name": "Tennessee",
-          "pct": 6,
-          "tracked": false
-        },
-        {
           "name": "Indianapolis",
           "pct": 3,
           "tracked": false
@@ -2702,9 +2697,14 @@
           "name": "Las Vegas",
           "pct": 2,
           "tracked": false
+        },
+        {
+          "name": "New Orleans",
+          "pct": 2,
+          "tracked": false
         }
       ],
-      "field_pct": 5,
+      "field_pct": 9,
       "field_count": 24
     },
     {
