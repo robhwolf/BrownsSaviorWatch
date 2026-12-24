@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T04:59:35.864457+00:00",
+  "updated_at": "2026-12-24T18:20:26.167274+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -2541,7 +2541,7 @@
       "domain": "nytimes.com",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSnFTYVhyay0zT2x5bGhJMVNmOXFJVUVNMEJuY09sUF9xWGlnUXY1dzZveUVJdFB3MkI2aXlKT1IwU3lwTGh1a05wdHc1WV82Y1lmX2hmMFMtOUp1bk1WOWhwbkp3U0oxUGJRWlFqdC1ZTDdlNC1tZWpHQll1YU5CcW5RZGZyM01Hajc1YWFWS1psdw?oc=5",
       "player": "Drew Mestemaker",
-      "age_hours": 7,
+      "age_hours": 23,
       "score": 22
     },
     {
@@ -2550,25 +2550,7 @@
       "domain": "247sports.com",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRFh4NllTTXA3dzZDWHpTNGM0d1FuMEY5Sy12cUdxeFctY2J5S0N6aExfejhQeFBGYzhSZGxidTVFaUNHeGRNSC1wWnhRZjByelNlWDQ2d2czTDE2aDJsczVqVllLRW05dWE4U2FNS1lBdU5DQkhZWDB1Qmd1d1ZGenNmci1HWU43N3FuaFpZcXpyeUhtQlQ2VTVGdE9pVDl0cVU3WGdPd2NyanNlcVd5Y293Q0Z5NmRaemVwcUxhWVNYa3RuVjluaUlTS2RGWlhtSjZqM25oSTFYU0k?oc=5",
       "player": "Dante Moore",
-      "age_hours": 9,
-      "score": 20
-    },
-    {
-      "headline": "A-Deck: Has Ohio State had success in the transfer portal?",
-      "source": "On3",
-      "domain": "on3.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSVRRR0d3VXkyMUlfVEJXZmNfcXd3ek5BNm1PNldlVXpvVHdSOTVoeDJaUVU2UFIzQWFNRVA1aVlobW1EUm9Jc09PX0VyVl9VX01iTkJBdjZxWmMwTk1lSC1tcGJjT3RHVFplMFFndHNIdkNWR1RIcnA3Yk9oSXRzTDVqRFNFTmkzQWl6ZGRpNGNqbXpIdmNtMXd0eElIYUNmeWNzVWtrMkc2UV9KWUVub0RrUzJfZEpJbzFYSXkyRGpFcmtK?oc=5",
-      "player": "Julian Sayin",
-      "age_hours": 16,
-      "score": 20
-    },
-    {
-      "headline": "Ohio State running back Anthony Rogers will enter transfer portal",
-      "source": "On3",
-      "domain": "on3.com",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWkZHdHEzVUVHT3k1Um8wQjVfRE9yaVFrdW91VnUxbW9oZ2ZScjVoLS1HeWdINUZST2JsbUYtQzlHWGp3c2x3LVBVbmp2MFJDTWFUQVlGTG42LTdoUi1mM3p3c3VMMHhxaERyOTZVLW9teWY3SnJtZHU4VWUwT2ZIbTAzcEFKdllaZjJZV3JvbnEzTV9ZbE5NNDdBSlRXclpBZFJzaVFmZ2RDaWhGNzgyaWI1OHJLeVFqcGtEU1BtVUdKYnh0VmFKYTZ3bnVGMFRX?oc=5",
-      "player": "Julian Sayin",
-      "age_hours": 10,
+      "age_hours": 22,
       "score": 20
     },
     {
@@ -2577,26 +2559,8 @@
       "domain": "cbssports.com",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1dBbmxjSmNHenpvTXlqLW5iQmxqcVo3Vi01b3l2RUktRnRvLWd0MXB5a1dfSnZ1MkR6RWVybTNKVkFnU3FXNHpucl9fb1BGX0NkTllrc1l3NldDeUcwSlZ4MG14RURZWXV1cEhQLUpDVUY4RVg0MlJ4ZVprZjRYdFAwcDhLNkFtQ0w1dGJjaU1oemY4MjJTTW5oYw?oc=5",
       "player": "Dante Moore",
-      "age_hours": 237,
+      "age_hours": 250,
       "score": 19
-    },
-    {
-      "headline": "Miami Hurricanes QB Darian Mensah Says He Hasn\u2019t Weighed His NFL Decision. Right Now, It\u2019s All About Utah",
-      "source": "On3",
-      "domain": "on3.com",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNei05ajUybGZ6TWhBTmowYXZUa2M0c0pYaXFNWF9QZ1NybU4tVkZVT0hLMFlaeFJvZTBtaWZwblBIMVltTktXZnplNy1JTEYtOG5GYnRVODVRejBDN09Mc2lOOURTU3VyOVZ0dmxkNUxkOFB6MVdkRWJTOHdMZmZFQlZiQm4teGxNa0t1ajlfS3dvZE81bjU3RnFSV3g5bVBKeThpVTJJUzNGdlZxN3pHYkVCaEUxUXBiWFh0aGw2Ui1xeFVqWU9xZE4ya29nUkJYVXhFNUhLWlRhclJWcjV5YVMtWEw?oc=5",
-      "player": "Darian Mensah",
-      "age_hours": 11,
-      "score": 17
-    },
-    {
-      "headline": "Texas Longhorns Injury Notes, Practice Takeaways Before Rose Bowl",
-      "source": "Sports Illustrated",
-      "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLWlBVjNpZkRhaGh5MEs0R2pZQld4UmJsQi05R1hFQzQ2Q2pxNlR4Zms4U215QlFyN3puMFFRYkRCTXRsMGJUeDBpVk1jOEoybXJUQjBwelpmLUFVamVGUkptTGtwT2x2MktvdHc5cHZVa2lmU0VTVW1ocDNTN0JwcU5YSzk0YlVQeWJHUWpaekdsc3Rjd25OZkc3eXFhRi1oZnBNZHdvWmhTdw?oc=5",
-      "player": "Arch Manning",
-      "age_hours": 34,
-      "score": 17
     },
     {
       "headline": "Five Bold Transfer Portal Predictions for the Oregon Ducks",
@@ -2604,7 +2568,43 @@
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORmZXYXBZbnZyOEE2ZW9vblBUU1E5bXZlR1lTMkhvOW1CY3NiNGRFVlpZbUluaW9hc3JKampGdzFIM1B2bnhwRGwxaXQ5Q2dCSFJaOTMxMGZpcnJyVDdMU1dRajhvOHlNc3pjU2NCV1FwWERKWEtEb1FfVEtxLTVaNUk3UnBRVHJzYkQxQjF3Nk5wY0JZQkNWak44aUN1MW5sWk1vYURzWmRIdw?oc=5",
       "player": "Dante Moore",
-      "age_hours": 31,
+      "age_hours": 44,
+      "score": 16
+    },
+    {
+      "headline": "Ranking Oregon\u2019s Five Biggest Transfer Portal Needs",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWkNGU3A3bVRVOEFKT2EzTXJnVlVDODNjcktWa0ZSUFZxVzVubEVvSV9YUldOUHJTSlViVE83d00xY3owdnJya3BUV3J3X1VlTTEydE1IWHFhUDRKcFJZZ285MHJudnhNWmNSbzdYa3NHY1FPY3FmTEtGYm9NS0I0ZFdfMlV1TW84TjNWZHlmQWJ4WGpyU2c0UQ?oc=5",
+      "player": "Dante Moore",
+      "age_hours": 69,
+      "score": 16
+    },
+    {
+      "headline": "Why Bryce Underwood Makes Sense for Oregon Ducks in Transfer Portal",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONVNaT2xVWjNmYW5GYmhmQmpuT0JKdEdPSlZRcnJBcXBEMFBuaTF1M3hRWHdQcENVeHhTRmY1VmFIMUFSd1gydXZ0Yk5vQV9DbUx1bXczdDRieFJzRlYzZ1M5Ui1seEJjdV9GMTFMWFh1aUk5bHN3YW1CXzBhNWNfZnduTlVUdjB0MHh1MmRkbGdCY0ZqbjF6VmtwMlFwRVF1VVJkbnJn?oc=5",
+      "player": "Dante Moore",
+      "age_hours": 52,
+      "score": 16
+    },
+    {
+      "headline": "Oregon QB Dante Moore (concussion) not expected to return this season",
+      "source": "ESPN",
+      "domain": "espn.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTVF3ellReGRtazJyZllZNXRwcDBlQmVFZFF2blVDMU9kUDRMSG1RR2xFTWgydjRLZlR5ZlY1LTFGcUNZZC01OG5ndVk3Y0tzcF9zWW1IX3d4dGhPNnlqbnU2TkNjb1M5TlJackRya2J5a1p6ekZrRVViX0U1czI3UGRwd3NoeEtGRlZPR0ZyNTBnWmlQemljS2IwU20tbmVyRC03cEk4aTlhV1dMNXFTREFn?oc=5",
+      "player": "Dante Moore",
+      "age_hours": 1427,
+      "score": 16
+    },
+    {
+      "headline": "Skull Session: Ohio State Must Make Splashes in the Transfer Portal, Chase Young \u201cWouldn\u2019t Change Anything\u201d About His up-and-down NFL Career",
+      "source": "Eleven Warriors",
+      "domain": "elevenwarriors.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOLWJIQmc4YnZZdTdZYVRzNnpLVlBUTXM2ZVVDVmlndzhoS0h4Sk10azZiWTNPYWRQUURUNjg4UFZlUWtheHBmeXAyX3VST0FaaDZxVE1NdUUtdDA3STd5MFRtN28wMnRDWWpsNS1JN0Nyc05vTDRlMWFWMDlhQjhxcHktV2hmc2FWMmszTTVLM3RmZ2hHbEVUM0dGQWNRSS1tcDlwS0NxbG96Zzg4ZklGb3RGTmpKdnVLMFBIcjVhWlJLb2E1bXVVV1Y1X0ViUWdTallCRWlQRkU1aHo4VmNYa2dRNV9jd1FlVTRJZEZEZHltWFlwSGhrNXdhZEJZZzdnTzlERGZudHhRcjA?oc=5",
+      "player": "Julian Sayin",
+      "age_hours": 8,
       "score": 16
     }
   ],
@@ -2616,17 +2616,17 @@
       "candidates": [
         {
           "name": "Drew Mestemaker",
-          "pct": 52,
+          "pct": 51,
           "tracked": true
         },
         {
           "name": "Jeremiah Smith",
-          "pct": 40,
+          "pct": 38,
           "tracked": false
         },
         {
           "name": "CJ Carr",
-          "pct": 7,
+          "pct": 8,
           "tracked": true
         },
         {
@@ -2670,12 +2670,12 @@
         },
         {
           "name": "Los Angeles C",
-          "pct": 24,
+          "pct": 17,
           "tracked": false
         },
         {
           "name": "New York J",
-          "pct": 24,
+          "pct": 7,
           "tracked": false
         },
         {
