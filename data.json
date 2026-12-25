@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T04:47:52.842855+00:00",
+  "updated_at": "2026-12-25T18:21:47.209199+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -2534,7 +2534,80 @@
       }
     }
   ],
-  "news": [],
+  "news": [
+    {
+      "headline": "Ohio State Must Target This Transfer Portal Edge Rusher to Bolster Defense in 2027",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcEhaTW5SRzhiaVB3V2N6Z1d6YUhETDFXX3Z2cW90RzB5ZG43UUN4M2pGVElkeEFpYnlZTHRkUDFYbnAzSDlfaHZDenhrdHBuajltY1NidzY4enBMZFZoVWNEU3RBRjR5Y0FSUDcwRmtjRENLMVp5MHI3akJ3Sm1ielRUT3JBRDY2UnozbXhrOXdNYlBGS3h6djktS1d0NGx1anBQTlh3X1UwZ2dqS1pIQkE4Q3J1bkJsZ2poZUJTeFdEU2tZcjcwWFR6a2dpd2pOcXhVM2VmYzk?oc=5",
+      "player": "Julian Sayin",
+      "age_hours": 22,
+      "score": 20
+    },
+    {
+      "headline": "Dante Moore returning to Oregon: Ducks QB spurns NFL Draft again after injury-shortened 2026",
+      "source": "CBS Sports",
+      "domain": "cbssports.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1dBbmxjSmNHenpvTXlqLW5iQmxqcVo3Vi01b3l2RUktRnRvLWd0MXB5a1dfSnZ1MkR6RWVybTNKVkFnU3FXNHpucl9fb1BGX0NkTllrc1l3NldDeUcwSlZ4MG14RURZWXV1cEhQLUpDVUY4RVg0MlJ4ZVprZjRYdFAwcDhLNkFtQ0w1dGJjaU1oemY4MjJTTW5oYw?oc=5",
+      "player": "Dante Moore",
+      "age_hours": 274,
+      "score": 19
+    },
+    {
+      "headline": "NFL Draft 2027 underclassman tracker: Charlie Becker, Drew Mestemaker declare - The Athletic",
+      "source": "The New York Times",
+      "domain": "nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSnFTYVhyay0zT2x5bGhJMVNmOXFJVUVNMEJuY09sUF9xWGlnUXY1dzZveUVJdFB3MkI2aXlKT1IwU3lwTGh1a05wdHc1WV82Y1lmX2hmMFMtOUp1bk1WOWhwbkp3U0oxUGJRWlFqdC1ZTDdlNC1tZWpHQll1YU5CcW5RZGZyM01Hajc1YWFWS1psdw?oc=5",
+      "player": "Drew Mestemaker",
+      "age_hours": 47,
+      "score": 18
+    },
+    {
+      "headline": "Drew Mestemaker Preps for NFL Holiday Tradition by Gifting Oklahoma State O-Line",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX0FxeVoyLVhDUV9DeTQ0UU02aHB3MkhjLTlnTWhsOHA0Wlp5Zk53Tm9zUUtvX2Ewd3RWaU1WaEU3OGdlZC1Td0plaHJ3LU8tMnhCczdGcnpFNmMzbHEwSThnNlM0dnFfQjNRREFDMXJ0aF9sQ2RZZUVick51cXdXQWV0NWE0RjVJMDExRmJYMlZKdXRNVnZqZzBwMGdidFRZdXU4MlkyR0VIY2lTRVAwU1pQUzM1T184d0plc1NmNFZTbXZi?oc=5",
+      "player": "Drew Mestemaker",
+      "age_hours": 0,
+      "score": 17
+    },
+    {
+      "headline": "Texas Longhorns Injury Notes, Practice Takeaways Before Rose Bowl",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLWlBVjNpZkRhaGh5MEs0R2pZQld4UmJsQi05R1hFQzQ2Q2pxNlR4Zms4U215QlFyN3puMFFRYkRCTXRsMGJUeDBpVk1jOEoybXJUQjBwelpmLUFVamVGUkptTGtwT2x2MktvdHc5cHZVa2lmU0VTVW1ocDNTN0JwcU5YSzk0YlVQeWJHUWpaekdsc3Rjd25OZkc3eXFhRi1oZnBNZHdvWmhTdw?oc=5",
+      "player": "Arch Manning",
+      "age_hours": 72,
+      "score": 17
+    },
+    {
+      "headline": "3 Texas Rose Bowl Records Arch Manning Could Break Against Wake Forest",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeTFqclB1RHJsa0tvTWVaZS1EbXdPeWo0YTNzS1Y2TzRsRnQwWmxhNWhiemdUeWctOGlzVHNqSm9kYmdQZW85NGdaZThDejVUQlFsbUNSZjh4NlRNZGRyR3B2VnBVQkkzQ3Z3Vkw1RXU4S2toSkI0SDVEa2p0NS1xaHVTY2pZLThHTzFyMGVjeEU3SzBzV1BrNE5FZTVQR3JnRnhidVpIazVJSzNQV3BUQzVB?oc=5",
+      "player": "Arch Manning",
+      "age_hours": 19,
+      "score": 17
+    },
+    {
+      "headline": "Why Oregon's quarterback transfer portal plans are more complicated than you might think",
+      "source": "247Sports",
+      "domain": "247sports.com",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRFh4NllTTXA3dzZDWHpTNGM0d1FuMEY5Sy12cUdxeFctY2J5S0N6aExfejhQeFBGYzhSZGxidTVFaUNHeGRNSC1wWnhRZjByelNlWDQ2d2czTDE2aDJsczVqVllLRW05dWE4U2FNS1lBdU5DQkhZWDB1Qmd1d1ZGenNmci1HWU43N3FuaFpZcXpyeUhtQlQ2VTVGdE9pVDl0cVU3WGdPd2NyanNlcVd5Y293Q0Z5NmRaemVwcUxhWVNYa3RuVjluaUlTS2RGWlhtSjZqM25oSTFYU0k?oc=5",
+      "player": "Dante Moore",
+      "age_hours": 48,
+      "score": 16
+    },
+    {
+      "headline": "Five Bold Transfer Portal Predictions for the Oregon Ducks",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORmZXYXBZbnZyOEE2ZW9vblBUU1E5bXZlR1lTMkhvOW1CY3NiNGRFVlpZbUluaW9hc3JKampGdzFIM1B2bnhwRGwxaXQ5Q2dCSFJaOTMxMGZpcnJyVDdMU1dRajhvOHlNc3pjU2NCV1FwWERKWEtEb1FfVEtxLTVaNUk3UnBRVHJzYkQxQjF3Nk5wY0JZQkNWak44aUN1MW5sWk1vYURzWmRIdw?oc=5",
+      "player": "Dante Moore",
+      "age_hours": 68,
+      "score": 16
+    }
+  ],
   "kalshi": [
     {
       "key": "first_pick_player",
@@ -2543,7 +2616,7 @@
       "candidates": [
         {
           "name": "Drew Mestemaker",
-          "pct": 52,
+          "pct": 51,
           "tracked": true
         },
         {
@@ -2553,7 +2626,7 @@
         },
         {
           "name": "CJ Carr",
-          "pct": 8,
+          "pct": 7,
           "tracked": true
         },
         {
