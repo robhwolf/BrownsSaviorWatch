@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T10:53:56.184132+00:00",
+  "updated_at": "2026-12-27T18:42:19.597284+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -2536,12 +2536,21 @@
   ],
   "news": [
     {
-      "headline": "Grading Indiana Football's 2026 Transfer Portal Class: What Worked, What Didn't",
+      "headline": "Oregon Ducks' Transfer Portal Departures Stand Out in Big Ten For One Reason",
       "source": "Sports Illustrated",
       "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNDFJNi00RmU5dk9BMGY0NlBtMzE5UHlxVTBHMGFyUlBHU242ZTlXTjF5MWFhSG8yZVpwSXFsY3JONVFLd0pfYkJtNnJuWExMV01YeTRfWThNZUI3b2M4Y0N3YUhVa2VnNlpxU3YtMzZfSXp6cG9nXzNyNDF0dGlZNlR0ZHJZNDB1X2NKT2FZQ01HelNYUmFFcEliWQ?oc=5",
-      "player": "Julian Sayin",
-      "age_hours": 20,
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSXZ3WUJyNnE1RXZFSjZiTGR4cUd0SzRaaTI3UFJpRlZsaUQzZWRXdjVLUUlhMTJaUkh4NVk2TWJqbFpFRjF0bjYzQlpHcUM0UUhVWDZoRExfT2cxMTZqdFFmZ2wxTTI0V1o2SFdrWDlnZHZOQ0lJT2htdy02S0RyM0gzcjhrcFVvUFotRDY2Sm1YNGtxYm9MM1I5YmMtTWowOXNONlcwQWN5d09tbS1fb1FwMEZwdw?oc=5",
+      "player": "Dante Moore",
+      "age_hours": 3,
+      "score": 20
+    },
+    {
+      "headline": "Stay or Go: Projecting NFL Draft decisions for key Miami players ahead of the Fiesta Bowl",
+      "source": "247Sports",
+      "domain": "247sports.com",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPMEFsZVpsTDhFTUlEblRtaDBiaWpTLVdkNktFZEhWcktrcG12bUhLZUVTbEVESC1zamR0cXJxYWZUNmRYeTFlZEZWdlIwb3Q0djNsLUNGR0doQmk0RzFqNW0zbnNRMmZtVUFzcmk4NmJQSUNOeFlZUEgzcW9KbWZialFIajYyWVZIb3J5Y3FjUHRxbXV0UnplVEZhSEJEazA0dElEaW56MjEwMkRUTHZzOVNCZnpiOWZKRVd4endYRXktR0VZM2ZwNHR5cUh4MGZLbk1iUU1icHduRm9OaUhlRTVHU3RmMGZzTXFNR09odTVib1JCSzhBQTlGVS05c1I0S1dTdWNOeC1kOWFJcllFTERGb01TbXV4cWdOdnF2V2lEcl9oSE1iWHNkRGUyazBjVHdzNWlfTFJsVlU2?oc=5",
+      "player": "Darian Mensah",
+      "age_hours": 3,
       "score": 20
     },
     {
@@ -2550,26 +2559,8 @@
       "domain": "cbssports.com",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1dBbmxjSmNHenpvTXlqLW5iQmxqcVo3Vi01b3l2RUktRnRvLWd0MXB5a1dfSnZ1MkR6RWVybTNKVkFnU3FXNHpucl9fb1BGX0NkTllrc1l3NldDeUcwSlZ4MG14RURZWXV1cEhQLUpDVUY4RVg0MlJ4ZVprZjRYdFAwcDhLNkFtQ0w1dGJjaU1oemY4MjJTTW5oYw?oc=5",
       "player": "Dante Moore",
-      "age_hours": 315,
+      "age_hours": 323,
       "score": 19
-    },
-    {
-      "headline": "Oregon Quarterback Dante Moore's 2027 Heisman Trophy Chances Turn Heads",
-      "source": "Sports Illustrated",
-      "domain": "si.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWRtS25jNEhoTW5VNmU3VlM1aFZZb2VQdEtRQ0RCbUtxbWFwc3dJNm44SEJlQjZOMVdjYVJoQkp3WjVsTm9MYWVrczNXYmpaTmNnX2V6YnpmNUZ1SzNiZkcydXhnWHdPcGN0eGszRUVjaC15azRiOTBaYUhvaWFWWGM1TWU5Y1c0UFVVSVEtWUZKYlc4TEVBUEV5XzhWLW8tcDkwWWNvU3l4QjJBWm1fNDJ3?oc=5",
-      "player": "Dante Moore",
-      "age_hours": 20,
-      "score": 18
-    },
-    {
-      "headline": "NFL insider reveals some teams prefer Notre Dame QB CJ Carr over presumptive QB1",
-      "source": "On3",
-      "domain": "on3.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS2dxd1FGWHo3N1VwdkdCdWxGeWpONmZYWmVrNnVySDMxM09vRGN2RldrRDc4aExaMVZCS1hjQ0ZzQnBsUDk2bFhybUtUZndWRnNNQzZqa1Jqd2F0cS10MWFpRzZBaEpEUno0aXgwWnRRNHBQakFoY05faUpVN2R0ZUhPMGc1VUJpU2JLdklZZWwzM2Z4aE9XQkx5Vm5jRUxCci1UT25tUzBDSV9zRDRmQzAtdGZ4b2hXb3dVUW1XTjc?oc=5",
-      "player": "CJ Carr",
-      "age_hours": 22,
-      "score": 17
     },
     {
       "headline": "Oregon QB Dante Moore (concussion) not expected to return this season",
@@ -2577,7 +2568,7 @@
       "domain": "espn.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTVF3ellReGRtazJyZllZNXRwcDBlQmVFZFF2blVDMU9kUDRMSG1RR2xFTWgydjRLZlR5ZlY1LTFGcUNZZC01OG5ndVk3Y0tzcF9zWW1IX3d4dGhPNnlqbnU2TkNjb1M5TlJackRya2J5a1p6ekZrRVViX0U1czI3UGRwd3NoeEtGRlZPR0ZyNTBnWmlQemljS2IwU20tbmVyRC03cEk4aTlhV1dMNXFTREFn?oc=5",
       "player": "Dante Moore",
-      "age_hours": 1492,
+      "age_hours": 1500,
       "score": 16
     },
     {
@@ -2586,7 +2577,16 @@
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcEhaTW5SRzhiaVB3V2N6Z1d6YUhETDFXX3Z2cW90RzB5ZG43UUN4M2pGVElkeEFpYnlZTHRkUDFYbnAzSDlfaHZDenhrdHBuajltY1NidzY4enBMZFZoVWNEU3RBRjR5Y0FSUDcwRmtjRENLMVp5MHI3akJ3Sm1ielRUT3JBRDY2UnozbXhrOXdNYlBGS3h6djktS1d0NGx1anBQTlh3X1UwZ2dqS1pIQkE4Q3J1bkJsZ2poZUJTeFdEU2tZcjcwWFR6a2dpd2pOcXhVM2VmYzk?oc=5",
       "player": "Julian Sayin",
-      "age_hours": 63,
+      "age_hours": 71,
+      "score": 16
+    },
+    {
+      "headline": "Grading Indiana Football's 2026 Transfer Portal Class: What Worked, What Didn't",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNDFJNi00RmU5dk9BMGY0NlBtMzE5UHlxVTBHMGFyUlBHU242ZTlXTjF5MWFhSG8yZVpwSXFsY3JONVFLd0pfYkJtNnJuWExMV01YeTRfWThNZUI3b2M4Y0N3YUhVa2VnNlpxU3YtMzZfSXp6cG9nXzNyNDF0dGlZNlR0ZHJZNDB1X2NKT2FZQ01HelNYUmFFcEliWQ?oc=5",
+      "player": "Julian Sayin",
+      "age_hours": 28,
       "score": 16
     },
     {
@@ -2595,7 +2595,7 @@
       "domain": "espn.com",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRHNWTVREOTAxTnFnSllXclh0ZmxHaE5qSDhSMnF5Ny02Q0htb214T1VTOGtlUU9iYkNkdnQ3dDg0SnN5YXRXT3BlRmFqYWhSQWJxUExhUWxhbEhseFBTSDctRUdsVTg3UDJjTEdlUWVnZ2daOW80XzNSVjJXTURtdjNQdm5Eckl1QmpiUmFWemtrUUNCN09WUnlJR3VBMGRFcXJzQlJHdDhXRmdXTUE?oc=5",
       "player": "Julian Sayin",
-      "age_hours": 1708,
+      "age_hours": 1716,
       "score": 16
     }
   ],
@@ -2612,7 +2612,7 @@
         },
         {
           "name": "Jeremiah Smith",
-          "pct": 36,
+          "pct": 35,
           "tracked": false
         },
         {
@@ -2656,7 +2656,7 @@
       "candidates": [
         {
           "name": "Miami",
-          "pct": 62,
+          "pct": 73,
           "tracked": false
         },
         {
@@ -2666,7 +2666,7 @@
         },
         {
           "name": "Los Angeles C",
-          "pct": 18,
+          "pct": 22,
           "tracked": false
         },
         {
