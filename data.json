@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T23:29:38.155184+00:00",
+  "updated_at": "2026-12-28T04:56:01.740058+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -2541,7 +2541,7 @@
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSXZ3WUJyNnE1RXZFSjZiTGR4cUd0SzRaaTI3UFJpRlZsaUQzZWRXdjVLUUlhMTJaUkh4NVk2TWJqbFpFRjF0bjYzQlpHcUM0UUhVWDZoRExfT2cxMTZqdFFmZ2wxTTI0V1o2SFdrWDlnZHZOQ0lJT2htdy02S0RyM0gzcjhrcFVvUFotRDY2Sm1YNGtxYm9MM1I5YmMtTWowOXNONlcwQWN5d09tbS1fb1FwMEZwdw?oc=5",
       "player": "Dante Moore",
-      "age_hours": 8,
+      "age_hours": 14,
       "score": 20
     },
     {
@@ -2550,7 +2550,7 @@
       "domain": "247sports.com",
       "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPMEFsZVpsTDhFTUlEblRtaDBiaWpTLVdkNktFZEhWcktrcG12bUhLZUVTbEVESC1zamR0cXJxYWZUNmRYeTFlZEZWdlIwb3Q0djNsLUNGR0doQmk0RzFqNW0zbnNRMmZtVUFzcmk4NmJQSUNOeFlZUEgzcW9KbWZialFIajYyWVZIb3J5Y3FjUHRxbXV0UnplVEZhSEJEazA0dElEaW56MjEwMkRUTHZzOVNCZnpiOWZKRVd4endYRXktR0VZM2ZwNHR5cUh4MGZLbk1iUU1icHduRm9OaUhlRTVHU3RmMGZzTXFNR09odTVib1JCSzhBQTlGVS05c1I0S1dTdWNOeC1kOWFJcllFTERGb01TbXV4cWdOdnF2V2lEcl9oSE1iWHNkRGUyazBjVHdzNWlfTFJsVlU2?oc=5",
       "player": "Darian Mensah",
-      "age_hours": 7,
+      "age_hours": 13,
       "score": 20
     },
     {
@@ -2559,8 +2559,17 @@
       "domain": "cbssports.com",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1dBbmxjSmNHenpvTXlqLW5iQmxqcVo3Vi01b3l2RUktRnRvLWd0MXB5a1dfSnZ1MkR6RWVybTNKVkFnU3FXNHpucl9fb1BGX0NkTllrc1l3NldDeUcwSlZ4MG14RURZWXV1cEhQLUpDVUY4RVg0MlJ4ZVprZjRYdFAwcDhLNkFtQ0w1dGJjaU1oemY4MjJTTW5oYw?oc=5",
       "player": "Dante Moore",
-      "age_hours": 327,
+      "age_hours": 333,
       "score": 19
+    },
+    {
+      "headline": "Oregon WR Dakorien Moore Addresses Future After Refuting Transfer Portal Report",
+      "source": "Athlon Sports",
+      "domain": "athlonsports.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQjFhcDBVWGRyTTloM0dKdnVIdWpISFhDeEhocDlmSU9qR2xFRWZsWTFxWVBWRTAyeEpiR1pmSVpkYVVTYXctcF9xZktrMnVxdjI3dHZtYmFVcnM2d0o4endheG85a2FwcnhncUJaSC1MYzBLMC0xNGhzR2xRQzI2UC12UWRuSGlpYXp3d0NrVEg2WEtIU1JvS3N6V2VxNXFhMDZPb3hfNGpTWkZYV2VaQlRTbW8?oc=5",
+      "player": "Dante Moore",
+      "age_hours": 12,
+      "score": 16
     },
     {
       "headline": "Oregon QB Dante Moore (concussion) not expected to return this season",
@@ -2568,7 +2577,7 @@
       "domain": "espn.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTVF3ellReGRtazJyZllZNXRwcDBlQmVFZFF2blVDMU9kUDRMSG1RR2xFTWgydjRLZlR5ZlY1LTFGcUNZZC01OG5ndVk3Y0tzcF9zWW1IX3d4dGhPNnlqbnU2TkNjb1M5TlJackRya2J5a1p6ekZrRVViX0U1czI3UGRwd3NoeEtGRlZPR0ZyNTBnWmlQemljS2IwU20tbmVyRC03cEk4aTlhV1dMNXFTREFn?oc=5",
       "player": "Dante Moore",
-      "age_hours": 1504,
+      "age_hours": 1510,
       "score": 16
     },
     {
@@ -2577,7 +2586,7 @@
       "domain": "athlonsports.com",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMS1qM2FuMmIwNWE0OHh3ZG9zc3VzWU4zQmFsSlhOZG04VEFhMUZnb3BSdTI2YUY2M0twUHVZaDJpWnZVOThEZks0Sy1TWmpnVW1HRUU5MFEtbnVfZmVaYmNfa2NLV0tPUnpuZUN3SE5ldzAwRVZmaDJWWmV1LV91ekNlcjNGYWU2SFdla3lxaS1sU1NTQ3RoQU81RnNNNzFaM2E1dzVIVQ?oc=5",
       "player": "Julian Sayin",
-      "age_hours": 4,
+      "age_hours": 9,
       "score": 16
     },
     {
@@ -2586,7 +2595,7 @@
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNDFJNi00RmU5dk9BMGY0NlBtMzE5UHlxVTBHMGFyUlBHU242ZTlXTjF5MWFhSG8yZVpwSXFsY3JONVFLd0pfYkJtNnJuWExMV01YeTRfWThNZUI3b2M4Y0N3YUhVa2VnNlpxU3YtMzZfSXp6cG9nXzNyNDF0dGlZNlR0ZHJZNDB1X2NKT2FZQ01HelNYUmFFcEliWQ?oc=5",
       "player": "Julian Sayin",
-      "age_hours": 33,
+      "age_hours": 38,
       "score": 16
     },
     {
@@ -2595,7 +2604,7 @@
       "domain": "espn.com",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRHNWTVREOTAxTnFnSllXclh0ZmxHaE5qSDhSMnF5Ny02Q0htb214T1VTOGtlUU9iYkNkdnQ3dDg0SnN5YXRXT3BlRmFqYWhSQWJxUExhUWxhbEhseFBTSDctRUdsVTg3UDJjTEdlUWVnZ2daOW80XzNSVjJXTURtdjNQdm5Eckl1QmpiUmFWemtrUUNCN09WUnlJR3VBMGRFcXJzQlJHdDhXRmdXTUE?oc=5",
       "player": "Julian Sayin",
-      "age_hours": 1720,
+      "age_hours": 1726,
       "score": 16
     }
   ],
@@ -2607,22 +2616,22 @@
       "candidates": [
         {
           "name": "Drew Mestemaker",
-          "pct": 58,
+          "pct": 63,
           "tracked": true
         },
         {
           "name": "Jeremiah Smith",
-          "pct": 37,
+          "pct": 27,
           "tracked": false
         },
         {
           "name": "CJ Carr",
-          "pct": 8,
+          "pct": 11,
           "tracked": true
         },
         {
           "name": "Austin Simmons",
-          "pct": 4,
+          "pct": 5,
           "tracked": false
         },
         {
@@ -2656,7 +2665,7 @@
       "candidates": [
         {
           "name": "Miami",
-          "pct": 58,
+          "pct": 88,
           "tracked": false
         },
         {
@@ -2695,7 +2704,7 @@
           "tracked": false
         }
       ],
-      "field_pct": 5,
+      "field_pct": 0,
       "field_count": 24
     },
     {
