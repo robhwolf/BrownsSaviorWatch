@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T06:01:28.090050+00:00",
+  "updated_at": "2026-12-29T19:38:55.412198+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -2534,7 +2534,80 @@
       }
     }
   ],
-  "news": [],
+  "news": [
+    {
+      "headline": "Postgame Notebook: Arizona secondary overcomes injuries",
+      "source": "On3",
+      "domain": "on3.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUU5SVVpvVUxYLVhxMjdhOTNEZHEwMV9IelFLSzFSNHR3bUhFdFc3MGFBeHhFc1UtYXZzT3NHZ2pSX29HZUlNdDdtNW1hLTdJM3Y1ZkhIaFExQi14NHZveWs4Q1BWaGZWRUhHeG55TDQ0TWJOMmFDdnlBdldvcEU1Q1V2MVdmQVYzaWRaYWs0ODJBVTVLM1lQM3hYWXRseGhHMUhOTHV3?oc=5",
+      "player": "Noah Fifita",
+      "age_hours": 13,
+      "score": 21
+    },
+    {
+      "headline": "Luke Wafle Transfer Portal Fits: Five Potential Landing Spots After USC Exit",
+      "source": "FOX Sports",
+      "domain": "foxsports.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUnEtWmVLOGlKM3MtVEFoWTh1X0FfbUpRWnRESU5LLVRWQzRRVC1qYWJTN29Nb3VZYUxZZG43V0VMT0szTDM1bVkyTVlYSXFlUDQ4S2V4N0JVOTh2RHd3M3JVcXp1YnFHWm84THoycUdGSGN4WTVNclIyOWVvZ1hNT3dfclNiVjV6azFnU2JQazQ2Y1N1Zy1JVjFxbC1JeHhoOVF2cEl0VGpLZ3N5VHNGaXNpQU52bUFMWVNCR25ra2FpWDl50gHEAUFVX3lxTE1QWlk4dlkwdzNXUDdnMmtjbjFxNzJKX09TWkZpRTFKZExwZWd0WVN2WDVNM180QUhSN1VjdFl3SGlDUjdvaWx2RUJGeW5CN1VqMlk1ZmtvRkI4NWVJZ1c4WXRVT1prN2hzSEhKd25HTE9fY2syOXk3R0RrcFc3aDJibWdZSWs4eERueGNyLVdaYWEwTmRBYW5VVGpPaEFjT0NTSk9aX1kzYUtnOXZueDFnaUNTdGNWaWxEM1p6bFB1UFpXb2c?oc=5",
+      "player": "Julian Sayin",
+      "age_hours": 19,
+      "score": 20
+    },
+    {
+      "headline": "Alamo Bowl opt outs: Who's in, who's out for Oregon vs Houston",
+      "source": "USA Today",
+      "domain": "usatoday.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWHBtaE1LSmswTVBmUFphUlVfeUVKM1RZTFJTNUIyVU5ISURTdFhBRTBiZHNTSW50ZGFfTDFLWE4zWG1Oc3Z6TjlKTExvbExrSDJFWThqMHcxb3FDV0xPSEctVEhybFlWTUJQQ3lOQkprRENQWnUtT0lSbXhDbEVHdXZxWVQwTmZYM1pmeGhmdi1NX29odUp0akpteVhnREZDcFk0VHVQcFJ1eHdtOHpRb1dZSTkwREp0YlFRcTM5SU9Zekxna3E0?oc=5",
+      "player": "Dante Moore",
+      "age_hours": 3,
+      "score": 19
+    },
+    {
+      "headline": "Dante Moore returning to Oregon: Ducks QB spurns NFL Draft again after injury-shortened 2026",
+      "source": "CBS Sports",
+      "domain": "cbssports.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1dBbmxjSmNHenpvTXlqLW5iQmxqcVo3Vi01b3l2RUktRnRvLWd0MXB5a1dfSnZ1MkR6RWVybTNKVkFnU3FXNHpucl9fb1BGX0NkTllrc1l3NldDeUcwSlZ4MG14RURZWXV1cEhQLUpDVUY4RVg0MlJ4ZVprZjRYdFAwcDhLNkFtQ0w1dGJjaU1oemY4MjJTTW5oYw?oc=5",
+      "player": "Dante Moore",
+      "age_hours": 372,
+      "score": 19
+    },
+    {
+      "headline": "Pop-Tarts Bowl opt outs: Who's in, who's out for Clemson vs Oklahoma State",
+      "source": "USA Today",
+      "domain": "usatoday.com",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORzQyZVZHZi1KMDRQZFdvTXBNNzRXaHEwdVcycjVZdEJsYkdSZlJBMjlKZVU4aHd5RTRwZG5CSXBIY3R6WmZ1NmpNSlBtbDBteG5PaWk4TGxmUDFXUWRjNEFISHo0RFJHZ0Z5NmszdGNEOUJkMnFaQkF3SkdGZUs5aThBb2VZY1p0OWZPSkhEWWJDT3pzcS12WVlCX3ZZYTNzUHg3czZaQXhDbnN2SkxWNHNxVTRPYWpfNXZOTFNmdDE1dm5hcXAtY2Z3LXFwSGktUWZfUXJVZw?oc=5",
+      "player": "Drew Mestemaker",
+      "age_hours": 4,
+      "score": 19
+    },
+    {
+      "headline": "'National champion': Darian Mensah's manifestations",
+      "source": "ESPN",
+      "domain": "espn.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQXzd6Rno2bkxxOER6N3gxVXROa3FFZUFINFlLdEhMeGZiWHQxQURUdmtEd0c5M0NTUjVRNUduY0lGYkdURzc0YXd6SFhyNWVFblpkb284cTcwSi1QdXFZMVkwb2xnbFBnZm1YcXVGamtrMFF1V3Jnb1k0N1BZSEVoOU5meDZWb2ZIZU9qMFNDNU1UR2JZMXVR?oc=5",
+      "player": "Darian Mensah",
+      "age_hours": 7,
+      "score": 17
+    },
+    {
+      "headline": "Gio Lopez outduels Arch Manning, Wake advances in oddly specific CFP quarterfinal predictions - The Athletic",
+      "source": "The New York Times",
+      "domain": "nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdjJ1YjVNdzgwcDhRd3lvbWk3bm1pS2pLNG9fWFo3Q0M2MWpuTkYtQnlEVVpFdXkzVjJrU1ZQY2Vwc253VlZOaFAxYmluNFRMdFBkR2lKUk9DUnM1ZkMwMkpib0Q0ajhuQ0hZWlRlNko0QVJvcGFPLTZHNzNfS3l6NjVVS2xUWXNXc0FBQzZMaDFsQmxNVEprVHRseTZtU3ZXNzJKZ09KWFg0eVk?oc=5",
+      "player": "Arch Manning",
+      "age_hours": 8,
+      "score": 17
+    },
+    {
+      "headline": "Who are the top players from every bowl game?",
+      "source": "ESPN",
+      "domain": "espn.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEtKUVFFeE9xNkRFUXEzUXp2TmFjck9fRkIzbTRNNTR0bzZyOU02cTd0S2lEUmUza0I1WjNDaHJLMk92NWxST2FUU3ktVDNqRmpLNkxfT0o1UEt0amdxdXlQR09jMS1vSGVzU2Y0SU0zZy1sZkNBNDZuU3YzblhTTDlxaTBsdGhDMlY1Ug?oc=5",
+      "player": "Noah Fifita",
+      "age_hours": 18,
+      "score": 17
+    }
+  ],
   "kalshi": [
     {
       "key": "first_pick_player",
@@ -2543,17 +2616,17 @@
       "candidates": [
         {
           "name": "Drew Mestemaker",
-          "pct": 59,
+          "pct": 69,
           "tracked": true
         },
         {
           "name": "Jeremiah Smith",
-          "pct": 33,
+          "pct": 22,
           "tracked": false
         },
         {
           "name": "CJ Carr",
-          "pct": 10,
+          "pct": 9,
           "tracked": true
         },
         {
@@ -2592,17 +2665,12 @@
       "candidates": [
         {
           "name": "Miami",
-          "pct": 86,
+          "pct": 89,
           "tracked": false
         },
         {
           "name": "Philadelphia",
           "pct": 23,
-          "tracked": false
-        },
-        {
-          "name": "Los Angeles C",
-          "pct": 6,
           "tracked": false
         },
         {
@@ -2612,6 +2680,11 @@
         },
         {
           "name": "Atlanta",
+          "pct": 2,
+          "tracked": false
+        },
+        {
+          "name": "Baltimore",
           "pct": 2,
           "tracked": false
         },
