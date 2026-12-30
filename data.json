@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T05:05:44.214423+00:00",
+  "updated_at": "2026-12-30T19:04:33.417724+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -2536,13 +2536,31 @@
   ],
   "news": [
     {
-      "headline": "Miami QB Darian Mensah, a projected top-10 pick, weighing 5th season vs. NFL draft",
+      "headline": "Miami QB Darian Mensah, projected top-10 pick, weighing 5th season vs. NFL draft",
       "source": "ESPN",
       "domain": "espn.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT1BZVkZDYlFBMGVGaUFpR0h0ZUFlN1dGa21tSXJlUjNfdDBpazJtMUNxUkxLVlgxUzVlUjV4b2ZqUVpYN1hWVVg4STBBRXVGN0dQUFo0dXRwVTJENXNoRTFHZjBKM1VoNmtOekFvaGFndTN2TElDcmtjV3FnekhRdUs4QnZyYjBtcmNQemhOQXdhVmNIMmdHMFBTSFl3QnhNTlRkTmVnaldhak5GSXhlaFlEN1Y?oc=5",
       "player": "Darian Mensah",
-      "age_hours": 7,
+      "age_hours": 21,
       "score": 22
+    },
+    {
+      "headline": "Arch Manning and NFL Draft prospects to watch in the College Football Playoff quarterfinals - The Athletic",
+      "source": "The New York Times",
+      "domain": "nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVnJDSG1KS0RKdmlHejZrRUVCWmNFWFJCdmhCNHFDWktXOGlUbUx2QS1EQkNuWGx0Qy1yckJROWExUlRrZy1zSUF5Y09acDR4cWNYOEtTVzBVbWRmNGFFMk5xM2pLU1pCazRDZEVobkJPdV9KRlEtYnFmbGpCSU9keV92RnZhbTJNNl9aczFHMWNfQ0hnaUk4Rmhzaw?oc=5",
+      "player": "Arch Manning",
+      "age_hours": 8,
+      "score": 22
+    },
+    {
+      "headline": "ToC LIVE from Vegas: Deuce Knight injury, Ole Miss retention intel and final USC pressers",
+      "source": "On3",
+      "domain": "on3.com",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWHlSY2JUZjdYU3ZTUzZWUHQ1N2ZiM29MeGJtcVhON1N6VHJaTEFfcmhSTXZfTUxsNGNaS1FkVXBoMTlEeDRMYU5yRTluRDZWTmt3TVlNMkJjLUJJR0NLNnZXaHo0VzF2TWlUNXNObENweTFjNWlnSkNqZ21rR1VzeV9oODkzZDdwVXo0RlFfYzdFOUtmUkt2QmZhbU93SWxoQm5mTnJQM1pfakUtbXJSeU5DTnlESFVqMnV4TnRYZzFqVm9OQkNFdU1CVzQtcFVG?oc=5",
+      "player": "Trinidad Chambliss",
+      "age_hours": 0,
+      "score": 21
     },
     {
       "headline": "Notre Dame QB CJ Carr not listed on initial Cotton Bowl injury report",
@@ -2550,25 +2568,34 @@
       "domain": "on3.com",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQX0tWV00yM3YycGcwVWxIX2hhZjM0N195WDVCeUVBLXRVUTZLb3ZxZ0xISmlRNHlaUUM1QWhpdmt1SGxmRzdPY3VHMWRKdjM5TzBuRF9ENVI0UGdfbHZTcTQyd1RnUWhqa0Fna2M1VkRYdGZNQ01qWFNYTFpvZ0U1cnV4U1BITUJiUzRoX294cGRqUW9JbFhCcHo4eW1sd1R1TDdqcE9zMEZGQTg1eW5sSURNd2lyd2FKanZWeHJ3UDJhRGY1OHZoOFhIempFMEI4M2oteEZtVQ?oc=5",
       "player": "CJ Carr",
-      "age_hours": 3,
+      "age_hours": 17,
       "score": 21
     },
     {
-      "headline": "Postgame Notebook: Arizona secondary overcomes injuries",
-      "source": "On3",
-      "domain": "on3.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUU5SVVpvVUxYLVhxMjdhOTNEZHEwMV9IelFLSzFSNHR3bUhFdFc3MGFBeHhFc1UtYXZzT3NHZ2pSX29HZUlNdDdtNW1hLTdJM3Y1ZkhIaFExQi14NHZveWs4Q1BWaGZWRUhHeG55TDQ0TWJOMmFDdnlBdldvcEU1Q1V2MVdmQVYzaWRaYWs0ODJBVTVLM1lQM3hYWXRseGhHMUhOTHV3?oc=5",
-      "player": "Noah Fifita",
-      "age_hours": 22,
-      "score": 21
-    },
-    {
-      "headline": "Darian Mensah calls NFL Draft vs. Miami decision 'added stress' as Hurricanes push for QB's return",
+      "headline": "Dylan Raiola expected to enter transfer portal: Oregon QB to seek new home with Dante Moore returning",
       "source": "CBS Sports",
       "domain": "cbssports.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdE1TYWp5TUhISHFLTzBzQXJ1dm4tOTNWYWdhbDBWOUJOWmctSFBoYVdYVXA4SDIyOGE0UTlxbnZVbFVEUi1HQjd0TkhSTGdJaXBHZnh4bjhlT2swOTFKd2I4MV9VcHBFLTlYanBnX2prc0lqalp4WDgwdlZ4N29ENHBNbUwybE9nUTU0LVNmVHJyNGpuSVJwQllpaDlnb3Nna0E3cXRjeld6dXNo?oc=5",
-      "player": "Darian Mensah",
-      "age_hours": 6,
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYUctdXg0enl6aTdVTkxKVXkwM0FEVWlvdkZIMGRnc1ZCUDdsLWphNWZpN0oyUzlyb0dZWFJUOEFKZENhUHdTUkh0aG4tSFg0ME55ZnpFZk9WWFVBMlk0dm9Hd0RiN0RyLXZtLS1RYWRCME81X0FvTXNuWEZHdVE2WXBiNks2NXNvQ0ZGdWVuWkdRUFplVDBOWnNNOE1pNU0?oc=5",
+      "player": "Dante Moore",
+      "age_hours": 2,
+      "score": 20
+    },
+    {
+      "headline": "Oregon QB Dylan Raiola plans to enter NCAA transfer portal",
+      "source": "On3",
+      "domain": "on3.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY0syaWFGR1gzNFJYQjRGOXVjaXhON1NOdF9mTk1rOXZ4MkdESnRWeFBwZ3BhOXJ2S0RqMUhPTzVLYlM1NWprTmFDU0IyWHBONFF0ZnpnRXBzQjZRWU1vOGlpSVdXNW1jVngyNDJScXRnSkZuR0tfRExYVWVtaUNmVFRB?oc=5",
+      "player": "Dante Moore",
+      "age_hours": 3,
+      "score": 20
+    },
+    {
+      "headline": "Newsstand: Former Notre Dame QB Kenny Minchey to enter transfer portal after one season at Kentucky",
+      "source": "On3",
+      "domain": "on3.com",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaTNjc0pVQ3FqZEZPdGpfNHA5Uk1iejlwanZoR2xjaU1Rd2N2MklNR2ZNN1cxNExjYnlGbUpESnFBRmdQWGxiTUF6X0ZnNTJfX3dNZmxDSUxJRV9lMkNTUG5xNnZsc1ZlYUpKajlYeGdfMWZadno4TVZmLXRwVjR1dUNBNV9kNmhHeUh6RkFNdWpNR0tkQW9HVWNGazhGbmJmcUVnLUNxM2sxMWZQV09talVkS0doeDIxMVFJOW5NWjJEaEVCcW0tUFphWTU2NjRUektLQnpzNWUzczAwUjBQbmdySEtxeTg?oc=5",
+      "player": "CJ Carr",
+      "age_hours": 7,
       "score": 20
     },
     {
@@ -2577,35 +2604,8 @@
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONm9QWVctZjAwdEdQTS1acWNjTk9FWGE1a1BudHdsb1ZrdXpSLTJHVGhGTnBjR3FVX0N1UzFFNkVnVW9pbEd1TVBEUGFaUjk0SEtPS0ZXOWkyQkJteXEtVzNaOHZJWG9Sdkh0dEN3WkFBUXJrUzNhcU1YX0ZPX3ZoQlNsMFRMNk85QVBjdUptUjZWcFZydkFLeW1YYVZwRnE5VWNqa2pDeGdYdXFV?oc=5",
       "player": "Darian Mensah",
-      "age_hours": 6,
+      "age_hours": 20,
       "score": 20
-    },
-    {
-      "headline": "Alamo Bowl opt outs: Who's in, who's out for Oregon vs Houston",
-      "source": "USA Today",
-      "domain": "usatoday.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWHBtaE1LSmswTVBmUFphUlVfeUVKM1RZTFJTNUIyVU5ISURTdFhBRTBiZHNTSW50ZGFfTDFLWE4zWG1Oc3Z6TjlKTExvbExrSDJFWThqMHcxb3FDV0xPSEctVEhybFlWTUJQQ3lOQkprRENQWnUtT0lSbXhDbEVHdXZxWVQwTmZYM1pmeGhmdi1NX29odUp0akpteVhnREZDcFk0VHVQcFJ1eHdtOHpRb1dZSTkwREp0YlFRcTM5SU9Zekxna3E0?oc=5",
-      "player": "Dante Moore",
-      "age_hours": 13,
-      "score": 19
-    },
-    {
-      "headline": "Dante Moore returning to Oregon: Ducks QB spurns NFL Draft again after injury-shortened 2026",
-      "source": "CBS Sports",
-      "domain": "cbssports.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1dBbmxjSmNHenpvTXlqLW5iQmxqcVo3Vi01b3l2RUktRnRvLWd0MXB5a1dfSnZ1MkR6RWVybTNKVkFnU3FXNHpucl9fb1BGX0NkTllrc1l3NldDeUcwSlZ4MG14RURZWXV1cEhQLUpDVUY4RVg0MlJ4ZVprZjRYdFAwcDhLNkFtQ0w1dGJjaU1oemY4MjJTTW5oYw?oc=5",
-      "player": "Dante Moore",
-      "age_hours": 381,
-      "score": 19
-    },
-    {
-      "headline": "Pop-Tarts Bowl opt outs: Who's in, who's out for Clemson vs Oklahoma State",
-      "source": "USA Today",
-      "domain": "usatoday.com",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORzQyZVZHZi1KMDRQZFdvTXBNNzRXaHEwdVcycjVZdEJsYkdSZlJBMjlKZVU4aHd5RTRwZG5CSXBIY3R6WmZ1NmpNSlBtbDBteG5PaWk4TGxmUDFXUWRjNEFISHo0RFJHZ0Z5NmszdGNEOUJkMnFaQkF3SkdGZUs5aThBb2VZY1p0OWZPSkhEWWJDT3pzcS12WVlCX3ZZYTNzUHg3czZaQXhDbnN2SkxWNHNxVTRPYWpfNXZOTFNmdDE1dm5hcXAtY2Z3LXFwSGktUWZfUXJVZw?oc=5",
-      "player": "Drew Mestemaker",
-      "age_hours": 13,
-      "score": 19
     }
   ],
   "kalshi": [
@@ -2616,12 +2616,12 @@
       "candidates": [
         {
           "name": "Drew Mestemaker",
-          "pct": 63,
+          "pct": 64,
           "tracked": true
         },
         {
           "name": "Jeremiah Smith",
-          "pct": 28,
+          "pct": 27,
           "tracked": false
         },
         {
@@ -2630,14 +2630,14 @@
           "tracked": true
         },
         {
-          "name": "Austin Simmons",
+          "name": "Arch Manning",
           "pct": 3,
-          "tracked": false
+          "tracked": true
         },
         {
-          "name": "Arch Manning",
-          "pct": 1,
-          "tracked": true
+          "name": "Austin Simmons",
+          "pct": 2,
+          "tracked": false
         },
         {
           "name": "Dante Moore",
@@ -2665,7 +2665,7 @@
       "candidates": [
         {
           "name": "Miami",
-          "pct": 86,
+          "pct": 90,
           "tracked": false
         },
         {
