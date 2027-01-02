@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T04:24:09.683605+00:00",
+  "updated_at": "2027-01-02T11:53:07.560567+00:00",
   "season": 2026,
   "live_count": 0,
   "teams": {
@@ -2536,12 +2536,39 @@
   ],
   "news": [
     {
+      "headline": "Return, Transfer Portal or NFL Draft 3.0: The updated predictions on LSU\u2019s looming roster decisions",
+      "source": "247Sports",
+      "domain": "247sports.com",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRnhMdVlBeXo1YmVWNHBBeU9KQ2hhaWRCeU1NZlBXdTJQMW5RY1dKNE96VmNoT2dXSnVZLW9xUnRiQnhuUWlYMGxHQlk4MVVpVldIZUVTVVo4LXE2ek5mM2U0ZEJENnA1bXE5aUYzaDJmdG9Kc215ZFVQQU5YcS0zaGZueXB4dWJyRG1sSjd6NGcyQUppSXBLU204bnVTVVQyVmdXMHlUeGZSamFSRnBFYVhoRTdQd0R0U2tuQWw0LWcwWlQ0c1N3dW8yS1QyVVYyRVlocElyRkpwTm1OUE8zTUhGRGREdzF6QzZSX1hlRFk?oc=5",
+      "player": "Sam Leavitt",
+      "age_hours": 19,
+      "score": 25
+    },
+    {
+      "headline": "Oregon Ducks Transfer Portal Count Shifts in Big Ten as One Question Looms",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbTVlMzByRU5XbFE0LWsxUEdfS1pHb2NURzBHc0UzM2MtMVBFeXhNSm5HRms4RlJVb3lFaGdObk1LZm9WelVnUDBKYzdRSG82aHA0Zk9ienc1SnVqS2JHQVRKVWQzWDNDVGdCNW9uVC00dEFDWm9nLWloUFo5Nko0Y3RtYjA2dVpzRzJDU1pBbzdHLXVrOGNDbThVUkx5UGNnNVJZYVQ5SGJMWThjZXFWSGlZa3VINTgzdnJJd281X0V4TG0z?oc=5",
+      "player": "Dante Moore",
+      "age_hours": 18,
+      "score": 20
+    },
+    {
       "headline": "2027 NFL Mock Draft: 4 QBs Taken In Top 10, But Does Mestemaker Or Simmons Go No. 1??",
       "source": "FOX Sports",
       "domain": "foxsports.com",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdDdTb1I2TnE3UFJ3VEQ5aUZNa2dKOTBxbnJ3ZXg5QjB2NkhaTVBnZm1yVjVtbzdmWmtnSlBvZDlZV0ZVc3BleERYT3FDMEdmbDRNbTVyUUpzOU5jZV9IMndDNllMU1ptYksyWEpMMkFCY0FmenJ5NXF6b0ZtdWlTUi13YnlKeWhkZElFV2NzSlVHNVVSemF1TEN0bm00ajY5MXNGQU1yQmd1eW0xMEE?oc=5",
       "player": "Drew Mestemaker",
-      "age_hours": 4,
+      "age_hours": 12,
+      "score": 20
+    },
+    {
+      "headline": "2027 NFL Draft: CJ Carr, Arch Manning Lead QB Decisions to Watch",
+      "source": "Sports Illustrated",
+      "domain": "si.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa0pFVUl2d3lpLWhvWmxQYm5waWsxckhfVTdpTWtyaW1hS09wa2h6QlBFZndTTEZKMm9BaDV2emlyZkJrQnluSG9ydVJIMHFzLThjczZkQWdMX0hiZTZkM3ROWkdXZk1PWmlKUFZSdTNwZkZtX014a2h3djR4a212ZWdNRUI4S2NyUmFIaFNzTHB6Q2ppUHBNV3ZIUFlJakhoT3Jv?oc=5",
+      "player": "Arch Manning",
+      "age_hours": 1,
       "score": 20
     },
     {
@@ -2550,7 +2577,7 @@
       "domain": "on3.com",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSGFubWRCU0N2V09ZQ2swZU8yb21xRTB2cGtiNFZfbXhTam11OEV2QlNmamVxMFlnaGplZGliSVB1VzJHTVV1M1FOWi1xQXZLU2h6eUkzZU14R2RzdzBLaDFtUk1TWFBYRlJZalRQS2hkMGFsSGJYbUdrZ0w0V3Bwbk5IM0JLTzhrWXlsVUgtMWktZktON05TRnpJV3pTMlZya1M5S3lJVDlpTGlONmFpV0JYUFQ0dw?oc=5",
       "player": "Sam Leavitt",
-      "age_hours": 8,
+      "age_hours": 16,
       "score": 20
     },
     {
@@ -2559,7 +2586,7 @@
       "domain": "si.com",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYnQtejB6ZVZIbmZLNE5yV1dhcU4yUVRWNXVCbU9hUWozTlp1cFMteVo3UC00Vl9sNUZ0MTRxY1M4MmMyM1Z3RUdnUUF6WUZPQUFzZVNjZTRuTWFDeC04MmlZZlRqbFc4ZENOZWFoTS1RR0hwWkpneTY1aHVUMG92MGZ4b3VYdUVWdkU5MUtXVFJEbWNnUTVwSUYzeWxjR041bDFYYkVLUGhaVFdmbmlz?oc=5",
       "player": "Sam Leavitt",
-      "age_hours": 13,
+      "age_hours": 21,
       "score": 20
     },
     {
@@ -2568,7 +2595,7 @@
       "domain": "on3.com",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMnlSQktiYlFPYWNlR05MTWIzWFFfRWpITTlkQ1FPajZ4bUtZUllrMFQ1REJXbHlpU1FCWXV2ZTBPOU4yWk1LWkIxajc1dWtxTXZPVU5jVGd4c3ZHSWE2WWR6NGIyLThVaHdEbjZjbENtaHl2cDBUYVFrNDFZUk1mSzZFd01Bak9KOGI1Z0VZS0xIekVBWUhxQU82TnJtNGtxVGg3MHpVWGhZYURNVTRlOTlvQTFUMEtNUGhz?oc=5",
       "player": "Sam Leavitt",
-      "age_hours": 6,
+      "age_hours": 13,
       "score": 20
     },
     {
@@ -2577,35 +2604,8 @@
       "domain": "cbssports.com",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1dBbmxjSmNHenpvTXlqLW5iQmxqcVo3Vi01b3l2RUktRnRvLWd0MXB5a1dfSnZ1MkR6RWVybTNKVkFnU3FXNHpucl9fb1BGX0NkTllrc1l3NldDeUcwSlZ4MG14RURZWXV1cEhQLUpDVUY4RVg0MlJ4ZVprZjRYdFAwcDhLNkFtQ0w1dGJjaU1oemY4MjJTTW5oYw?oc=5",
       "player": "Dante Moore",
-      "age_hours": 452,
+      "age_hours": 460,
       "score": 19
-    },
-    {
-      "headline": "Arch Manning and NFL Draft prospects to watch in the College Football Playoff quarterfinals - The Athletic",
-      "source": "The New York Times",
-      "domain": "nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVnJDSG1KS0RKdmlHejZrRUVCWmNFWFJCdmhCNHFDWktXOGlUbUx2QS1EQkNuWGx0Qy1yckJROWExUlRrZy1zSUF5Y09acDR4cWNYOEtTVzBVbWRmNGFFMk5xM2pLU1pCazRDZEVobkJPdV9KRlEtYnFmbGpCSU9keV92RnZhbTJNNl9aczFHMWNfQ0hnaUk4Rmhzaw?oc=5",
-      "player": "Arch Manning",
-      "age_hours": 39,
-      "score": 18
-    },
-    {
-      "headline": "Dante Moore is back. Kenny Minchey isn\u2019t. Where all Power 4 teams stand at quarterback",
-      "source": "The New York Times",
-      "domain": "nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd0dvZ2ZTaFlLTWxibHU2RXRYTUxickVoNDB4THE0NVVmREZlUXFodUNfZ1dhNE1TdkIyQnp3V3IwdWd1cWcyQ3dOVnVZZEpaaTRocU5obkZCN2hvQkhNdnBuSm9sWEpueHEtVUowQ0RxR2F0N2kwZk9iT0pIcVhLMzhYclI0RHlUbUdWWGk0em42Y2dvT3RHeG5RTmRCZk1pbDRhcnMyX1V5dw?oc=5",
-      "player": "Dante Moore",
-      "age_hours": 9,
-      "score": 17
-    },
-    {
-      "headline": "From Chip Kelly's return to Dante Moore's injury: Oregon football's 10 biggest stories of 2026",
-      "source": "247Sports",
-      "domain": "247sports.com",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWjhkV05BeHlnUzZFVnF4aGtBaThsV2JzbFh3QkxDRHlfRkNKeTB1VlZGNG1QU0FRX24xajVGM2NsZ1ZyUkk5azFwbHNWVGFuSUUydlhoSjJMSy12X25ManZaQndmM3FYeGVYZ1FiOFJINjk1WngtSVItdmd2cnNSaUpUSkwzcWI3ZTJHRTB2eXdScUdzdDNCVVhpSG03c0IydHJfek54b0xyZTROa3ZNVHIzQ2hmNFlXYXRQNW1JbnZqZFlQNHBUeUtpMUJ3ZlBLSVplNlo4Yk1wMEY0b3pRMHpQYjRiMXdJNFE?oc=5",
-      "player": "Dante Moore",
-      "age_hours": 58,
-      "score": 17
     }
   ],
   "kalshi": [
@@ -2626,7 +2626,7 @@
         },
         {
           "name": "CJ Carr",
-          "pct": 14,
+          "pct": 12,
           "tracked": true
         },
         {
